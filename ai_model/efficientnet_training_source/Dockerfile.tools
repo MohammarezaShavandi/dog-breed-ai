@@ -1,0 +1,8 @@
+# Tools image: runs the Keras evaluate/export scripts and the breed-photo picker without installing anything on your PC.
+# NOT BUILT OR TESTED where this was written. TensorFlow/tf2onnx version compatibility is the likeliest thing to need a fix.
+FROM python:3.12-slim
+ENV PYTHONUNBUFFERED=1 TF_CPP_MIN_LOG_LEVEL=2
+WORKDIR /repo/ai_model
+COPY keras_tools/requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir "tensorflow>=2.21" "keras>=3.15" -r /tmp/requirements.txt
+# The code itself is mounted from your checkout (see docker-compose.yml), so edits need no rebuild.

@@ -1,0 +1,3842 @@
+[
+ {
+  "name": "Chihuahua",
+  "slug": "chihuahua",
+  "classDir": "n02085620-Chihuahua",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Mexico",
+   "temperament": [
+    "Alert",
+    "loyal",
+    "bold"
+   ],
+   "physical": "Tiny frame, apple-shaped head, large upright ears; coat smooth or long",
+   "description": "Named after the Mexican state of Chihuahua and often called the smallest dog breed, it packs an enormous personality into a tiny body. Chihuahuas tend to choose one favourite person and stay glued to them, alert and brave far beyond their size."
+  },
+  "fa": {
+   "name": "چیواوا",
+   "origin": "مکزیک",
+   "temperament": [
+    "هوشیار",
+    "وفادار",
+    "بی‌باک"
+   ],
+   "physical": "بدنی ریز، سر سیب‌مانند و گوش‌های بزرگ و ایستاده؛ پوشش کوتاه یا بلند",
+   "description": "نامش از ایالت چیواوای مکزیک می‌آید و اغلب کوچک‌ترین نژاد سگ شناخته می‌شود؛ شخصیتی عظیم در بدنی ریز. چیواواها معمولاً یک نفر را به‌عنوان محبوب انتخاب می‌کنند و از او جدا نمی‌شوند، و شجاعتشان بسیار بیشتر از اندازه‌شان است."
+  }
+ },
+ {
+  "name": "Japanese spaniel",
+  "slug": "japanese-spaniel",
+  "classDir": "n02085782-Japanese_spaniel",
+  "size": "Toy",
+  "energy": "low",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Japan",
+   "temperament": [
+    "Gentle",
+    "affectionate",
+    "sensitive"
+   ],
+   "physical": "Silky black-and-white or red-and-white coat, flat face, feathered tail curled over the back",
+   "description": "Known today as the Japanese Chin, this elegant little dog was a treasured companion of Japanese nobility. It is calm and quiet indoors, washes its face like a cat, and is happiest keeping its people company on the sofa."
+  },
+  "fa": {
+   "name": "اسپانیل ژاپنی (چین ژاپنی)",
+   "origin": "ژاپن",
+   "temperament": [
+    "ملایم",
+    "مهربان",
+    "حساس"
+   ],
+   "physical": "پوشش ابریشمی سیاه‌وسفید یا قرمزوسفید، صورت پهن و دم پرمو که روی پشت خم می‌شود",
+   "description": "امروزه «چین ژاپنی» نامیده می‌شود؛ سگ کوچک و باوقاری که همدم گرانبهای اشراف ژاپن بود. در خانه آرام و ساکت است، مثل گربه صورتش را تمیز می‌کند و بیشتر از هر چیز دوست دارد کنار صاحبش روی مبل بنشیند."
+  }
+ },
+ {
+  "name": "Maltese dog",
+  "slug": "maltese-dog",
+  "classDir": "n02085936-Maltese_dog",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Central Mediterranean (Malta)",
+   "temperament": [
+    "Gentle",
+    "playful",
+    "trusting"
+   ],
+   "physical": "Long silky pure-white coat, round dark eyes, compact body",
+   "description": "A companion of the Mediterranean for centuries, the Maltese wears a floor-length white coat but is more playful than precious. It is affectionate, adaptable and forms deep bonds, which also means it does not enjoy being left alone for long."
+  },
+  "fa": {
+   "name": "مالتیز",
+   "origin": "مدیترانه‌ی مرکزی (مالت)",
+   "temperament": [
+    "ملایم",
+    "بازیگوش",
+    "مهربان"
+   ],
+   "physical": "پوشش بلند و ابریشمی کاملاً سفید، چشم‌های گرد و تیره، بدنی جمع‌وجور",
+   "description": "قرن‌هاست همدم مردم مدیترانه است. پوشش سفیدش تا زمین می‌رسد، اما از ظاهرش بازیگوش‌تر است. مهربان و سازگار است و پیوند عمیقی با صاحبش می‌بندد؛ برای همین تنها ماندن طولانی را دوست ندارد."
+  }
+ },
+ {
+  "name": "Pekinese",
+  "slug": "pekinese",
+  "classDir": "n02086079-Pekinese",
+  "size": "Toy",
+  "energy": "low",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "China",
+   "temperament": [
+    "Loyal",
+    "independent",
+    "dignified"
+   ],
+   "physical": "Flat face, long flowing coat with a mane-like ruff, sturdy body",
+   "description": "Bred as a palace companion in imperial China, the Pekingese still carries itself like royalty. It is fiercely loyal to its family, wonderfully stubborn, and has a lion-like look with a surprisingly cuddly heart."
+  },
+  "fa": {
+   "name": "پکینیز",
+   "origin": "چین",
+   "temperament": [
+    "وفادار",
+    "مستقل",
+    "باوقار"
+   ],
+   "physical": "صورت پهن، پوشش بلند و روان با یال‌مانند دور گردن، بدنی محکم",
+   "description": "به‌عنوان همدم کاخ‌های امپراتوری چین پرورش یافته و هنوز مثل یک شاه راه می‌رود. نسبت به خانواده‌اش بسیار وفادار و به‌طرز دوست‌داشتنی لجباز است؛ ظاهری شیرمانند و قلبی مهربان دارد."
+  }
+ },
+ {
+  "name": "Shih-Tzu",
+  "slug": "shih-tzu",
+  "classDir": "n02086240-Shih-Tzu",
+  "size": "Toy",
+  "energy": "low",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "China (Tibetan roots)",
+   "temperament": [
+    "Affectionate",
+    "outgoing",
+    "playful"
+   ],
+   "physical": "Long double coat, short muzzle, round dark eyes, tail curled over the back",
+   "description": "Its name means \"lion\" in Chinese, but the Shih Tzu was bred for one job only: companionship. It is cheerful, friendly with almost everyone, and content to follow you from room to room, though its long coat needs regular care."
+  },
+  "fa": {
+   "name": "شیتزو",
+   "origin": "چین (ریشه‌ی تبتی)",
+   "temperament": [
+    "مهربان",
+    "اجتماعی",
+    "بازیگوش"
+   ],
+   "physical": "پوشش دولایه‌ی بلند، پوزه‌ی کوتاه، چشم‌های گرد و تیره، دم خمیده روی پشت",
+   "description": "نامش در چینی یعنی «شیر»، اما فقط برای یک کار پرورش یافته: همدمی. شاداب است، با تقریباً همه دوست می‌شود و راضی است که از اتاقی به اتاق دیگر دنبالتان بیاید؛ فقط پوشش بلندش مراقبت منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Blenheim spaniel",
+  "slug": "blenheim-spaniel",
+  "classDir": "n02086646-Blenheim_spaniel",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Gentle",
+    "affectionate",
+    "eager to please"
+   ],
+   "physical": "Silky chestnut-and-white coat, long feathered ears, large dark eyes",
+   "description": "The chestnut-and-white colour of the Cavalier King Charles Spaniel, named after Blenheim Palace. It was bred as a lap companion, and it shows: gentle, sociable, and happiest curled up with someone, yet still keen on a good walk."
+  },
+  "fa": {
+   "name": "اسپانیل بلنهایم",
+   "origin": "انگلستان",
+   "temperament": [
+    "ملایم",
+    "مهربان",
+    "مشتاق خوشحال‌کردن"
+   ],
+   "physical": "پوشش ابریشمی خرمایی‌سفید، گوش‌های بلند و پرمو، چشم‌های درشت و تیره",
+   "description": "رنگ خرمایی‌سفید کاوالیر کینگ چارلز اسپانیل که نامش از کاخ بلنهایم می‌آید. برای همدمی روی پا پرورش یافته و همین را نشان می‌دهد: ملایم، اجتماعی و خوشحال از اینکه کنار کسی جمع شود، اما همچنان عاشق پیاده‌روی است."
+  }
+ },
+ {
+  "name": "Papillon",
+  "slug": "papillon",
+  "classDir": "n02086910-papillon",
+  "size": "Toy",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France and Belgium",
+   "temperament": [
+    "Happy",
+    "alert",
+    "friendly"
+   ],
+   "physical": "Butterfly-shaped fringed ears, fine silky coat, plumed tail",
+   "description": "Papillon means \"butterfly\" in French, for its fringed, wing-like ears. Do not let the dainty looks fool you: it is a quick, clever little athlete that loves learning tricks and tends to shine at agility."
+  },
+  "fa": {
+   "name": "پاپیون",
+   "origin": "فرانسه و بلژیک",
+   "temperament": [
+    "شاد",
+    "هوشیار",
+    "دوستانه"
+   ],
+   "physical": "گوش‌های پروانه‌ای و ریش‌دار، پوشش نازک و ابریشمی، دم پرپشت",
+   "description": "«پاپیون» در فرانسوی یعنی «پروانه»، به‌خاطر گوش‌های بال‌مانندش. ظاهر ظریفش فریبتان ندهد: ورزشکاری چابک و باهوش است که یادگرفتن ترفندها را دوست دارد و در مسابقات چابکی می‌درخشد."
+  }
+ },
+ {
+  "name": "Toy terrier",
+  "slug": "toy-terrier",
+  "classDir": "n02087046-toy_terrier",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Alert",
+    "lively",
+    "devoted"
+   ],
+   "physical": "Slim elegant build, short smooth coat, erect ears",
+   "description": "A small, slender terrier of the English toy type, descended from larger ratting terriers. It is quick, watchful and devoted, with a sleek coat that needs almost no grooming but little protection against the cold."
+  },
+  "fa": {
+   "name": "تریر اسباب‌بازی",
+   "origin": "انگلستان",
+   "temperament": [
+    "هوشیار",
+    "سرزنده",
+    "وفادار"
+   ],
+   "physical": "هیکل باریک و زیبا، پوشش کوتاه و صاف، گوش‌های ایستاده",
+   "description": "تریر کوچک و باریکی از نوع «توی» انگلیسی که از تریرهای بزرگ‌ترِ موش‌گیر آمده است. چابک، مراقب و وفادار است؛ پوششش تقریباً نیازی به آرایش ندارد، اما در برابر سرما محافظت چندانی نمی‌کند."
+  }
+ },
+ {
+  "name": "Rhodesian ridgeback",
+  "slug": "rhodesian-ridgeback",
+  "classDir": "n02087394-Rhodesian_ridgeback",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Southern Africa",
+   "temperament": [
+    "Dignified",
+    "loyal",
+    "strong-willed"
+   ],
+   "physical": "Short sleek wheaten coat with a ridge of backward-growing hair along the spine",
+   "description": "Developed in southern Africa to track and hold big game, the ridgeback is recognised by the ridge of hair running the wrong way along its spine. At home it is calm, dignified and devoted; outdoors it needs real exercise and a confident owner."
+  },
+  "fa": {
+   "name": "ریج‌بک رودزیایی",
+   "origin": "جنوب آفریقا",
+   "temperament": [
+    "باوقار",
+    "وفادار",
+    "مصمم"
+   ],
+   "physical": "پوشش کوتاه و براق گندمی با خطی از موهای برعکس‌رُسته در امتداد ستون فقرات",
+   "description": "در جنوب آفریقا برای ردیابی و نگه‌داشتن شکار بزرگ پرورش یافته و با خط موی برعکس روی پشتش شناخته می‌شود. در خانه آرام، باوقار و وفادار است؛ بیرون از خانه به ورزش واقعی و صاحبی مطمئن نیاز دارد."
+  }
+ },
+ {
+  "name": "Afghan hound",
+  "slug": "afghan-hound",
+  "classDir": "n02088094-Afghan_hound",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Afghanistan",
+   "temperament": [
+    "Dignified",
+    "independent",
+    "aloof"
+   ],
+   "physical": "Very long silky coat, narrow head, tall racy build",
+   "description": "One of the oldest sighthound breeds, the Afghan hound was bred to run down game across rugged mountain country. It is elegant, independent and a little aloof, with a famously glamorous coat that takes hours of care."
+  },
+  "fa": {
+   "name": "هوند افغان",
+   "origin": "افغانستان",
+   "temperament": [
+    "باوقار",
+    "مستقل",
+    "کم‌حرف"
+   ],
+   "physical": "پوشش بسیار بلند و ابریشمی، سر باریک، هیکل بلند و ورزیده",
+   "description": "از قدیمی‌ترین نژادهای سگ شکاری دیداری که برای دویدن و شکار در مناطق کوهستانی سخت پرورش یافته است. باوقار، مستقل و کمی دور است و پوشش پرزرق‌وبرقش ساعت‌ها مراقبت می‌خواهد."
+  }
+ },
+ {
+  "name": "Basset",
+  "slug": "basset",
+  "classDir": "n02088238-basset",
+  "size": "Medium",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France and England",
+   "temperament": [
+    "Gentle",
+    "patient",
+    "stubborn"
+   ],
+   "physical": "Long low body, short legs, long droopy ears, soulful eyes",
+   "description": "The Basset Hound is a scent hound with a nose second to few and ears that sweep the trail. It is mellow and loving with a famous stubborn streak, and it is happiest following an interesting smell at its own relaxed pace."
+  },
+  "fa": {
+   "name": "باست هوند",
+   "origin": "فرانسه و انگلستان",
+   "temperament": [
+    "ملایم",
+    "صبور",
+    "لجباز"
+   ],
+   "physical": "بدنی دراز و کوتاه‌قد، پاهای کوتاه، گوش‌های بلند و آویزان، چشمان غمگین",
+   "description": "باست هوند سگ ردیاب با یکی از حساس‌ترین بینی‌هاست و گوش‌هایش روی رد بو کشیده می‌شود. آرام و مهربان است و لجبازی معروفی دارد؛ بیشتر از هرچیز دوست دارد با آرامش خودش دنبال یک بوی جالب برود."
+  }
+ },
+ {
+  "name": "Beagle",
+  "slug": "beagle",
+  "classDir": "n02088364-beagle",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Merry",
+    "curious",
+    "friendly"
+   ],
+   "physical": "Compact body, short dense coat usually tricolour, long soft ears",
+   "description": "Bred to hunt hare in packs, the Beagle is sociable, curious and led by its nose. It is a cheerful, food-loving family dog that loves company, though a fence is wise because a good scent can make it wander."
+  },
+  "fa": {
+   "name": "بیگل",
+   "origin": "انگلستان",
+   "temperament": [
+    "شاد",
+    "کنجکاو",
+    "دوستانه"
+   ],
+   "physical": "بدنی جمع‌وجور، پوشش کوتاه و پرپشت اغلب سه‌رنگ، گوش‌های بلند و نرم",
+   "description": "بیگل را برای شکار خرگوش در گروه پرورش داده‌اند؛ اجتماعی، کنجکاو و پیرو بینی‌اش است. سگ خانوادگی شاد و پرخوری است که با جمع بودن را دوست دارد، اما حیاط حصاردار لازم است چون یک بوی خوب می‌تواند او را دور کند."
+  }
+ },
+ {
+  "name": "Bloodhound",
+  "slug": "bloodhound",
+  "classDir": "n02088466-bloodhound",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Western Europe (Belgium and France)",
+   "temperament": [
+    "Gentle",
+    "patient",
+    "determined"
+   ],
+   "physical": "Wrinkled skin, long drooping ears, deep-set eyes",
+   "description": "Famed for the most sensitive nose of any dog, the Bloodhound has been used for centuries to follow scent trails, including in search work. Off the trail it is gentle, affectionate and a little droopy and dribbly, with a determination to match."
+  },
+  "fa": {
+   "name": "بلادهوند",
+   "origin": "اروپای غربی (بلژیک و فرانسه)",
+   "temperament": [
+    "ملایم",
+    "صبور",
+    "مصمم"
+   ],
+   "physical": "پوست چروکیده، گوش‌های بلند و آویزان، چشم‌های گود",
+   "description": "به حساس‌ترین بینی در میان سگ‌ها شهرت دارد و قرن‌هاست برای دنبال‌کردن رد بو، از جمله در عملیات جست‌وجو، به کار می‌رود. بیرون از ردیابی، مهربان، دوست‌داشتنی و کمی شل و آب‌دهان‌ریز است، با پشتکاری هم‌اندازه‌ی بینی‌اش."
+  }
+ },
+ {
+  "name": "Bluetick",
+  "slug": "bluetick",
+  "classDir": "n02088632-bluetick",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States",
+   "temperament": [
+    "Energetic",
+    "devoted",
+    "vocal"
+   ],
+   "physical": "Dark blue-grey ticked coat on black, long ears, deep voice",
+   "description": "The Bluetick Coonhound was bred in the American South to trail raccoons through the night. Its mottled blue coat is striking and its bay carries for miles; it is devoted and affectionate, but it needs a lot of running room and a job."
+  },
+  "fa": {
+   "name": "بلوتیک",
+   "origin": "ایالات متحده",
+   "temperament": [
+    "پرانرژی",
+    "وفادار",
+    "پرصدا"
+   ],
+   "physical": "پوشش خال‌دار آبی‌خاکستری روی سیاه، گوش‌های بلند، صدایی عمیق",
+   "description": "بلوتیک کونهوند را در جنوب آمریکا برای ردیابی راکون در شب پرورش داده‌اند. پوشش لکه‌دار آبی‌اش چشمگیر است و پارسش کیلومترها می‌رود؛ وفادار و مهربان است، اما فضای زیاد برای دویدن و یک کار می‌خواهد."
+  }
+ },
+ {
+  "name": "Black-and-tan coonhound",
+  "slug": "black-and-tan-coonhound",
+  "classDir": "n02089078-black-and-tan_coonhound",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States",
+   "temperament": [
+    "Easygoing",
+    "friendly",
+    "tenacious"
+   ],
+   "physical": "Glossy black coat with tan markings, long droopy ears",
+   "description": "An American hound bred for night hunting, with a nose built for long, patient tracking. Indoors it is calm, friendly and easygoing; on a scent it is single-minded, so it needs exercise and secure fencing."
+  },
+  "fa": {
+   "name": "کونهوند سیاه و برنزه",
+   "origin": "ایالات متحده",
+   "temperament": [
+    "آسان‌گیر",
+    "دوستانه",
+    "سمج"
+   ],
+   "physical": "پوشش براق سیاه با نشان‌های برنزه، گوش‌های بلند و آویزان",
+   "description": "سگ شکاری آمریکایی برای شکار شبانه که بینی‌اش برای ردیابی طولانی و صبورانه ساخته شده است. در خانه آرام، دوستانه و آسان‌گیر است؛ روی یک رد بو یک‌دنده می‌شود، پس ورزش و حصار امن لازم دارد."
+  }
+ },
+ {
+  "name": "Walker hound",
+  "slug": "walker-hound",
+  "classDir": "n02089867-Walker_hound",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States",
+   "temperament": [
+    "Energetic",
+    "intelligent",
+    "vocal"
+   ],
+   "physical": "Tricolour coat, lean athletic body, drooping ears",
+   "description": "Known today as the Treeing Walker Coonhound, this lean American hound is fast, clever and determined. It was bred to chase game up a tree and announce it loudly, and it thrives with plenty of activity and company."
+  },
+  "fa": {
+   "name": "واکر هوند",
+   "origin": "ایالات متحده",
+   "temperament": [
+    "پرانرژی",
+    "باهوش",
+    "پرصدا"
+   ],
+   "physical": "پوشش سه‌رنگ، بدنی لاغر و ورزیده، گوش‌های آویزان",
+   "description": "امروزه «تریینگ واکر کونهوند» نامیده می‌شود؛ سگ شکاری لاغر و تیزهوش آمریکایی که سریع و مصمم است. برای دنبال‌کردن شکار تا بالای درخت و اعلام بلند آن پرورش یافته و با فعالیت زیاد و همراهی شکوفا می‌شود."
+  }
+ },
+ {
+  "name": "English foxhound",
+  "slug": "english-foxhound",
+  "classDir": "n02089973-English_foxhound",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Sociable",
+    "tolerant",
+    "active"
+   ],
+   "physical": "Muscular athletic build, short dense coat usually tricolour",
+   "description": "Bred to hunt foxes in packs, the English Foxhound is built for stamina and for living with other dogs. It is friendly, tolerant and tireless, happiest with company and room to run rather than in a quiet flat."
+  },
+  "fa": {
+   "name": "فاکس‌هوند انگلیسی",
+   "origin": "انگلستان",
+   "temperament": [
+    "اجتماعی",
+    "بردبار",
+    "فعال"
+   ],
+   "physical": "بدنی عضلانی و ورزیده، پوشش کوتاه و پرپشت اغلب سه‌رنگ",
+   "description": "فاکس‌هوند انگلیسی برای شکار روباه در گروه پرورش یافته، با استقامت زیاد و عادت به زندگی با سگ‌های دیگر. دوستانه، بردبار و خستگی‌ناپذیر است و در جمع و با فضای دویدن شادتر است تا در یک آپارتمان ساکت."
+  }
+ },
+ {
+  "name": "Redbone",
+  "slug": "redbone",
+  "classDir": "n02090379-redbone",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States",
+   "temperament": [
+    "Even-tempered",
+    "affectionate",
+    "athletic"
+   ],
+   "physical": "Solid rich red short coat, long ears",
+   "description": "The Redbone Coonhound is an American hunting hound with a solid red coat and a smooth, graceful way of moving. It is more even-tempered than many hounds, affectionate with its family, and loves long days outdoors."
+  },
+  "fa": {
+   "name": "ردبون (کونهوند)",
+   "origin": "ایالات متحده",
+   "temperament": [
+    "آرام‌خو",
+    "مهربان",
+    "ورزشکار"
+   ],
+   "physical": "پوشش کوتاه قرمز یک‌دست و پررنگ، گوش‌های بلند",
+   "description": "ردبون کونهوند سگ شکاری آمریکایی با پوشش قرمز یک‌دست و حرکتی نرم و زیباست. از بسیاری از سگ‌های شکاری آرام‌خوتر است، با خانواده‌اش مهربان است و روزهای طولانی در بیرون را دوست دارد."
+  }
+ },
+ {
+  "name": "Borzoi",
+  "slug": "borzoi",
+  "classDir": "n02090622-borzoi",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Russia",
+   "temperament": [
+    "Calm",
+    "gentle",
+    "independent"
+   ],
+   "physical": "Very tall and narrow, long silky coat",
+   "description": "The Russian wolfhound was bred for Russian nobility to chase game across open ground, and it is built like an aristocratic sprinter. At home it is quiet, gentle and cat-like; outdoors it needs a fenced space and has a strong chase instinct."
+  },
+  "fa": {
+   "name": "بورزوی",
+   "origin": "روسیه",
+   "temperament": [
+    "آرام",
+    "ملایم",
+    "مستقل"
+   ],
+   "physical": "بسیار بلند و باریک، پوشش بلند و ابریشمی",
+   "description": "گرگ‌هوند روسی را برای اشراف روسیه جهت دنبال‌کردن شکار در زمین باز پرورش داده‌اند و هیکلی چون دونده‌ی اشرافی دارد. در خانه ساکت، ملایم و گربه‌وار است؛ بیرون از خانه به محوطه‌ی حصاردار نیاز دارد و غریزه‌ی تعقیب قوی‌ای دارد."
+  }
+ },
+ {
+  "name": "Irish wolfhound",
+  "slug": "irish-wolfhound",
+  "classDir": "n02090721-Irish_wolfhound",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Gentle",
+    "patient",
+    "dignified"
+   ],
+   "physical": "Among the tallest breeds, rough wiry coat",
+   "description": "One of the tallest dog breeds, once bred to hunt wolves and elk, the Irish Wolfhound is the classic gentle giant. It is patient and dignified, usually mild with children, and needs space, along with a sturdy sofa."
+  },
+  "fa": {
+   "name": "گرگ‌هوند ایرلندی",
+   "origin": "ایرلند",
+   "temperament": [
+    "ملایم",
+    "صبور",
+    "باوقار"
+   ],
+   "physical": "از بلندقدترین نژادها، پوشش زبر و سیمی",
+   "description": "یکی از بلندقدترین نژادهای سگ که زمانی برای شکار گرگ و گوزن پرورش یافته بود و نمونه‌ی «غول مهربان» است. صبور و باوقار است، معمولاً با کودکان ملایم است و علاوه بر فضا، یک مبل محکم هم می‌خواهد."
+  }
+ },
+ {
+  "name": "Italian greyhound",
+  "slug": "italian-greyhound",
+  "classDir": "n02091032-Italian_greyhound",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Mediterranean (Italy)",
+   "temperament": [
+    "Sensitive",
+    "affectionate",
+    "playful"
+   ],
+   "physical": "Miniature greyhound build, fine short coat, delicate frame",
+   "description": "A miniature sighthound adored by Renaissance nobles, the Italian Greyhound sprints like a racer and cuddles like a lapdog. It is sensitive and affectionate, and with its thin coat it likes a warm blanket."
+  },
+  "fa": {
+   "name": "گری‌هوند ایتالیایی",
+   "origin": "مدیترانه (ایتالیا)",
+   "temperament": [
+    "حساس",
+    "مهربان",
+    "بازیگوش"
+   ],
+   "physical": "هیکل شبیه گری‌هوند کوچک‌شده، پوشش کوتاه و نازک، اندامی ظریف",
+   "description": "سگ شکاری دیداری مینیاتوری که اشراف دوره‌ی رنسانس عاشقش بودند. مثل مسابقه‌دهنده می‌دود و مثل سگ‌های بغل‌نشین ناز می‌کند. حساس و مهربان است و با پوشش نازکش یک پتوی گرم را دوست دارد."
+  }
+ },
+ {
+  "name": "Whippet",
+  "slug": "whippet",
+  "classDir": "n02091134-whippet",
+  "size": "Medium",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "adaptable",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Gentle",
+    "calm",
+    "affectionate"
+   ],
+   "physical": "Lean, streamlined, deep chest, short smooth coat",
+   "description": "Nicknamed the \"poor man's racehorse\", the Whippet is one of the fastest dogs for its size. After a sprint it turns into a quiet, gentle couch companion, which makes it a surprisingly easy housemate."
+  },
+  "fa": {
+   "name": "ویپت",
+   "origin": "انگلستان",
+   "temperament": [
+    "ملایم",
+    "آرام",
+    "مهربان"
+   ],
+   "physical": "لاغر و آیرودینامیک، سینه‌ی عمیق، پوشش کوتاه و صاف",
+   "description": "به «اسب مسابقه‌ی فقیران» ملقب است و برای اندازه‌اش یکی از سریع‌ترین سگ‌هاست. پس از یک دوی سرعت، به همدمی آرام و ملایم روی مبل تبدیل می‌شود و همین او را هم‌خانه‌ای شگفت‌انگیز راحت می‌کند."
+  }
+ },
+ {
+  "name": "Ibizan hound",
+  "slug": "ibizan-hound",
+  "classDir": "n02091244-Ibizan_hound",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Spain (Balearic Islands)",
+   "temperament": [
+    "Quiet",
+    "independent",
+    "playful"
+   ],
+   "physical": "Slim build, huge erect ears, red and white short coat",
+   "description": "An elegant hunting hound from the island of Ibiza, with enormous radar-like ears and a remarkable spring. It is quiet, playful and a little independent, and it needs a very secure fence because it can jump high."
+  },
+  "fa": {
+   "name": "هوند ایبیزایی",
+   "origin": "اسپانیا (جزایر بالئار)",
+   "temperament": [
+    "آرام",
+    "مستقل",
+    "بازیگوش"
+   ],
+   "physical": "اندامی باریک، گوش‌های بسیار بزرگ و ایستاده، پوشش کوتاه قرمز و سفید",
+   "description": "سگ شکاری زیبا از جزیره‌ی ایبیزا، با گوش‌های رادارمانند و جهش شگفت‌انگیز. آرام، بازیگوش و کمی مستقل است و چون می‌تواند بالا بپرد، به حصار بسیار امن نیاز دارد."
+  }
+ },
+ {
+  "name": "Norwegian elkhound",
+  "slug": "norwegian-elkhound",
+  "classDir": "n02091467-Norwegian_elkhound",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Norway",
+   "temperament": [
+    "Bold",
+    "loyal",
+    "energetic"
+   ],
+   "physical": "Thick grey double coat, curled tail, wolf-like face",
+   "description": "A spitz-type hunter used in Norway to track moose, called elk there. Sturdy, bold and loyal with a thick grey coat made for cold weather, it is energetic outdoors and devoted to its family."
+  },
+  "fa": {
+   "name": "الک‌هوند نروژی",
+   "origin": "نروژ",
+   "temperament": [
+    "بی‌باک",
+    "وفادار",
+    "پرانرژی"
+   ],
+   "physical": "پوشش دولایه‌ی ضخیم خاکستری، دم حلقه‌شده، صورتی گرگ‌مانند",
+   "description": "شکاری از نوع اسپیتز که در نروژ برای ردیابی گوزن (که «الک» نامیده می‌شود) به کار می‌رفت. محکم، بی‌باک و وفادار است، با پوششی خاکستری و ضخیم برای هوای سرد؛ بیرون از خانه پرانرژی و نسبت به خانواده‌اش دلبسته است."
+  }
+ },
+ {
+  "name": "Otterhound",
+  "slug": "otterhound",
+  "classDir": "n02091635-otterhound",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Friendly",
+    "boisterous",
+    "amiable"
+   ],
+   "physical": "Rough shaggy coat, big webbed feet, long ears",
+   "description": "A rare scent hound bred to hunt otters along English rivers, with a rough, water-shedding coat and webbed feet. It is boisterous and amiable, loves to swim and sniff, and makes a cheerful if shaggy companion."
+  },
+  "fa": {
+   "name": "اوترهوند",
+   "origin": "انگلستان",
+   "temperament": [
+    "دوستانه",
+    "پرهیاهو",
+    "خوش‌خلق"
+   ],
+   "physical": "پوشش زبر و پشمالو، پنجه‌های بزرگ و پرده‌دار، گوش‌های بلند",
+   "description": "سگ ردیاب کمیاب که برای شکار سمور آبی در رودخانه‌های انگلستان پرورش یافته، با پوششی زبر و آب‌گریز و پنجه‌های پرده‌دار. پرهیاهو و خوش‌خلق است، شنا و بوکشیدن را دوست دارد و همدمی شاد، هرچند پشمالو، می‌شود."
+  }
+ },
+ {
+  "name": "Saluki",
+  "slug": "saluki",
+  "classDir": "n02091831-Saluki",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Middle East",
+   "temperament": [
+    "Reserved",
+    "gentle",
+    "independent"
+   ],
+   "physical": "Slender build, feathered ears and tail, very fast",
+   "description": "One of the oldest sighthound breeds, prized across the Middle East for hunting by sight and speed. The Saluki is elegant, quiet and reserved with strangers, but gentle and affectionate with its own people."
+  },
+  "fa": {
+   "name": "سالوکی",
+   "origin": "خاورمیانه",
+   "temperament": [
+    "کم‌حرف",
+    "ملایم",
+    "مستقل"
+   ],
+   "physical": "بدنی باریک، گوش‌ها و دم پرمو، بسیار سریع",
+   "description": "یکی از قدیمی‌ترین نژادهای سگ شکاری دیداری که در سراسر خاورمیانه برای شکار با دید و سرعت ارزشمند بود. زیبا، ساکت و با غریبه‌ها کم‌حرف است، اما با صاحبانش ملایم و مهربان."
+  }
+ },
+ {
+  "name": "Scottish deerhound",
+  "slug": "scottish-deerhound",
+  "classDir": "n02092002-Scottish_deerhound",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Gentle",
+    "dignified",
+    "polite"
+   ],
+   "physical": "Tall and lean, rough wiry coat",
+   "description": "Bred to hunt red deer in the Scottish Highlands, the Deerhound is a graceful giant with a shaggy, weatherproof coat. It is gentle, polite and surprisingly mellow indoors, though it needs space and should never be off lead near wildlife."
+  },
+  "fa": {
+   "name": "دیرهوند اسکاتلندی",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "ملایم",
+    "باوقار",
+    "مؤدب"
+   ],
+   "physical": "بلند و لاغر، پوشش زبر و سیمی",
+   "description": "برای شکار گوزن سرخ در ارتفاعات اسکاتلند پرورش یافته؛ غولی ظریف با پوششی پشمالو و مقاوم در برابر هوا. ملایم، مؤدب و در خانه شگفت‌انگیز آرام است، اما فضا لازم دارد و نباید نزدیک حیات‌وحش بدون قلاده باشد."
+  }
+ },
+ {
+  "name": "Weimaraner",
+  "slug": "weimaraner",
+  "classDir": "n02092339-Weimaraner",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Energetic",
+    "intelligent",
+    "devoted"
+   ],
+   "physical": "Sleek silver-grey coat, amber or blue-grey eyes",
+   "description": "Nicknamed the \"grey ghost\", the Weimaraner was bred in Germany as a versatile gundog, and its silvery coat and pale eyes are unforgettable. It is intelligent and very attached to its people, and it needs lots of exercise and company."
+  },
+  "fa": {
+   "name": "وایمارانر",
+   "origin": "آلمان",
+   "temperament": [
+    "پرانرژی",
+    "باهوش",
+    "وفادار"
+   ],
+   "physical": "پوشش براق خاکستری نقره‌ای، چشم‌های کهربایی یا آبی‌خاکستری",
+   "description": "به «روح خاکستری» معروف است؛ در آلمان به‌عنوان سگ شکاری همه‌کاره پرورش یافته و پوشش نقره‌ای و چشم‌های روشنش فراموش‌نشدنی است. باهوش و بسیار وابسته به صاحبش است و به ورزش و همراهی فراوان نیاز دارد."
+  }
+ },
+ {
+  "name": "Staffordshire bullterrier",
+  "slug": "staffordshire-bullterrier",
+  "classDir": "n02093256-Staffordshire_bullterrier",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Courageous",
+    "affectionate",
+    "clever"
+   ],
+   "physical": "Muscular stocky build, short smooth coat, broad head",
+   "description": "A muscular English terrier whose affection for its family is as big as its grin. It is courageous, clever and wonderfully enthusiastic, and does best with an active home, early socialisation and consistent training."
+  },
+  "fa": {
+   "name": "استافوردشایر بول تریر",
+   "origin": "انگلستان",
+   "temperament": [
+    "شجاع",
+    "مهربان",
+    "باهوش"
+   ],
+   "physical": "بدنی عضلانی و کوتاه، پوشش کوتاه و صاف، سر پهن",
+   "description": "تریر عضلانی انگلیسی که محبتش به خانواده به اندازه‌ی لبخندش بزرگ است. شجاع، باهوش و به‌طرز دوست‌داشتنی مشتاق است و در خانه‌ی فعال، با اجتماعی‌سازی زودهنگام و آموزش پیوسته بهتر عمل می‌کند."
+  }
+ },
+ {
+  "name": "American Staffordshire terrier",
+  "slug": "american-staffordshire-terrier",
+  "classDir": "n02093428-American_Staffordshire_terrier",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States",
+   "temperament": [
+    "Confident",
+    "loyal",
+    "people-oriented"
+   ],
+   "physical": "Muscular build, broad skull, short glossy coat",
+   "description": "Developed in the United States from bull-and-terrier stock, this strong, athletic dog is confident, loyal and very people-oriented. With good socialisation and training it is a devoted, eager-to-please family companion."
+  },
+  "fa": {
+   "name": "آمریکن استافوردشایر تریر",
+   "origin": "ایالات متحده",
+   "temperament": [
+    "مطمئن",
+    "وفادار",
+    "انسان‌دوست"
+   ],
+   "physical": "بدنی عضلانی، جمجمه‌ی پهن، پوشش کوتاه و براق",
+   "description": "این سگ قوی و ورزشکار که در آمریکا از نژادهای بول و تریر پرورش یافته، مطمئن، وفادار و بسیار انسان‌دوست است. با اجتماعی‌سازی و آموزش خوب، همدم خانوادگی فداکار و مشتاقِ خوشحال‌کردن می‌شود."
+  }
+ },
+ {
+  "name": "Bedlington terrier",
+  "slug": "bedlington-terrier",
+  "classDir": "n02093647-Bedlington_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Mild",
+    "spirited",
+    "affectionate"
+   ],
+   "physical": "Lamb-like look with a curly topknot and an arched back",
+   "description": "Named after the Northumberland town of Bedlington, this terrier looks like a lamb but runs like a greyhound. It is mild and affectionate at home, spirited outdoors, and its curly coat needs regular trimming."
+  },
+  "fa": {
+   "name": "بدلینگتون تریر",
+   "origin": "انگلستان",
+   "temperament": [
+    "ملایم",
+    "سرزنده",
+    "مهربان"
+   ],
+   "physical": "ظاهری شبیه بره با کلاهک موی فرفری و پشتی قوس‌دار",
+   "description": "نامش از شهر بدلینگتون در نورثامبرلند است؛ تریری که شبیه بره است اما مثل گری‌هوند می‌دود. در خانه ملایم و مهربان و بیرون سرزنده است و پوشش فرفری‌اش به کوتاه‌کردن منظم نیاز دارد."
+  }
+ },
+ {
+  "name": "Border terrier",
+  "slug": "border-terrier",
+  "classDir": "n02093754-Border_terrier",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England and Scotland (border region)",
+   "temperament": [
+    "Affectionate",
+    "hardy",
+    "adaptable"
+   ],
+   "physical": "Wiry weather-resistant coat, otter-shaped head",
+   "description": "Bred along the English-Scottish border to follow horses and drive foxes from their dens, the Border Terrier is hardy, adaptable and cheerful. It is one of the more easygoing terriers, affectionate with family and happy on a long walk."
+  },
+  "fa": {
+   "name": "بوردر تریر",
+   "origin": "انگلستان و اسکاتلند (منطقه‌ی مرزی)",
+   "temperament": [
+    "مهربان",
+    "سرسخت",
+    "سازگار"
+   ],
+   "physical": "پوشش سیمی مقاوم در برابر هوا، سری به شکل سمور",
+   "description": "بوردر تریر در مرز انگلستان و اسکاتلند پرورش یافت تا همراه اسب‌ها برود و روباه‌ها را از لانه بیرون براند؛ سرسخت، سازگار و شاد است. از تریرهای آسان‌گیرتر است، با خانواده مهربان و از یک پیاده‌روی طولانی خوشحال."
+  }
+ },
+ {
+  "name": "Kerry blue terrier",
+  "slug": "kerry-blue-terrier",
+  "classDir": "n02093859-Kerry_blue_terrier",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Spirited",
+    "alert",
+    "playful"
+   ],
+   "physical": "Soft wavy blue-grey coat, beard",
+   "description": "An Irish all-rounder whose soft, wavy coat turns from black puppy fur to distinctive blue-grey. Spirited, alert and playful, it is a loyal family dog with a terrier's determination that needs grooming and firm, fun training."
+  },
+  "fa": {
+   "name": "کری بلو تریر",
+   "origin": "ایرلند",
+   "temperament": [
+    "پرجنب‌وجوش",
+    "هوشیار",
+    "بازیگوش"
+   ],
+   "physical": "پوشش نرم و موج‌دار آبی‌خاکستری، ریش",
+   "description": "همه‌فن‌حریفی ایرلندی که پوشش نرم و موج‌دارش از موی سیاه بچگی به آبی‌خاکستری متمایز تبدیل می‌شود. پرجنب‌وجوش، هوشیار و بازیگوش و سگ خانوادگی وفادار است، با سماجت تریرها؛ آرایش و آموزش قاطع اما سرگرم‌کننده می‌خواهد."
+  }
+ },
+ {
+  "name": "Irish terrier",
+  "slug": "irish-terrier",
+  "classDir": "n02093991-Irish_terrier",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Bold",
+    "loyal",
+    "spirited"
+   ],
+   "physical": "Wiry red coat, long head with beard",
+   "description": "A dashing red terrier known for its fiery courage and fierce loyalty to its family. It is bold, spirited and affectionate, with a daredevil streak that makes training and plenty of activity important."
+  },
+  "fa": {
+   "name": "تریر ایرلندی",
+   "origin": "ایرلند",
+   "temperament": [
+    "بی‌باک",
+    "وفادار",
+    "سرزنده"
+   ],
+   "physical": "پوشش سیمی قرمز، سری دراز با ریش",
+   "description": "تریر قرمز و باشکوهی که به شجاعت آتشین و وفاداری شدیدش به خانواده معروف است. بی‌باک، سرزنده و مهربان است و روحیه‌ی ماجراجویی‌اش آموزش و فعالیت فراوان را مهم می‌کند."
+  }
+ },
+ {
+  "name": "Norfolk terrier",
+  "slug": "norfolk-terrier",
+  "classDir": "n02094114-Norfolk_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Fearless",
+    "affectionate",
+    "sociable"
+   ],
+   "physical": "Wiry coat, folded drop ears",
+   "description": "A small, sturdy terrier with folded ears (its close cousin the Norwich has upright ones). It is fearless for its size, friendly and sociable, and it enjoys company, digging and a good walk."
+  },
+  "fa": {
+   "name": "نورفولک تریر",
+   "origin": "انگلستان",
+   "temperament": [
+    "بی‌باک",
+    "مهربان",
+    "اجتماعی"
+   ],
+   "physical": "پوشش سیمی، گوش‌های تاخورده",
+   "description": "تریر کوچک و محکمی با گوش‌های تاخورده (پسرعمویش نورویچ گوش‌های ایستاده دارد). نسبت به اندازه‌اش بی‌باک است، دوستانه و اجتماعی، و همراهی، کندن خاک و یک پیاده‌روی خوب را دوست دارد."
+  }
+ },
+ {
+  "name": "Norwich terrier",
+  "slug": "norwich-terrier",
+  "classDir": "n02094258-Norwich_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Gutsy",
+    "affectionate",
+    "sociable"
+   ],
+   "physical": "Wiry red, wheaten or black-and-tan coat, upright ears",
+   "description": "A small, tough terrier with prick ears and a big heart. Gutsy but friendly, it gets on well with people and other dogs, and it is happy in a small home as long as it gets out to sniff and play."
+  },
+  "fa": {
+   "name": "نورویچ تریر",
+   "origin": "انگلستان",
+   "temperament": [
+    "دل‌دار",
+    "مهربان",
+    "اجتماعی"
+   ],
+   "physical": "پوشش سیمی قرمز، گندمی یا سیاه‌وبرنزه، گوش‌های ایستاده",
+   "description": "تریر کوچک و سرسختی با گوش‌های ایستاده و قلبی بزرگ. دل‌دار اما دوستانه است، با آدم‌ها و سگ‌های دیگر خوب کنار می‌آید و در خانه‌ی کوچک هم خوشحال است، به شرط اینکه بیرون برود و بو بکشد و بازی کند."
+  }
+ },
+ {
+  "name": "Yorkshire terrier",
+  "slug": "yorkshire-terrier",
+  "classDir": "n02094433-Yorkshire_terrier",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England (Yorkshire)",
+   "temperament": [
+    "Bold",
+    "confident",
+    "affectionate"
+   ],
+   "physical": "Long silky blue-and-tan coat parted down the back",
+   "description": "Born as a ratter in the mills of Victorian Yorkshire, the Yorkie swapped factories for laps without losing its attitude. It is bold, confident and affectionate, with a silky coat that needs daily brushing."
+  },
+  "fa": {
+   "name": "یورکشایر تریر",
+   "origin": "انگلستان (یورکشایر)",
+   "temperament": [
+    "جسور",
+    "مطمئن",
+    "مهربان"
+   ],
+   "physical": "پوشش بلند و ابریشمی آبی‌برنزه که از وسط پشت شانه می‌شود",
+   "description": "در کارخانه‌های ریسندگی یورکشایرِ عصر ویکتوریا به‌عنوان موش‌گیر متولد شد؛ یورکی کارخانه را با دامن عوض کرد، اما روحیه‌اش را نه. جسور، مطمئن و مهربان است و پوشش ابریشمی‌اش شانه‌ی روزانه می‌خواهد."
+  }
+ },
+ {
+  "name": "Wire-haired fox terrier",
+  "slug": "wire-haired-fox-terrier",
+  "classDir": "n02095314-wire-haired_fox_terrier",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Lively",
+    "brave",
+    "friendly"
+   ],
+   "physical": "Wiry mostly-white coat with markings, V-shaped folded ears",
+   "description": "Bred to bolt foxes from their dens, this lively terrier is quick, brave and always ready for action. It is friendly and clownish with its family, needs plenty of exercise, and its wiry coat benefits from regular grooming."
+  },
+  "fa": {
+   "name": "فاکس تریر مو‌سیمی",
+   "origin": "انگلستان",
+   "temperament": [
+    "سرزنده",
+    "شجاع",
+    "دوستانه"
+   ],
+   "physical": "پوشش سیمی اغلب سفید با نشان‌ها، گوش‌های تاخورده‌ی V شکل",
+   "description": "برای بیرون راندن روباه از لانه پرورش یافته؛ تریری سرزنده، چابک، شجاع و همیشه آماده‌ی عمل. با خانواده دوستانه و شوخ است، ورزش زیاد می‌خواهد و پوشش سیمی‌اش از آرایش منظم سود می‌برد."
+  }
+ },
+ {
+  "name": "Lakeland terrier",
+  "slug": "lakeland-terrier",
+  "classDir": "n02095570-Lakeland_terrier",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England (Lake District)",
+   "temperament": [
+    "Confident",
+    "friendly",
+    "bold"
+   ],
+   "physical": "Wiry coat, rectangular outline",
+   "description": "Bred in the English Lake District to protect sheep from foxes, the Lakeland is tough, tidy and full of confidence. It is friendly with family, enthusiastic about walks, and an energetic character in a compact package."
+  },
+  "fa": {
+   "name": "لیک‌لند تریر",
+   "origin": "انگلستان (ناحیه‌ی دریاچه‌ها)",
+   "temperament": [
+    "مطمئن",
+    "دوستانه",
+    "بی‌باک"
+   ],
+   "physical": "پوشش سیمی، اندامی مستطیلی",
+   "description": "در ناحیه‌ی دریاچه‌های انگلستان برای محافظت از گوسفندان در برابر روباه‌ها پرورش یافته؛ سرسخت، مرتب و سرشار از اعتماد به نفس. با خانواده دوستانه است، برای پیاده‌روی مشتاق و شخصیتی پرانرژی در بسته‌ای کوچک دارد."
+  }
+ },
+ {
+  "name": "Sealyham terrier",
+  "slug": "sealyham-terrier",
+  "classDir": "n02095889-Sealyham_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Wales",
+   "temperament": [
+    "Spirited",
+    "calm",
+    "loyal"
+   ],
+   "physical": "Long low body, white wiry coat",
+   "description": "Developed on the Sealyham estate in Wales, this stocky terrier is a rare and characterful companion. It is spirited yet calmer than many terriers, loyal to its family, and sports a white coat and a distinguished beard."
+  },
+  "fa": {
+   "name": "سیلیهام تریر",
+   "origin": "ولز",
+   "temperament": [
+    "سرزنده",
+    "آرام",
+    "وفادار"
+   ],
+   "physical": "بدنی دراز و کوتاه‌قد، پوشش سیمی سفید",
+   "description": "در املاک سیلیهام در ولز پرورش یافته؛ تریری کمیاب با شخصیت خاص. سرزنده اما آرام‌تر از بسیاری تریرها، وفادار به خانواده و دارای پوشش سفید و ریشی آراسته است."
+  }
+ },
+ {
+  "name": "Airedale",
+  "slug": "airedale",
+  "classDir": "n02096051-Airedale",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England (Yorkshire)",
+   "temperament": [
+    "Confident",
+    "outgoing",
+    "clever"
+   ],
+   "physical": "Wiry tan-and-black coat, beard",
+   "description": "Often called the \"king of terriers\", the Airedale is the largest of the terrier breeds. It is confident, outgoing and clever, with a terrier's independent streak, and it enjoys being involved in everything the family does."
+  },
+  "fa": {
+   "name": "ایردیل تریر",
+   "origin": "انگلستان (یورکشایر)",
+   "temperament": [
+    "مطمئن",
+    "اجتماعی",
+    "باهوش"
+   ],
+   "physical": "پوشش سیمی برنزه‌سیاه، ریش",
+   "description": "اغلب «پادشاه تریرها» نامیده می‌شود و بزرگ‌ترین نژاد تریر است. مطمئن، اجتماعی و باهوش است، با روحیه‌ی مستقل تریرها، و دوست دارد در همه‌ی کارهای خانواده شرکت کند."
+  }
+ },
+ {
+  "name": "Cairn",
+  "slug": "cairn",
+  "classDir": "n02096177-cairn",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Cheerful",
+    "curious",
+    "hardy"
+   ],
+   "physical": "Shaggy weather-resistant coat, perky ears",
+   "description": "A small Scottish terrier bred to hunt among cairns, the heaps of stones on the Highlands. Cheerful, curious and hardy, it is the breed of Toto in The Wizard of Oz, and it makes a lively, loyal little companion."
+  },
+  "fa": {
+   "name": "کرن تریر",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "شاد",
+    "کنجکاو",
+    "سرسخت"
+   ],
+   "physical": "پوشش پشمالو و مقاوم در برابر هوا، گوش‌های سیخ",
+   "description": "تریر کوچک اسکاتلندی که برای شکار در میان «کرن»ها، توده‌های سنگ ارتفاعات، پرورش یافته است. شاد، کنجکاو و سرسخت است؛ نژاد «توتو» در جادوگر شهر اوز، و همدمی سرزنده و وفادار می‌شود."
+  }
+ },
+ {
+  "name": "Australian terrier",
+  "slug": "australian-terrier",
+  "classDir": "n02096294-Australian_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Australia",
+   "temperament": [
+    "Spirited",
+    "loyal",
+    "alert"
+   ],
+   "physical": "Rough coat with a topknot",
+   "description": "A small, sturdy terrier developed in Australia for work on farms and in mining towns. It is spirited, loyal and alert, with a rough coat and a soft topknot, and a confident, entertaining personality."
+  },
+  "fa": {
+   "name": "تریر استرالیایی",
+   "origin": "استرالیا",
+   "temperament": [
+    "سرزنده",
+    "وفادار",
+    "هوشیار"
+   ],
+   "physical": "پوشش زبر با کلاهک موی نرم",
+   "description": "تریر کوچک و محکمی که در استرالیا برای کار در مزارع و شهرهای معدنی پرورش یافته است. سرزنده، وفادار و هوشیار است، با پوششی زبر و کلاهکی از موی نرم و شخصیتی مطمئن و سرگرم‌کننده."
+  }
+ },
+ {
+  "name": "Dandie Dinmont",
+  "slug": "dandie-dinmont",
+  "classDir": "n02096437-Dandie_Dinmont",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland and England (border region)",
+   "temperament": [
+    "Independent",
+    "dignified",
+    "affectionate"
+   ],
+   "physical": "Long body, short legs, silky topknot",
+   "description": "Named after a character in Sir Walter Scott's novel Guy Mannering, this rare terrier has a long body, short legs and a silky topknot. It is independent and dignified, but affectionate and gentle with its family."
+  },
+  "fa": {
+   "name": "دندی دینمونت",
+   "origin": "اسکاتلند و انگلستان (منطقه‌ی مرزی)",
+   "temperament": [
+    "مستقل",
+    "باوقار",
+    "مهربان"
+   ],
+   "physical": "بدنی دراز، پاهای کوتاه، کلاهک موی ابریشمی",
+   "description": "نامش از شخصیتی در رمان «گای مَنرینگ» نوشته‌ی سر والتر اسکات گرفته شده؛ تریری کمیاب با بدن دراز، پاهای کوتاه و کلاهکی ابریشمی. مستقل و باوقار است، اما با خانواده‌اش مهربان و ملایم."
+  }
+ },
+ {
+  "name": "Boston bull",
+  "slug": "boston-bull",
+  "classDir": "n02096585-Boston_bull",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "United States (Boston)",
+   "temperament": [
+    "Friendly",
+    "bright",
+    "lively"
+   ],
+   "physical": "Compact body, short smooth coat, tuxedo-like markings",
+   "description": "The Boston Terrier is nicknamed the \"American Gentleman\" for its tuxedo-like coat and good manners. It is friendly, bright and lively, a charming apartment companion that loves people and play."
+  },
+  "fa": {
+   "name": "بوستون تریر",
+   "origin": "ایالات متحده (بوستون)",
+   "temperament": [
+    "دوستانه",
+    "باهوش",
+    "سرزنده"
+   ],
+   "physical": "بدنی جمع‌وجور، پوشش کوتاه و صاف، نشان‌هایی شبیه کت‌وشلوار رسمی",
+   "description": "بوستون تریر به‌خاطر پوشش شبیه کت‌وشلوار رسمی و رفتار مؤدبانه «آقای آمریکایی» لقب گرفته است. دوستانه، باهوش و سرزنده است؛ همدمی جذاب برای آپارتمان که مردم و بازی را دوست دارد."
+  }
+ },
+ {
+  "name": "Miniature schnauzer",
+  "slug": "miniature-schnauzer",
+  "classDir": "n02097047-miniature_schnauzer",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Alert",
+    "friendly",
+    "trainable"
+   ],
+   "physical": "Bearded face, bushy eyebrows, wiry coat",
+   "description": "The smallest of the three schnauzer sizes, a lively German farm ratter turned popular companion. It is alert, friendly and easy to train, with a distinctive beard and eyebrows and a wiry coat that needs regular trimming."
+  },
+  "fa": {
+   "name": "شناوزر مینیاتوری",
+   "origin": "آلمان",
+   "temperament": [
+    "هوشیار",
+    "دوستانه",
+    "قابل‌آموزش"
+   ],
+   "physical": "صورت ریش‌دار، ابروهای پرپشت، پوشش سیمی",
+   "description": "کوچک‌ترین اندازه از سه اندازه‌ی شناوزر؛ موش‌گیر سرزنده‌ی مزارع آلمان که به همدمی محبوب تبدیل شد. هوشیار، دوستانه و آموزش‌پذیر است، با ریش و ابروهای ویژه و پوششی سیمی که کوتاه‌کردن منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Giant schnauzer",
+  "slug": "giant-schnauzer",
+  "classDir": "n02097130-giant_schnauzer",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Loyal",
+    "powerful",
+    "intelligent"
+   ],
+   "physical": "Bearded face, wiry black or pepper-and-salt coat",
+   "description": "The largest schnauzer, historically a driving and guard dog on German farms. Powerful, intelligent and loyal to its family, it needs a confident owner, firm training and plenty of mental and physical work."
+  },
+  "fa": {
+   "name": "شناوزر غول‌پیکر",
+   "origin": "آلمان",
+   "temperament": [
+    "وفادار",
+    "نیرومند",
+    "باهوش"
+   ],
+   "physical": "صورت ریش‌دار، پوشش سیمی سیاه یا نمکی‌فلفلی",
+   "description": "بزرگ‌ترین شناوزر که در گذشته در مزارع آلمان برای راندن دام و نگهبانی به کار می‌رفت. نیرومند، باهوش و وفادار به خانواده است و صاحبی مطمئن، آموزش قاطع و کار ذهنی و بدنی فراوان می‌خواهد."
+  }
+ },
+ {
+  "name": "Standard schnauzer",
+  "slug": "standard-schnauzer",
+  "classDir": "n02097209-standard_schnauzer",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Spirited",
+    "smart",
+    "loyal"
+   ],
+   "physical": "Bearded face, wiry pepper-and-salt or black coat",
+   "description": "The original schnauzer: a versatile German farm dog that is sharp, sturdy and devoted. It is spirited and smart, enjoys having a job, and makes a loyal, protective family dog when well trained."
+  },
+  "fa": {
+   "name": "شناوزر استاندارد",
+   "origin": "آلمان",
+   "temperament": [
+    "پرجنب‌وجوش",
+    "زیرک",
+    "وفادار"
+   ],
+   "physical": "صورت ریش‌دار، پوشش سیمی نمکی‌فلفلی یا سیاه",
+   "description": "شناوزر اصیل؛ سگ مزرعه‌ی همه‌کاره‌ی آلمانی که تیز، محکم و فداکار است. پرجنب‌وجوش و زیرک است، داشتن کار را دوست دارد و با آموزش خوب سگ خانوادگی وفادار و محافظی می‌شود."
+  }
+ },
+ {
+  "name": "Scotch terrier",
+  "slug": "scotch-terrier",
+  "classDir": "n02097298-Scotch_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Independent",
+    "confident",
+    "loyal"
+   ],
+   "physical": "Wiry black coat, beard, erect ears, short legs",
+   "description": "The Scottish Terrier, or Scottie, has one of the most recognisable silhouettes in the dog world. It is dignified, independent and fiercely loyal to its family, with a big personality and a no-nonsense terrier spirit."
+  },
+  "fa": {
+   "name": "اسکاتیش تریر",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "مستقل",
+    "مطمئن",
+    "وفادار"
+   ],
+   "physical": "پوشش سیمی سیاه، ریش، گوش‌های ایستاده، پاهای کوتاه",
+   "description": "اسکاتیش تریر یا «اسکاتی» یکی از شناخته‌شده‌ترین سیلوئت‌ها را در دنیای سگ‌ها دارد. باوقار، مستقل و شدیداً وفادار به خانواده است و شخصیتی بزرگ و روحیه‌ی بی‌تعارف تریری دارد."
+  }
+ },
+ {
+  "name": "Tibetan terrier",
+  "slug": "tibetan-terrier",
+  "classDir": "n02097474-Tibetan_terrier",
+  "size": "Medium",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Tibet",
+   "temperament": [
+    "Affectionate",
+    "sensitive",
+    "lively"
+   ],
+   "physical": "Long shaggy double coat, large flat feet",
+   "description": "Despite its name, it is not a true terrier: this shaggy dog was bred in Tibet as a companion and herding dog. It is affectionate, sensitive and lively, with big flat feet made for snow and a long coat that needs regular care."
+  },
+  "fa": {
+   "name": "تریر تبتی",
+   "origin": "تبت",
+   "temperament": [
+    "مهربان",
+    "حساس",
+    "سرزنده"
+   ],
+   "physical": "پوشش دولایه‌ی بلند و پشمالو، پنجه‌های بزرگ و پهن",
+   "description": "با وجود نامش تریر واقعی نیست: این سگ پشمالو در تبت به‌عنوان همدم و سگ گله پرورش یافته است. مهربان، حساس و سرزنده است، پنجه‌های پهنش برای برف ساخته شده و پوشش بلندش مراقبت منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Silky terrier",
+  "slug": "silky-terrier",
+  "classDir": "n02097658-silky_terrier",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Australia",
+   "temperament": [
+    "Friendly",
+    "alert",
+    "spirited"
+   ],
+   "physical": "Long silky blue-and-tan coat",
+   "description": "Developed in Australia, the Silky Terrier is a lively toy terrier with a glossy, flowing blue-and-tan coat. It is friendly, alert and spirited, with a bold terrier heart in a lapdog's body."
+  },
+  "fa": {
+   "name": "سیلکی تریر",
+   "origin": "استرالیا",
+   "temperament": [
+    "دوستانه",
+    "هوشیار",
+    "پرجنب‌وجوش"
+   ],
+   "physical": "پوشش بلند و ابریشمی آبی‌برنزه",
+   "description": "سیلکی تریر که در استرالیا پرورش یافته، تریر اسباب‌بازی سرزنده‌ای با پوشش براق و روان آبی‌برنزه است. دوستانه، هوشیار و پرجنب‌وجوش است؛ قلب جسور یک تریر در بدن یک سگ بغلی."
+  }
+ },
+ {
+  "name": "Soft-coated wheaten terrier",
+  "slug": "soft-coated-wheaten-terrier",
+  "classDir": "n02098105-soft-coated_wheaten_terrier",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Friendly",
+    "happy",
+    "spirited"
+   ],
+   "physical": "Soft wavy wheat-coloured coat",
+   "description": "An Irish farm terrier with a soft, silky, wheat-coloured coat. Friendly and spirited, it is famous for an exuberant greeting that often includes jumping, and it needs daily brushing and plenty of fun."
+  },
+  "fa": {
+   "name": "ویتن تریر مو‌نرم",
+   "origin": "ایرلند",
+   "temperament": [
+    "دوستانه",
+    "شاد",
+    "پرجنب‌وجوش"
+   ],
+   "physical": "پوشش نرم و موج‌دار گندمی",
+   "description": "تریر مزرعه‌ی ایرلندی با پوشش نرم، ابریشمی و گندمی. دوستانه و پرجنب‌وجوش است، به استقبال پرسر و صدایش (که اغلب با پریدن همراه است) شهرت دارد و شانه‌ی روزانه و بازی فراوان می‌خواهد."
+  }
+ },
+ {
+  "name": "West Highland white terrier",
+  "slug": "west-highland-white-terrier",
+  "classDir": "n02098286-West_Highland_white_terrier",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Confident",
+    "cheerful",
+    "independent"
+   ],
+   "physical": "Pure white double coat, upright ears",
+   "description": "The \"Westie\" is a cheerful little Scottish terrier whose white coat is traditionally said to help hunters tell it from its quarry. It is confident, friendly and independent, and loves a lively walk and a good dig."
+  },
+  "fa": {
+   "name": "وستی (وست‌هایلند وایت تریر)",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "مطمئن",
+    "شاد",
+    "مستقل"
+   ],
+   "physical": "پوشش دولایه‌ی کاملاً سفید، گوش‌های ایستاده",
+   "description": "«وستی» تریر کوچک و شاد اسکاتلندی است که می‌گویند پوشش سفیدش به شکارچیان کمک می‌کرد او را از شکار تشخیص دهند. مطمئن، دوستانه و مستقل است و پیاده‌روی پرانرژی و کندن خاک را دوست دارد."
+  }
+ },
+ {
+  "name": "Lhasa",
+  "slug": "lhasa",
+  "classDir": "n02098413-Lhasa",
+  "size": "Small",
+  "energy": "low",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Tibet",
+   "temperament": [
+    "Alert",
+    "confident",
+    "independent"
+   ],
+   "physical": "Long straight heavy coat, dark eyes",
+   "description": "The Lhasa Apso was a watchful indoor sentinel in Tibetan monasteries and homes. It is alert, confident and independent, wary of strangers, and its long, heavy coat needs regular grooming."
+  },
+  "fa": {
+   "name": "لاسا آپسو",
+   "origin": "تبت",
+   "temperament": [
+    "هوشیار",
+    "مطمئن",
+    "مستقل"
+   ],
+   "physical": "پوشش بلند، صاف و سنگین، چشم‌های تیره",
+   "description": "لاسا آپسو نگهبان هوشیار داخل صومعه‌ها و خانه‌های تبت بود. هوشیار، مطمئن و مستقل است، با غریبه‌ها محتاط است و پوشش بلند و سنگینش آرایش منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Flat-coated retriever",
+  "slug": "flat-coated-retriever",
+  "classDir": "n02099267-flat-coated_retriever",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Optimistic",
+    "friendly",
+    "playful"
+   ],
+   "physical": "Sleek black or liver coat, feathered legs",
+   "description": "A famously cheerful retriever that stays puppy-like for years. It is optimistic, friendly and endlessly keen to please, with a sleek black or liver coat and a tail that rarely stops wagging."
+  },
+  "fa": {
+   "name": "رتریور مو‌صاف",
+   "origin": "انگلستان",
+   "temperament": [
+    "خوش‌بین",
+    "دوستانه",
+    "بازیگوش"
+   ],
+   "physical": "پوشش براق سیاه یا قهوه‌ای کبدی، پاهای پرمو",
+   "description": "رتریوری با شادی مشهور که سال‌ها شبیه توله می‌ماند. خوش‌بین، دوستانه و بی‌نهایت مشتاق خوشحال‌کردن است، با پوششی براق و دمی که به‌ندرت از جنباندن می‌ایستد."
+  }
+ },
+ {
+  "name": "Curly-coated retriever",
+  "slug": "curly-coated-retriever",
+  "classDir": "n02099429-curly-coated_retriever",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Confident",
+    "independent",
+    "active"
+   ],
+   "physical": "Tight crisp curls all over",
+   "description": "One of the oldest retriever breeds, recognised by its coat of tight, crisp curls. It is confident, independent and active, a capable water retriever that is loyal to its family but more reserved than a Labrador."
+  },
+  "fa": {
+   "name": "رتریور مو‌فرفری",
+   "origin": "انگلستان",
+   "temperament": [
+    "مطمئن",
+    "مستقل",
+    "فعال"
+   ],
+   "physical": "فرهای ریز و فشرده در سراسر بدن",
+   "description": "یکی از قدیمی‌ترین نژادهای رتریور که با پوشش فرهای فشرده‌اش شناخته می‌شود. مطمئن، مستقل و فعال است؛ رتریور آبی توانا که به خانواده وفادار است اما از لابرادور کم‌حرف‌تر."
+  }
+ },
+ {
+  "name": "Golden retriever",
+  "slug": "golden-retriever",
+  "classDir": "n02099601-golden_retriever",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Friendly",
+    "intelligent",
+    "devoted"
+   ],
+   "physical": "Dense water-repellent golden coat",
+   "description": "Developed in the Scottish Highlands to retrieve waterfowl, the Golden Retriever has become one of the most loved family dogs in the world. It is friendly, intelligent and eager to please, and it loves swimming, fetching and being near its family."
+  },
+  "fa": {
+   "name": "گلدن رتریور",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "دوستانه",
+    "باهوش",
+    "فداکار"
+   ],
+   "physical": "پوشش پرپشت و ضدآب طلایی",
+   "description": "گلدن رتریور که در ارتفاعات اسکاتلند برای آوردن پرندگان آبزی شکارشده پرورش یافت، به یکی از محبوب‌ترین سگ‌های خانوادگی جهان تبدیل شده است. دوستانه، باهوش و مشتاق خوشحال‌کردن است و شنا، آوردن توپ و بودن کنار خانواده را دوست دارد."
+  }
+ },
+ {
+  "name": "Labrador retriever",
+  "slug": "labrador-retriever",
+  "classDir": "n02099712-Labrador_retriever",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Canada (Newfoundland)",
+   "temperament": [
+    "Outgoing",
+    "even-tempered",
+    "eager"
+   ],
+   "physical": "Short dense water-resistant coat, thick \"otter\" tail",
+   "description": "Originating in Newfoundland and refined in Britain, the Labrador is a friendly, trainable all-rounder and a favourite service and family dog. It is outgoing, even-tempered and loves water and food, so keep an eye on the waistline."
+  },
+  "fa": {
+   "name": "لابرادور رتریور",
+   "origin": "کانادا (نیوفاندلند)",
+   "temperament": [
+    "اجتماعی",
+    "آرام‌خو",
+    "مشتاق"
+   ],
+   "physical": "پوشش کوتاه و پرپشت ضدآب، دم ضخیم «سمورمانند»",
+   "description": "لابرادور که از نیوفاندلند آمده و در بریتانیا اصلاح شده، سگ دوستانه، آموزش‌پذیر و همه‌فن‌حریفی است و از محبوب‌ترین سگ‌های خانوادگی و خدماتی. اجتماعی و آرام‌خوست و آب و غذا را دوست دارد، پس مراقب وزنش باشید."
+  }
+ },
+ {
+  "name": "Chesapeake Bay retriever",
+  "slug": "chesapeake-bay-retriever",
+  "classDir": "n02099849-Chesapeake_Bay_retriever",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "United States (Maryland)",
+   "temperament": [
+    "Loyal",
+    "protective",
+    "determined"
+   ],
+   "physical": "Thick wavy oily coat, brown or sedge shades",
+   "description": "Bred to retrieve ducks from the icy waters of Chesapeake Bay, with a thick, oily coat made for it. It is loyal, determined and a little more protective than other retrievers, and needs exercise and training."
+  },
+  "fa": {
+   "name": "چساپیک بی رتریور",
+   "origin": "ایالات متحده (مریلند)",
+   "temperament": [
+    "وفادار",
+    "محافظ",
+    "مصمم"
+   ],
+   "physical": "پوشش ضخیم، موج‌دار و چرب، رنگ‌های قهوه‌ای یا حنایی",
+   "description": "برای آوردن اردک از آب‌های یخی خلیج چساپیک پرورش یافته و پوشش ضخیم و چربش برای همین ساخته شده است. وفادار، مصمم و کمی محافظ‌تر از رتریورهای دیگر است و ورزش و آموزش لازم دارد."
+  }
+ },
+ {
+  "name": "German short-haired pointer",
+  "slug": "german-short-haired-pointer",
+  "classDir": "n02100236-German_short-haired_pointer",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Enthusiastic",
+    "friendly",
+    "smart"
+   ],
+   "physical": "Short dense liver or liver-and-white coat",
+   "description": "A versatile German gundog that can point, track and retrieve on land and in water. It is enthusiastic, friendly and smart, with endless energy, and it thrives when it has a job and a lot of outdoor time."
+  },
+  "fa": {
+   "name": "پوینتر مو‌کوتاه آلمانی",
+   "origin": "آلمان",
+   "temperament": [
+    "مشتاق",
+    "دوستانه",
+    "زیرک"
+   ],
+   "physical": "پوشش کوتاه و پرپشت قهوه‌ای کبدی یا قهوه‌ای کبدی و سفید",
+   "description": "سگ شکاری همه‌کاره‌ی آلمانی که می‌تواند در خشکی و آب نشان دهد، ردیابی کند و شکار را بیاورد. مشتاق، دوستانه و زیرک است، انرژی بی‌پایان دارد و وقتی کار و زمان زیادی بیرون داشته باشد شکوفا می‌شود."
+  }
+ },
+ {
+  "name": "Vizsla",
+  "slug": "vizsla",
+  "classDir": "n02100583-vizsla",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Hungary",
+   "temperament": [
+    "Affectionate",
+    "energetic",
+    "gentle"
+   ],
+   "physical": "Short rust-gold coat, lean muscular build",
+   "description": "The Hungarian pointer, often called a \"velcro dog\" because it sticks so close to its people. It is affectionate, gentle and full of energy, with a sleek golden-rust coat, and it needs plenty of exercise and company to be happy."
+  },
+  "fa": {
+   "name": "ویژلا",
+   "origin": "مجارستان",
+   "temperament": [
+    "مهربان",
+    "پرانرژی",
+    "ملایم"
+   ],
+   "physical": "پوشش کوتاه طلایی‌زنگاری، بدنی لاغر و عضلانی",
+   "description": "پوینتر مجاری که اغلب «سگ چسب‌دار» نامیده می‌شود چون خیلی نزدیک صاحبانش می‌ماند. مهربان، ملایم و سرشار از انرژی است، با پوششی براق طلایی‌زنگاری، و برای شاد بودن به ورزش و همراهی فراوان نیاز دارد."
+  }
+ },
+ {
+  "name": "English setter",
+  "slug": "english-setter",
+  "classDir": "n02100735-English_setter",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Gentle",
+    "friendly",
+    "easygoing"
+   ],
+   "physical": "Long silky flecked coat, feathered tail",
+   "description": "An elegant bird dog with a beautifully flecked coat, bred to find game and \"set\" quietly. It is gentle, friendly and easygoing at home, but it needs regular exercise and brushing of its feathered coat."
+  },
+  "fa": {
+   "name": "ستر انگلیسی",
+   "origin": "انگلستان",
+   "temperament": [
+    "ملایم",
+    "دوستانه",
+    "آسان‌گیر"
+   ],
+   "physical": "پوشش بلند و ابریشمی خال‌دار، دم پرمو",
+   "description": "سگ شکاری پرنده‌ی زیبا با پوششی خال‌دار که برای پیداکردن شکار و «نشستن» آرام پرورش یافته است. در خانه ملایم، دوستانه و آسان‌گیر است، اما ورزش منظم و شانه‌کردن پوشش پرمویش لازم است."
+  }
+ },
+ {
+  "name": "Irish setter",
+  "slug": "irish-setter",
+  "classDir": "n02100877-Irish_setter",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Outgoing",
+    "playful",
+    "energetic"
+   ],
+   "physical": "Rich mahogany-red silky coat",
+   "description": "A glamorous red bird dog bursting with energy and good humour. The Irish Setter is outgoing, playful and affectionate, stays young at heart for years, and needs lots of running and grooming."
+  },
+  "fa": {
+   "name": "ستر ایرلندی",
+   "origin": "ایرلند",
+   "temperament": [
+    "اجتماعی",
+    "بازیگوش",
+    "پرانرژی"
+   ],
+   "physical": "پوشش ابریشمی قرمز ماهگونی",
+   "description": "سگ شکاری پرنده‌ی قرمز و پرزرق‌وبرق که از انرژی و شوخ‌طبعی لبریز است. ستر ایرلندی اجتماعی، بازیگوش و مهربان است، سال‌ها جوان‌دل می‌ماند و دویدن و آرایش فراوان می‌خواهد."
+  }
+ },
+ {
+  "name": "Gordon setter",
+  "slug": "gordon-setter",
+  "classDir": "n02101006-Gordon_setter",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Confident",
+    "loyal",
+    "alert"
+   ],
+   "physical": "Black-and-tan silky coat",
+   "description": "The black-and-tan setter of Scotland is the sturdiest of the setters. It is confident, steady and loyal, a more serious character than its flashier cousins, with a love of long outdoor days."
+  },
+  "fa": {
+   "name": "گوردون ستر",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "مطمئن",
+    "وفادار",
+    "هوشیار"
+   ],
+   "physical": "پوشش ابریشمی سیاه‌وبرنزه",
+   "description": "ستر سیاه‌وبرنزه‌ی اسکاتلند، محکم‌ترین ستر است. مطمئن، استوار و وفادار است، شخصیتی جدی‌تر از پسرعموهای پرزرق‌وبرق‌ترش دارد و روزهای طولانی بیرون را دوست دارد."
+  }
+ },
+ {
+  "name": "Brittany spaniel",
+  "slug": "brittany-spaniel",
+  "classDir": "n02101388-Brittany_spaniel",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France (Brittany)",
+   "temperament": [
+    "Bright",
+    "upbeat",
+    "energetic"
+   ],
+   "physical": "Orange-and-white or liver-and-white coat, often a very short tail",
+   "description": "Now known simply as the Brittany, a lively bird dog from the French region of Brittany. It is bright, upbeat and eager to please, and it needs a very active family that loves the outdoors."
+  },
+  "fa": {
+   "name": "اسپانیل بریتانی",
+   "origin": "فرانسه (بریتانی)",
+   "temperament": [
+    "باهوش",
+    "شاد",
+    "پرانرژی"
+   ],
+   "physical": "پوشش نارنجی‌سفید یا قهوه‌ای کبدی و سفید، اغلب دمی بسیار کوتاه",
+   "description": "امروز فقط «بریتانی» نامیده می‌شود؛ سگ شکاری پرنده‌ی سرزنده از منطقه‌ی بریتانی فرانسه. باهوش، شاد و مشتاق خوشحال‌کردن است و به خانواده‌ای بسیار فعال که طبیعت را دوست دارد نیاز دارد."
+  }
+ },
+ {
+  "name": "Clumber",
+  "slug": "clumber",
+  "classDir": "n02101556-clumber",
+  "size": "Medium",
+  "energy": "low",
+  "grooming": "high",
+  "living": "house",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Gentle",
+    "loyal",
+    "calm"
+   ],
+   "physical": "Heavy-set, white coat with lemon or orange markings",
+   "description": "A slow-moving, thoughtful spaniel and one of the heaviest of its type, with a plush white coat. The Clumber is gentle, loyal and calm, with a dignified, slightly comical air."
+  },
+  "fa": {
+   "name": "کلامبر اسپانیل",
+   "origin": "انگلستان",
+   "temperament": [
+    "ملایم",
+    "وفادار",
+    "آرام"
+   ],
+   "physical": "بدنی سنگین، پوشش سفید با نشان‌های لیمویی یا نارنجی",
+   "description": "اسپانیلی کندرو و اهل فکر که از سنگین‌ترین‌های نوع خود است و پوششی سفید و نرم دارد. کلامبر ملایم، وفادار و آرام است، با حالتی باوقار و کمی بامزه."
+  }
+ },
+ {
+  "name": "English springer",
+  "slug": "english-springer",
+  "classDir": "n02102040-English_springer",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Friendly",
+    "eager",
+    "playful"
+   ],
+   "physical": "Medium coat, long ears, liver-and-white or black-and-white",
+   "description": "Bred to \"spring\" game from cover, the English Springer Spaniel is a cheerful, eager and affectionate all-rounder. It loves people, water and a job to do, and thrives in an active home."
+  },
+  "fa": {
+   "name": "اسپرینگر اسپانیل انگلیسی",
+   "origin": "انگلستان",
+   "temperament": [
+    "دوستانه",
+    "مشتاق",
+    "بازیگوش"
+   ],
+   "physical": "پوشش متوسط، گوش‌های بلند، قهوه‌ای کبدی‌سفید یا سیاه‌وسفید",
+   "description": "برای بیرون‌پراندن («اسپرینگ») شکار از پوشش گیاهی پرورش یافته؛ اسپانیلی شاد، مشتاق و مهربان و همه‌فن‌حریف. مردم، آب و داشتن کار را دوست دارد و در خانه‌ای فعال شکوفا می‌شود."
+  }
+ },
+ {
+  "name": "Welsh springer spaniel",
+  "slug": "welsh-springer-spaniel",
+  "classDir": "n02102177-Welsh_springer_spaniel",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Wales",
+   "temperament": [
+    "Loyal",
+    "affectionate",
+    "active"
+   ],
+   "physical": "Silky rich red-and-white coat",
+   "description": "A rich red-and-white Welsh spaniel that is loyal, affectionate and active. It is a bit more reserved with strangers than its English cousin and loves working outdoors alongside its family."
+  },
+  "fa": {
+   "name": "اسپرینگر اسپانیل ولزی",
+   "origin": "ولز",
+   "temperament": [
+    "وفادار",
+    "مهربان",
+    "فعال"
+   ],
+   "physical": "پوشش ابریشمی قرمز غنی و سفید",
+   "description": "اسپانیل ولزی قرمزوسفید که وفادار، مهربان و فعال است. با غریبه‌ها کمی محتاط‌تر از پسرعموی انگلیسی‌اش است و کار در فضای باز در کنار خانواده را دوست دارد."
+  }
+ },
+ {
+  "name": "Cocker spaniel",
+  "slug": "cocker-spaniel",
+  "classDir": "n02102318-cocker_spaniel",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Merry",
+    "gentle",
+    "affectionate"
+   ],
+   "physical": "Silky coat, long feathered ears",
+   "description": "Named for hunting woodcock, the Cocker Spaniel is a merry, soft-eyed dog that loves to be part of the family. It is gentle and affectionate, with a constantly wagging tail and a coat that needs regular grooming."
+  },
+  "fa": {
+   "name": "کوکر اسپانیل",
+   "origin": "انگلستان",
+   "temperament": [
+    "شاد",
+    "ملایم",
+    "مهربان"
+   ],
+   "physical": "پوشش ابریشمی، گوش‌های بلند و پرمو",
+   "description": "نامش از شکار «وودکاک» (پرنده‌ی جنگلی) آمده؛ اسپانیل شاد و چشم‌نرمی که دوست دارد بخشی از خانواده باشد. ملایم و مهربان است، با دمی که دائم می‌جنبد و پوششی که آرایش منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Sussex spaniel",
+  "slug": "sussex-spaniel",
+  "classDir": "n02102480-Sussex_spaniel",
+  "size": "Medium",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "England (Sussex)",
+   "temperament": [
+    "Calm",
+    "friendly",
+    "cheerful"
+   ],
+   "physical": "Rich golden-liver coat, heavy-set body",
+   "description": "A rare, rich golden-liver spaniel from the English county of Sussex. It is calmer than most spaniels, friendly and cheerful, with a deep voice and a steady, sturdy build."
+  },
+  "fa": {
+   "name": "ساسکس اسپانیل",
+   "origin": "انگلستان (ساسکس)",
+   "temperament": [
+    "آرام",
+    "دوستانه",
+    "شاد"
+   ],
+   "physical": "پوشش طلایی‌کبدی غنی، بدنی سنگین",
+   "description": "اسپانیل طلایی‌کبدی کمیاب از شهرستان ساسکس انگلستان. از بیشتر اسپانیل‌ها آرام‌تر، دوستانه و شاد است، با صدایی عمیق و بدنی محکم."
+  }
+ },
+ {
+  "name": "Irish water spaniel",
+  "slug": "irish-water-spaniel",
+  "classDir": "n02102973-Irish_water_spaniel",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Ireland",
+   "temperament": [
+    "Playful",
+    "hardy",
+    "clever"
+   ],
+   "physical": "Dense curly liver coat, topknot, smooth \"rat\" tail",
+   "description": "The tallest of the spaniels, with a unique curly liver coat, a topknot and a smooth tail. It is playful, hardy and clever, loves to swim, and has a clownish streak that keeps its family entertained."
+  },
+  "fa": {
+   "name": "واتر اسپانیل ایرلندی",
+   "origin": "ایرلند",
+   "temperament": [
+    "بازیگوش",
+    "سرسخت",
+    "زیرک"
+   ],
+   "physical": "پوشش فرفری قهوه‌ای کبدی، کلاهک مو، دم صاف «موشی»",
+   "description": "بلندقدترین اسپانیل، با پوشش فرفری قهوه‌ای کبدی منحصربه‌فرد، کلاهک مو و دمی صاف. بازیگوش، سرسخت و زیرک است، شنا را دوست دارد و ذره‌ای دلقک‌بازی دارد که خانواده را سرگرم می‌کند."
+  }
+ },
+ {
+  "name": "Kuvasz",
+  "slug": "kuvasz",
+  "classDir": "n02104029-kuvasz",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Hungary",
+   "temperament": [
+    "Protective",
+    "loyal",
+    "independent"
+   ],
+   "physical": "Thick white coat, strong build",
+   "description": "A Hungarian livestock guardian with a thick white coat and a serious, watchful nature. It is devoted to its family and protective against strangers, so it needs space, early socialisation and an experienced owner."
+  },
+  "fa": {
+   "name": "کووس",
+   "origin": "مجارستان",
+   "temperament": [
+    "محافظ",
+    "وفادار",
+    "مستقل"
+   ],
+   "physical": "پوشش ضخیم سفید، بدنی قوی",
+   "description": "سگ نگهبان گله‌ی مجاری با پوشش ضخیم سفید و طبیعتی جدی و مراقب. به خانواده‌اش وفادار و در برابر غریبه‌ها محافظ است؛ بنابراین فضا، اجتماعی‌سازی زودهنگام و صاحبی باتجربه می‌خواهد."
+  }
+ },
+ {
+  "name": "Schipperke",
+  "slug": "schipperke",
+  "classDir": "n02104365-schipperke",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Belgium",
+   "temperament": [
+    "Curious",
+    "lively",
+    "watchful"
+   ],
+   "physical": "Black fox-like ruff, sturdy compact body",
+   "description": "Its name means \"little skipper\": a spirited Belgian watchdog traditionally linked with canal boats. It is curious, lively and always alert, a tireless little character that needs mental and physical activity."
+  },
+  "fa": {
+   "name": "اسکیپرکی",
+   "origin": "بلژیک",
+   "temperament": [
+    "کنجکاو",
+    "سرزنده",
+    "مراقب"
+   ],
+   "physical": "یال سیاه روباه‌مانند، بدنی جمع‌وجور و محکم",
+   "description": "نامش یعنی «ناخدای کوچک»؛ نگهبان سرزنده‌ی بلژیکی که به‌طور سنتی با قایق‌های کانال مرتبط بود. کنجکاو، سرزنده و همیشه هوشیار است؛ شخصیتی خستگی‌ناپذیر که فعالیت ذهنی و بدنی می‌خواهد."
+  }
+ },
+ {
+  "name": "Groenendael",
+  "slug": "groenendael",
+  "classDir": "n02105056-groenendael",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Belgium",
+   "temperament": [
+    "Intelligent",
+    "protective",
+    "hardworking"
+   ],
+   "physical": "Long glossy black coat, elegant build",
+   "description": "The long-haired black variety of the Belgian shepherd dogs. Intelligent, protective and hardworking, it is elegant, athletic and happiest with a job, plenty of training and its family close by."
+  },
+  "fa": {
+   "name": "گرونندال",
+   "origin": "بلژیک",
+   "temperament": [
+    "باهوش",
+    "محافظ",
+    "سخت‌کوش"
+   ],
+   "physical": "پوشش بلند و براق سیاه، اندامی زیبا",
+   "description": "گونه‌ی مو‌بلند و سیاه‌رنگ سگ‌های گله‌ی بلژیکی. باهوش، محافظ و سخت‌کوش است؛ زیبا و ورزشکار، و وقتی کار، آموزش فراوان و خانواده‌اش نزدیکش باشند، خوشحال‌تر است."
+  }
+ },
+ {
+  "name": "Malinois",
+  "slug": "malinois",
+  "classDir": "n02105162-malinois",
+  "size": "Large",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Belgium",
+   "temperament": [
+    "Driven",
+    "intelligent",
+    "active"
+   ],
+   "physical": "Short fawn coat with a black mask",
+   "description": "The Belgian Malinois is widely used for police and military work, thanks to its drive and intelligence. It is devoted and athletic but very demanding, and it needs lots of training, activity and an experienced owner."
+  },
+  "fa": {
+   "name": "مالینوا",
+   "origin": "بلژیک",
+   "temperament": [
+    "مصمم",
+    "باهوش",
+    "فعال"
+   ],
+   "physical": "پوشش کوتاه حنایی با ماسک سیاه",
+   "description": "مالینوای بلژیکی به‌خاطر انگیزه و هوشش در کارهای پلیسی و نظامی کاربرد گسترده دارد. فداکار و ورزشکار است اما بسیار پرتوقع؛ آموزش و فعالیت فراوان و صاحبی باتجربه می‌خواهد."
+  }
+ },
+ {
+  "name": "Briard",
+  "slug": "briard",
+  "classDir": "n02105251-briard",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France",
+   "temperament": [
+    "Loyal",
+    "protective",
+    "spirited"
+   ],
+   "physical": "Long shaggy coat, beard, double dewclaws on the hind legs",
+   "description": "A French sheep-herding dog with a long, wavy coat and a strongly protective heart. It is loyal, spirited and independent, with a big personality, and it needs space, activity and regular grooming."
+  },
+  "fa": {
+   "name": "بریارد",
+   "origin": "فرانسه",
+   "temperament": [
+    "وفادار",
+    "محافظ",
+    "پرجنب‌وجوش"
+   ],
+   "physical": "پوشش بلند و پشمالو، ریش، ناخن زائد دوتایی در پاهای عقب",
+   "description": "سگ گله‌ی فرانسوی با پوششی بلند و موج‌دار و قلبی که شدیداً محافظ است. وفادار، پرجنب‌وجوش و مستقل است، شخصیتی بزرگ دارد و فضا، فعالیت و آرایش منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Kelpie",
+  "slug": "kelpie",
+  "classDir": "n02105412-kelpie",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Australia",
+   "temperament": [
+    "Tireless",
+    "intelligent",
+    "eager"
+   ],
+   "physical": "Short double coat, erect ears",
+   "description": "The Australian Kelpie is a working sheepdog with seemingly limitless energy and sharp intelligence. It is devoted and eager, and it needs a real job or a very active family to stay happy."
+  },
+  "fa": {
+   "name": "کلپی",
+   "origin": "استرالیا",
+   "temperament": [
+    "خستگی‌ناپذیر",
+    "باهوش",
+    "مشتاق"
+   ],
+   "physical": "پوشش دولایه‌ی کوتاه، گوش‌های ایستاده",
+   "description": "کلپی استرالیایی سگ گله‌ی کاری با انرژی ظاهراً بی‌پایان و هوش تیز است. فداکار و مشتاق است و برای شاد ماندن به یک کار واقعی یا خانواده‌ای بسیار فعال نیاز دارد."
+  }
+ },
+ {
+  "name": "Komondor",
+  "slug": "komondor",
+  "classDir": "n02105505-komondor",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Hungary",
+   "temperament": [
+    "Loyal",
+    "steady",
+    "courageous"
+   ],
+   "physical": "Long white corded coat like a mop",
+   "description": "A Hungarian livestock guardian whose coat forms long cords that protect it from weather and wolves. The Komondor is calm and loyal with its family, courageous against threats, and its coat needs special care."
+  },
+  "fa": {
+   "name": "کومندور",
+   "origin": "مجارستان",
+   "temperament": [
+    "وفادار",
+    "استوار",
+    "شجاع"
+   ],
+   "physical": "پوشش بلند و طناب‌مانند سفید شبیه ماپ",
+   "description": "سگ نگهبان گله‌ی مجاری که پوششش به رشته‌های بلندی بافته می‌شود و او را از هوا و گرگ‌ها محافظت می‌کند. با خانواده آرام و وفادار و در برابر تهدید شجاع است و پوششش مراقبت ویژه می‌خواهد."
+  }
+ },
+ {
+  "name": "Old English sheepdog",
+  "slug": "old-english-sheepdog",
+  "classDir": "n02105641-Old_English_sheepdog",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Adaptable",
+    "gentle",
+    "playful"
+   ],
+   "physical": "Shaggy grey-and-white coat, bear-like walk",
+   "description": "The shaggy \"Bobtail\", a gentle herding dog with a big, playful personality and a rolling, bear-like walk. It is adaptable and affectionate, and its famous coat needs a lot of brushing."
+  },
+  "fa": {
+   "name": "شیپ‌داگ قدیمی انگلیسی",
+   "origin": "انگلستان",
+   "temperament": [
+    "سازگار",
+    "ملایم",
+    "بازیگوش"
+   ],
+   "physical": "پوشش پشمالوی خاکستری‌سفید، راه‌رفتن خرس‌مانند",
+   "description": "«بابتل» پشمالو؛ سگ گله‌ی ملایم با شخصیتی بزرگ و بازیگوش و راه‌رفتنی چرخان و خرس‌مانند. سازگار و مهربان است و پوشش مشهورش به شانه‌ی فراوان نیاز دارد."
+  }
+ },
+ {
+  "name": "Shetland sheepdog",
+  "slug": "shetland-sheepdog",
+  "classDir": "n02105855-Shetland_sheepdog",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland (Shetland Islands)",
+   "temperament": [
+    "Loyal",
+    "intelligent",
+    "alert"
+   ],
+   "physical": "Long double coat, collie-like look",
+   "description": "The \"Sheltie\" looks like a miniature Collie and is one of the most trainable breeds. It is loyal, intelligent and alert, sensitive and eager to please, and it enjoys agility and obedience."
+  },
+  "fa": {
+   "name": "شیپ‌داگ شتلند",
+   "origin": "اسکاتلند (جزایر شتلند)",
+   "temperament": [
+    "وفادار",
+    "باهوش",
+    "هوشیار"
+   ],
+   "physical": "پوشش دولایه‌ی بلند، ظاهری شبیه کالی",
+   "description": "«شلتی» شبیه کالی مینیاتوری است و از آموزش‌پذیرترین نژادهاست. وفادار، باهوش و هوشیار است، حساس و مشتاق خوشحال‌کردن، و چابکی و فرمان‌برداری را دوست دارد."
+  }
+ },
+ {
+  "name": "Collie",
+  "slug": "collie",
+  "classDir": "n02106030-collie",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland",
+   "temperament": [
+    "Gentle",
+    "devoted",
+    "intelligent"
+   ],
+   "physical": "Long flowing coat, narrow head",
+   "description": "The Rough Collie, made world-famous by Lassie, is a gentle, loyal and intelligent herding dog. It is devoted to its family, sensitive and good with children, and its long coat needs regular brushing."
+  },
+  "fa": {
+   "name": "کالی",
+   "origin": "اسکاتلند",
+   "temperament": [
+    "ملایم",
+    "فداکار",
+    "باهوش"
+   ],
+   "physical": "پوشش بلند و روان، سر باریک",
+   "description": "کالی مو‌بلند که لَسی آن را در جهان مشهور کرد، سگ گله‌ی ملایم، وفادار و باهوش است. به خانواده‌اش فداکار، حساس و با کودکان خوب است و پوشش بلندش شانه‌ی منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Border collie",
+  "slug": "border-collie",
+  "classDir": "n02106166-Border_collie",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "moderate",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Scotland and England (border region)",
+   "temperament": [
+    "Smart",
+    "energetic",
+    "driven"
+   ],
+   "physical": "Black-and-white medium coat, intense stare",
+   "description": "Widely regarded as one of the most trainable breeds, the Border Collie is a tireless sheepdog with a famous intense stare. It thrives on work, training and mental challenges, and can become restless without them."
+  },
+  "fa": {
+   "name": "بوردر کالی",
+   "origin": "اسکاتلند و انگلستان (منطقه‌ی مرزی)",
+   "temperament": [
+    "زیرک",
+    "پرانرژی",
+    "پرانگیزه"
+   ],
+   "physical": "پوشش متوسط سیاه‌وسفید، نگاه نافذ",
+   "description": "به‌طور گسترده یکی از آموزش‌پذیرترین نژادها شناخته می‌شود؛ سگ گله‌ی خستگی‌ناپذیر با «نگاه» معروف و نافذش. با کار، آموزش و چالش ذهنی شکوفا می‌شود و بدون آن‌ها بی‌قرار می‌شود."
+  }
+ },
+ {
+  "name": "Bouvier des Flandres",
+  "slug": "bouvier-des-flandres",
+  "classDir": "n02106382-Bouvier_des_Flandres",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Belgium and France (Flanders)",
+   "temperament": [
+    "Calm",
+    "protective",
+    "steady"
+   ],
+   "physical": "Rough tousled coat, beard",
+   "description": "A sturdy cattle-herding dog from Flanders with a tousled coat and a bearded face. It is calm, steady and protective, loyal to its family, and does best with an experienced owner and regular grooming."
+  },
+  "fa": {
+   "name": "بوویه دِ فلاندر",
+   "origin": "بلژیک و فرانسه (فلاندر)",
+   "temperament": [
+    "آرام",
+    "محافظ",
+    "استوار"
+   ],
+   "physical": "پوشش زبر و ژولیده، ریش",
+   "description": "سگ گله‌ی محکم از فلاندر با پوششی ژولیده و صورتی ریش‌دار. آرام، استوار و محافظ و به خانواده‌اش وفادار است و با صاحبی باتجربه و آرایش منظم بهتر عمل می‌کند."
+  }
+ },
+ {
+  "name": "Rottweiler",
+  "slug": "rottweiler",
+  "classDir": "n02106550-Rottweiler",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Confident",
+    "loyal",
+    "calm"
+   ],
+   "physical": "Black coat with rust markings, powerful build",
+   "description": "Descended from cattle-driving dogs of the German town of Rottweil, a confident guardian and a loyal family companion. It is calm and devoted with its people, and it needs training, socialisation and a confident owner."
+  },
+  "fa": {
+   "name": "روتوایلر",
+   "origin": "آلمان",
+   "temperament": [
+    "مطمئن",
+    "وفادار",
+    "آرام"
+   ],
+   "physical": "پوشش سیاه با نشان‌های زنگاری، بدنی نیرومند",
+   "description": "از نسل سگ‌های گله‌ران شهر روتوایل آلمان؛ نگهبانی مطمئن و همدم خانوادگی وفادار. با افراد خانواده آرام و فداکار است و آموزش، اجتماعی‌سازی و صاحبی مطمئن می‌خواهد."
+  }
+ },
+ {
+  "name": "German shepherd",
+  "slug": "german-shepherd",
+  "classDir": "n02106662-German_shepherd",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Confident",
+    "courageous",
+    "smart"
+   ],
+   "physical": "Medium-long double coat, athletic build",
+   "description": "A versatile working dog used in police, service and assistance roles. The German Shepherd is confident, courageous and highly trainable, devoted to its family, and happiest with a purpose and plenty of exercise."
+  },
+  "fa": {
+   "name": "ژرمن شپرد",
+   "origin": "آلمان",
+   "temperament": [
+    "مطمئن",
+    "شجاع",
+    "باهوش"
+   ],
+   "physical": "پوشش دولایه‌ی متوسط تا بلند، بدنی ورزیده",
+   "description": "سگ کاری همه‌فن‌حریف که در کارهای پلیسی، خدماتی و کمکی استفاده می‌شود. ژرمن شپرد مطمئن، شجاع و بسیار آموزش‌پذیر است، به خانواده‌اش فداکار است و با هدف و ورزش کافی خوشحال‌ترین حالت را دارد."
+  }
+ },
+ {
+  "name": "Doberman",
+  "slug": "doberman",
+  "classDir": "n02107142-Doberman",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Alert",
+    "loyal",
+    "fearless"
+   ],
+   "physical": "Sleek short black-and-tan coat, athletic build",
+   "description": "Created by a German tax collector named Louis Dobermann, an elegant, alert and devoted guardian. It is intelligent, loyal and affectionate with its family, and it needs training, exercise and warmth in winter."
+  },
+  "fa": {
+   "name": "دوبرمن",
+   "origin": "آلمان",
+   "temperament": [
+    "هوشیار",
+    "وفادار",
+    "بی‌باک"
+   ],
+   "physical": "پوشش کوتاه و براق سیاه‌وبرنزه، بدنی ورزشکار",
+   "description": "یک مأمور مالیات آلمانی به نام لوییس دوبرمن او را پدید آورد؛ نگهبانی زیبا، هوشیار و فداکار. باهوش، وفادار و با خانواده مهربان است و آموزش، ورزش و گرما در زمستان می‌خواهد."
+  }
+ },
+ {
+  "name": "Miniature pinscher",
+  "slug": "miniature-pinscher",
+  "classDir": "n02107312-miniature_pinscher",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Fearless",
+    "proud",
+    "energetic"
+   ],
+   "physical": "Sleek short coat, high-stepping gait",
+   "description": "Nicknamed the \"king of toys\", a spirited little dog with a bold, high-stepping stride. It is fearless, proud and energetic, full of confidence, and it needs a sweater in winter and training to match its attitude."
+  },
+  "fa": {
+   "name": "مینیاتور پینچر",
+   "origin": "آلمان",
+   "temperament": [
+    "بی‌باک",
+    "مغرور",
+    "پرانرژی"
+   ],
+   "physical": "پوشش کوتاه و براق، راه‌رفتن با گام‌های بلند",
+   "description": "به «پادشاه سگ‌های اسباب‌بازی» ملقب است؛ سگ کوچک سرزنده با قدم‌های بلند و جسور. بی‌باک، مغرور و پرانرژی و پر از اعتماد به نفس است و برای تناسب با اخلاقش آموزش و در زمستان لباس گرم لازم دارد."
+  }
+ },
+ {
+  "name": "Greater Swiss Mountain dog",
+  "slug": "greater-swiss-mountain-dog",
+  "classDir": "n02107574-Greater_Swiss_Mountain_dog",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Switzerland",
+   "temperament": [
+    "Gentle",
+    "faithful",
+    "strong"
+   ],
+   "physical": "Short tricolour coat, powerful build",
+   "description": "A strong Swiss farm dog once used for pulling carts and guarding. It is gentle, faithful and strong, a friendly family dog that does best with space and cooler weather."
+  },
+  "fa": {
+   "name": "سگ کوهستان بزرگ سوئیسی",
+   "origin": "سوئیس",
+   "temperament": [
+    "ملایم",
+    "وفادار",
+    "قوی"
+   ],
+   "physical": "پوشش کوتاه سه‌رنگ، بدنی نیرومند",
+   "description": "سگ مزرعه‌ی قوی سوئیسی که زمانی برای کشیدن گاری و نگهبانی استفاده می‌شد. ملایم، وفادار و نیرومند و سگ خانوادگی دوستانه‌ای است که با فضا و هوای خنک‌تر بهتر عمل می‌کند."
+  }
+ },
+ {
+  "name": "Bernese mountain dog",
+  "slug": "bernese-mountain-dog",
+  "classDir": "n02107683-Bernese_mountain_dog",
+  "size": "Large",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Switzerland",
+   "temperament": [
+    "Good-natured",
+    "calm",
+    "affectionate"
+   ],
+   "physical": "Long silky tricolour coat",
+   "description": "A gentle Swiss farm dog from the canton of Bern that once pulled carts. It is good-natured, calm and affectionate, loves its family, and with its thick coat it is happiest in cool weather."
+  },
+  "fa": {
+   "name": "سگ کوهستان برنی",
+   "origin": "سوئیس",
+   "temperament": [
+    "خوش‌خلق",
+    "آرام",
+    "مهربان"
+   ],
+   "physical": "پوشش بلند و ابریشمی سه‌رنگ",
+   "description": "سگ مزرعه‌ی ملایم از کانتون برن سوئیس که زمانی گاری می‌کشید. خوش‌خلق، آرام و مهربان است، خانواده‌اش را دوست دارد و با پوشش ضخیمش در هوای خنک شادتر است."
+  }
+ },
+ {
+  "name": "Appenzeller",
+  "slug": "appenzeller",
+  "classDir": "n02107908-Appenzeller",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "rural",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Switzerland",
+   "temperament": [
+    "Lively",
+    "reliable",
+    "watchful"
+   ],
+   "physical": "Tricolour coat, tail curled over the back",
+   "description": "The Appenzeller Sennenhund is a lively Swiss herding and farm dog. It is reliable and watchful, with a curled tail and endless energy, and it needs plenty of work and space."
+  },
+  "fa": {
+   "name": "آپنزلر",
+   "origin": "سوئیس",
+   "temperament": [
+    "سرزنده",
+    "قابل‌اعتماد",
+    "مراقب"
+   ],
+   "physical": "پوشش سه‌رنگ، دم حلقه‌شده روی پشت",
+   "description": "آپنزلر زنن‌هوند سگ گله و مزرعه‌ی پرجنب‌وجوش سوئیسی است. قابل‌اعتماد و مراقب است، با دمی حلقه‌شده و انرژی بی‌پایان، و کار و فضای فراوان می‌خواهد."
+  }
+ },
+ {
+  "name": "EntleBucher",
+  "slug": "entlebucher",
+  "classDir": "n02108000-EntleBucher",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Switzerland",
+   "temperament": [
+    "Loyal",
+    "active",
+    "intelligent"
+   ],
+   "physical": "Short tricolour coat",
+   "description": "The smallest of the four Swiss mountain dog breeds. It is loyal, active and intelligent, attached to its family, and it enjoys long walks, work and training."
+  },
+  "fa": {
+   "name": "انتل‌بوخر",
+   "origin": "سوئیس",
+   "temperament": [
+    "وفادار",
+    "فعال",
+    "باهوش"
+   ],
+   "physical": "پوشش کوتاه سه‌رنگ",
+   "description": "کوچک‌ترین نژاد از چهار نژاد سگ کوهستان سوئیسی. وفادار، فعال و باهوش و به خانواده‌اش دلبسته است و پیاده‌روی‌های طولانی، کار و آموزش را دوست دارد."
+  }
+ },
+ {
+  "name": "Boxer",
+  "slug": "boxer",
+  "classDir": "n02108089-boxer",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "low",
+  "living": "house",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Playful",
+    "loyal",
+    "energetic"
+   ],
+   "physical": "Short smooth coat, square muzzle, athletic build",
+   "description": "Famously goofy and exuberant, a loyal family dog that never fully grows up. The Boxer is playful, energetic and good with children, and its short muzzle means it does not like heat."
+  },
+  "fa": {
+   "name": "باکسر",
+   "origin": "آلمان",
+   "temperament": [
+    "بازیگوش",
+    "وفادار",
+    "پرانرژی"
+   ],
+   "physical": "پوشش کوتاه و صاف، پوزه‌ی چهارگوش، بدنی ورزشکار",
+   "description": "به دلقک‌بازی و شور و شوقش مشهور است؛ سگ خانوادگی وفاداری که هرگز کاملاً بزرگ نمی‌شود. باکسر بازیگوش، پرانرژی و با کودکان خوب است و پوزه‌ی کوتاهش گرما را برایش سخت می‌کند."
+  }
+ },
+ {
+  "name": "Bull mastiff",
+  "slug": "bull-mastiff",
+  "classDir": "n02108422-bull_mastiff",
+  "size": "Large",
+  "energy": "low",
+  "grooming": "low",
+  "living": "house",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "England",
+   "temperament": [
+    "Calm",
+    "loyal",
+    "protective"
+   ],
+   "physical": "Short coat, broad head, powerful build",
+   "description": "Bred on English estates by crossing mastiffs and bulldogs, a calm, loyal and protective gentle giant. It is affectionate with family and needs moderate exercise and training."
+  },
+  "fa": {
+   "name": "بول‌ماستیف",
+   "origin": "انگلستان",
+   "temperament": [
+    "آرام",
+    "وفادار",
+    "محافظ"
+   ],
+   "physical": "پوشش کوتاه، سر پهن، بدنی نیرومند",
+   "description": "در املاک انگلیسی با آمیختن ماستیف و بولداگ پرورش یافته؛ غول مهربان، آرام، وفادار و محافظ. با خانواده مهربان است و ورزش متوسط و آموزش لازم دارد."
+  }
+ },
+ {
+  "name": "Tibetan mastiff",
+  "slug": "tibetan-mastiff",
+  "classDir": "n02108551-Tibetan_mastiff",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Tibet",
+   "temperament": [
+    "Protective",
+    "independent",
+    "aloof"
+   ],
+   "physical": "Thick double coat with a lion-like mane",
+   "description": "A guardian of Himalayan flocks and monasteries, impressive, independent and devoted to its family. It is aloof with strangers and needs space, a secure yard and an experienced owner."
+  },
+  "fa": {
+   "name": "ماستیف تبتی",
+   "origin": "تبت",
+   "temperament": [
+    "محافظ",
+    "مستقل",
+    "کم‌حرف"
+   ],
+   "physical": "پوشش دولایه‌ی ضخیم با یال شیرمانند",
+   "description": "نگهبان گله‌ها و صومعه‌های هیمالیا؛ چشمگیر، مستقل و فداکار به خانواده. با غریبه‌ها دور است و فضا، حیاط امن و صاحبی باتجربه می‌خواهد."
+  }
+ },
+ {
+  "name": "French bulldog",
+  "slug": "french-bulldog",
+  "classDir": "n02108915-French_bulldog",
+  "size": "Small",
+  "energy": "low",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "France",
+   "temperament": [
+    "Playful",
+    "adaptable",
+    "affectionate"
+   ],
+   "physical": "Bat ears, flat face, compact muscular body",
+   "description": "Developed from small bulldogs taken to France by English lace workers, a charming and clownish companion. It is playful, adaptable and affectionate, great in apartments, but its flat face makes heat a risk."
+  },
+  "fa": {
+   "name": "بولداگ فرانسوی",
+   "origin": "فرانسه",
+   "temperament": [
+    "بازیگوش",
+    "سازگار",
+    "مهربان"
+   ],
+   "physical": "گوش‌های خفاشی، صورت پهن، بدنی جمع‌وجور و عضلانی",
+   "description": "از بولداگ‌های کوچکی که کارگران توربافی انگلیسی به فرانسه بردند پرورش یافته؛ همدمی جذاب و دلقک. بازیگوش، سازگار و مهربان است و برای آپارتمان عالی است، اما صورت پهنش گرما را خطرناک می‌کند."
+  }
+ },
+ {
+  "name": "Great Dane",
+  "slug": "great-dane",
+  "classDir": "n02109047-Great_Dane",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Gentle",
+    "friendly",
+    "patient"
+   ],
+   "physical": "Very tall, short coat",
+   "description": "Despite its name, a German breed and one of the tallest of all dogs. The Great Dane is a gentle giant that is friendly, patient and affectionate, often unaware of its size and in need of lots of space."
+  },
+  "fa": {
+   "name": "گریت دین",
+   "origin": "آلمان",
+   "temperament": [
+    "ملایم",
+    "دوستانه",
+    "صبور"
+   ],
+   "physical": "بسیار بلند، پوشش کوتاه",
+   "description": "با وجود نامش نژادی آلمانی و یکی از بلندترین سگ‌هاست. گریت دین غول مهربانی است که دوستانه، صبور و مهربان است، اغلب از اندازه‌ی خودش بی‌خبر است و فضای زیادی لازم دارد."
+  }
+ },
+ {
+  "name": "Saint Bernard",
+  "slug": "saint-bernard",
+  "classDir": "n02109525-Saint_Bernard",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Switzerland",
+   "temperament": [
+    "Gentle",
+    "patient",
+    "friendly"
+   ],
+   "physical": "Large heavy build, red-and-white coat",
+   "description": "Alpine rescue dogs from the Great St Bernard Pass hospice, calm and good with families. It is gentle, patient and friendly, and it drools, sheds and needs space and cool weather."
+  },
+  "fa": {
+   "name": "سنت برنارد",
+   "origin": "سوئیس",
+   "temperament": [
+    "ملایم",
+    "صبور",
+    "دوستانه"
+   ],
+   "physical": "بدنی بزرگ و سنگین، پوشش قرمز و سفید",
+   "description": "سگ‌های نجات آلپ از آسایشگاه گذرگاه بزرگ سنت برنارد؛ آرام و با خانواده‌ها خوب. ملایم، صبور و دوستانه است و آب‌دهان می‌ریزد، می‌ریزد و فضا و هوای خنک می‌خواهد."
+  }
+ },
+ {
+  "name": "Eskimo dog",
+  "slug": "eskimo-dog",
+  "classDir": "n02109961-Eskimo_dog",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Arctic regions",
+   "temperament": [
+    "Hardy",
+    "energetic",
+    "loyal"
+   ],
+   "physical": "Thick double coat, curled tail, wolf-like face",
+   "description": "A hardy Arctic sled-dog type built to work in snow and cold. It is energetic and loyal, thrives on activity and pack life, and needs a lot of exercise and a cool environment."
+  },
+  "fa": {
+   "name": "سگ اسکیمو",
+   "origin": "مناطق قطبی",
+   "temperament": [
+    "سخت‌جان",
+    "پرانرژی",
+    "وفادار"
+   ],
+   "physical": "پوشش دولایه‌ی ضخیم، دم حلقه‌شده، صورتی گرگ‌مانند",
+   "description": "سگ سورتمه‌ی سخت‌جان قطبی که برای کار در برف و سرما ساخته شده است. پرانرژی و وفادار است، با فعالیت و زندگی گروهی شکوفا می‌شود و ورزش فراوان و محیط خنک می‌خواهد."
+  }
+ },
+ {
+  "name": "Malamute",
+  "slug": "malamute",
+  "classDir": "n02110063-malamute",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Alaska (United States)",
+   "temperament": [
+    "Affectionate",
+    "strong",
+    "playful"
+   ],
+   "physical": "Thick coat, plumed tail, powerful build",
+   "description": "The Alaskan Malamute is a powerful sled dog built for hauling heavy loads. It is friendly, strong and playful, loves its family, and needs lots of exercise and cool weather."
+  },
+  "fa": {
+   "name": "مالاموت",
+   "origin": "آلاسکا (ایالات متحده)",
+   "temperament": [
+    "مهربان",
+    "قوی",
+    "بازیگوش"
+   ],
+   "physical": "پوشش ضخیم، دم پرپشت، بدنی نیرومند",
+   "description": "مالاموت آلاسکایی سگ سورتمه‌ی نیرومندی است که برای کشیدن بارهای سنگین ساخته شده. دوستانه، قوی و بازیگوش است، خانواده‌اش را دوست دارد و ورزش فراوان و هوای خنک می‌خواهد."
+  }
+ },
+ {
+  "name": "Siberian husky",
+  "slug": "siberian-husky",
+  "classDir": "n02110185-Siberian_husky",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Siberia (Russia)",
+   "temperament": [
+    "Outgoing",
+    "mischievous",
+    "friendly"
+   ],
+   "physical": "Dense double coat, often blue or brown eyes",
+   "description": "Bred by the Chukchi people to pull light loads over long distances, endlessly energetic. The Siberian Husky is outgoing, mischievous and friendly, famous for its blue eyes and howling, and for escaping."
+  },
+  "fa": {
+   "name": "سیبری هاسکی",
+   "origin": "سیبری (روسیه)",
+   "temperament": [
+    "اجتماعی",
+    "شیطان",
+    "دوستانه"
+   ],
+   "physical": "پوشش دولایه‌ی متراکم، اغلب چشم‌های آبی یا قهوه‌ای",
+   "description": "قوم چوکچی او را برای کشیدن بارهای سبک در مسافت‌های طولانی پرورش داد و انرژی‌اش بی‌پایان است. سیبری هاسکی اجتماعی، شیطان و دوستانه است و به چشم‌های آبی، زوزه‌کشیدن و فرار از حصار مشهور است."
+  }
+ },
+ {
+  "name": "Affenpinscher",
+  "slug": "affenpinscher",
+  "classDir": "n02110627-affenpinscher",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "moderate",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Confident",
+    "curious",
+    "loyal"
+   ],
+   "physical": "Shaggy wiry coat and a monkey-like face",
+   "description": "Its name hints at its monkey-like expression: a funny, brave and loyal toy dog. It is confident, curious and full of character, and it forms strong bonds with its family."
+  },
+  "fa": {
+   "name": "آفن‌پینچر",
+   "origin": "آلمان",
+   "temperament": [
+    "مطمئن",
+    "کنجکاو",
+    "وفادار"
+   ],
+   "physical": "پوشش زبر و پشمالو، صورتی میمون‌مانند",
+   "description": "نامش به حالت میمون‌مانند صورتش اشاره دارد؛ سگ کوچک بامزه، شجاع و وفادار. مطمئن، کنجکاو و پرشخصیت است و با خانواده‌اش پیوند محکمی می‌بندد."
+  }
+ },
+ {
+  "name": "Basenji",
+  "slug": "basenji",
+  "classDir": "n02110806-basenji",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "low",
+  "living": "adaptable",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Central Africa",
+   "temperament": [
+    "Alert",
+    "curious",
+    "independent"
+   ],
+   "physical": "Short sleek coat, curled tail, wrinkled forehead",
+   "description": "Known as the \"barkless dog\", it makes a yodel-like sound instead and cleans itself like a cat. It is alert, curious and independent, athletic and clever, and it needs exercise and patient training."
+  },
+  "fa": {
+   "name": "بازنجی",
+   "origin": "آفریقای مرکزی",
+   "temperament": [
+    "هوشیار",
+    "کنجکاو",
+    "مستقل"
+   ],
+   "physical": "پوشش کوتاه و براق، دم حلقه‌شده، پیشانی چروک",
+   "description": "به «سگ بی‌پارس» معروف است؛ به‌جای پارس صدایی شبیه آواز تیرولی درمی‌آورد و مثل گربه خودش را تمیز می‌کند. هوشیار، کنجکاو و مستقل، ورزشکار و زیرک است و ورزش و آموزش صبورانه می‌خواهد."
+  }
+ },
+ {
+  "name": "Pug",
+  "slug": "pug",
+  "classDir": "n02110958-pug",
+  "size": "Small",
+  "energy": "low",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "China",
+   "temperament": [
+    "Charming",
+    "playful",
+    "affectionate"
+   ],
+   "physical": "Flat wrinkled face, curled tail, sturdy body",
+   "description": "An ancient Chinese companion whose motto is \"a lot of dog in a small space\". The Pug is charming, playful and affectionate, loves company and food, and needs care in hot weather."
+  },
+  "fa": {
+   "name": "پاگ",
+   "origin": "چین",
+   "temperament": [
+    "جذاب",
+    "بازیگوش",
+    "مهربان"
+   ],
+   "physical": "صورت پهن و چروک، دم حلقه‌شده، بدنی محکم",
+   "description": "همدم باستانی چینی که شعارش «سگ زیاد در فضای کم» است. پاگ جذاب، بازیگوش و مهربان است، همراهی و غذا را دوست دارد و در هوای گرم به مراقبت نیاز دارد."
+  }
+ },
+ {
+  "name": "Leonberg",
+  "slug": "leonberg",
+  "classDir": "n02111129-Leonberg",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Germany",
+   "temperament": [
+    "Gentle",
+    "friendly",
+    "calm"
+   ],
+   "physical": "Lion-like mane, thick double coat",
+   "description": "Named after the German city of Leonberg, a gentle, family-loving giant with a lion-like look. It is friendly, calm and loves water and cool weather, and needs space and grooming."
+  },
+  "fa": {
+   "name": "لئونبرگر",
+   "origin": "آلمان",
+   "temperament": [
+    "ملایم",
+    "دوستانه",
+    "آرام"
+   ],
+   "physical": "یال شیرمانند، پوشش دولایه‌ی ضخیم",
+   "description": "نامش از شهر لئونبرگ آلمان آمده؛ غول مهربان و خانواده‌دوست با ظاهری شیرمانند. دوستانه و آرام است، آب و هوای خنک را دوست دارد و فضا و آرایش می‌خواهد."
+  }
+ },
+ {
+  "name": "Newfoundland",
+  "slug": "newfoundland",
+  "classDir": "n02111277-Newfoundland",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Canada (Newfoundland)",
+   "temperament": [
+    "Sweet",
+    "patient",
+    "devoted"
+   ],
+   "physical": "Thick water-resistant coat, webbed feet",
+   "description": "A gifted swimmer once used for water rescue, a patient, sweet-natured giant. It is devoted, gentle with children, loves water and cool weather, and drools a bit."
+  },
+  "fa": {
+   "name": "نیوفاندلند",
+   "origin": "کانادا (نیوفاندلند)",
+   "temperament": [
+    "شیرین‌زبان",
+    "صبور",
+    "فداکار"
+   ],
+   "physical": "پوشش ضخیم ضدآب، پنجه‌های پرده‌دار",
+   "description": "شناگر خدادادی که زمانی برای نجات از آب به کار می‌رفت؛ غول صبور و مهربان. فداکار و با کودکان ملایم است، آب و هوای خنک را دوست دارد و کمی آب‌دهان می‌ریزد."
+  }
+ },
+ {
+  "name": "Great Pyrenees",
+  "slug": "great-pyrenees",
+  "classDir": "n02111500-Great_Pyrenees",
+  "size": "Giant",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "rural",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "France and Spain (Pyrenees)",
+   "temperament": [
+    "Calm",
+    "patient",
+    "protective"
+   ],
+   "physical": "Thick white double coat",
+   "description": "A livestock guardian of the Pyrenees mountains, calm and caring with its charges. It is patient, protective and independent, with a thick white coat made for the cold."
+  },
+  "fa": {
+   "name": "گریت پیرنه",
+   "origin": "فرانسه و اسپانیا (پیرنه)",
+   "temperament": [
+    "آرام",
+    "صبور",
+    "محافظ"
+   ],
+   "physical": "پوشش دولایه‌ی ضخیم سفید",
+   "description": "سگ نگهبان گله‌ی کوه‌های پیرنه که با مراقبان خود آرام و دلسوز است. صبور، محافظ و مستقل است و پوشش ضخیم سفیدش برای سرما ساخته شده است."
+  }
+ },
+ {
+  "name": "Samoyed",
+  "slug": "samoyed",
+  "classDir": "n02111889-Samoyed",
+  "size": "Medium",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "cold-loving",
+  "wild": false,
+  "en": {
+   "origin": "Siberia (Russia)",
+   "temperament": [
+    "Friendly",
+    "gentle",
+    "playful"
+   ],
+   "physical": "Fluffy white double coat, upturned \"smile\"",
+   "description": "Bred by the Samoyedic peoples to herd and pull sleds, famous for its fluffy white coat and cheerful \"Sammy smile\". It is friendly, gentle and playful, and needs company, exercise and lots of brushing."
+  },
+  "fa": {
+   "name": "ساموید",
+   "origin": "سیبری (روسیه)",
+   "temperament": [
+    "دوستانه",
+    "ملایم",
+    "بازیگوش"
+   ],
+   "physical": "پوشش دولایه‌ی پفی سفید، «لبخند» رو به بالا",
+   "description": "قوم‌های ساموید او را برای گله‌رانی و کشیدن سورتمه پرورش دادند و به پوشش پفی سفید و «لبخند ساموید» مشهور است. دوستانه، ملایم و بازیگوش است و همراهی، ورزش و شانه‌ی فراوان می‌خواهد."
+  }
+ },
+ {
+  "name": "Pomeranian",
+  "slug": "pomeranian",
+  "classDir": "n02112018-Pomeranian",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Pomerania (Germany and Poland)",
+   "temperament": [
+    "Lively",
+    "bold",
+    "extroverted"
+   ],
+   "physical": "Fluffy double coat with a ruff, plumed tail",
+   "description": "A tiny, fluffy descendant of larger spitz dogs with a big, confident personality. It is lively, bold and extroverted, a fine apartment companion that needs regular brushing."
+  },
+  "fa": {
+   "name": "پومرانین",
+   "origin": "پومرانیا (آلمان و لهستان)",
+   "temperament": [
+    "سرزنده",
+    "جسور",
+    "برونگرا"
+   ],
+   "physical": "پوشش دولایه‌ی پفی با یال، دم پرپشت",
+   "description": "نوه‌ی کوچک و پفی سگ‌های اسپیتز بزرگ‌تر با شخصیتی بزرگ و مطمئن. سرزنده، جسور و برونگراست؛ همدم خوب آپارتمان که شانه‌ی منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Chow",
+  "slug": "chow",
+  "classDir": "n02112137-chow",
+  "size": "Medium",
+  "energy": "low",
+  "grooming": "high",
+  "living": "house",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "China",
+   "temperament": [
+    "Aloof",
+    "loyal",
+    "dignified"
+   ],
+   "physical": "Lion-like ruff, blue-black tongue",
+   "description": "An ancient Chinese breed with a lion-like mane and a blue-black tongue. The Chow is aloof, loyal and dignified, devoted to its own family, and needs early socialisation and cool weather."
+  },
+  "fa": {
+   "name": "چاو چاو",
+   "origin": "چین",
+   "temperament": [
+    "کم‌حرف",
+    "وفادار",
+    "باوقار"
+   ],
+   "physical": "یال شیرمانند، زبان آبی‌سیاه",
+   "description": "نژادی باستانی چینی با یال شیرمانند و زبانی آبی‌سیاه. چاو چاو کم‌حرف، وفادار و باوقار و به خانواده‌ی خودش فداکار است و اجتماعی‌سازی زودهنگام و هوای خنک می‌خواهد."
+  }
+ },
+ {
+  "name": "Keeshond",
+  "slug": "keeshond",
+  "classDir": "n02112350-keeshond",
+  "size": "Medium",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Netherlands",
+   "temperament": [
+    "Friendly",
+    "lively",
+    "outgoing"
+   ],
+   "physical": "Thick silver-grey coat, \"spectacle\" markings around the eyes",
+   "description": "A Dutch barge dog with a plush silver coat and a famously friendly nature. It is lively, outgoing and loves its family, and its fluffy coat needs regular brushing."
+  },
+  "fa": {
+   "name": "کیشوند",
+   "origin": "هلند",
+   "temperament": [
+    "دوستانه",
+    "سرزنده",
+    "برونگرا"
+   ],
+   "physical": "پوشش ضخیم نقره‌ای‌خاکستری، نشان «عینک» دور چشم",
+   "description": "سگ قایق‌های باری هلندی با پوششی مخملی نقره‌ای و اخلاق دوستانه‌ی معروف. سرزنده و برونگراست، خانواده‌اش را دوست دارد و پوشش پفی‌اش شانه‌ی منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Brabancon griffon",
+  "slug": "brabancon-griffon",
+  "classDir": "n02112706-Brabancon_griffon",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "heat-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Belgium",
+   "temperament": [
+    "Alert",
+    "sensitive",
+    "devoted"
+   ],
+   "physical": "Short smooth coat, flat face, large dark eyes",
+   "description": "The smooth-coated Brussels Griffon type (Petit Brabancon), a small, expressive companion. It is alert, sensitive and devoted, with a human-like face and a big attachment to its owner."
+  },
+  "fa": {
+   "name": "گریفون برابانسون",
+   "origin": "بلژیک",
+   "temperament": [
+    "هوشیار",
+    "حساس",
+    "فداکار"
+   ],
+   "physical": "پوشش کوتاه و صاف، صورت پهن، چشم‌های درشت و تیره",
+   "description": "نوع صاف‌پوشش گریفون بروکسل (پتی برابانسون)؛ همدم کوچک و گویا. هوشیار، حساس و فداکار است، با صورتی انسان‌مانند و دلبستگی زیاد به صاحبش."
+  }
+ },
+ {
+  "name": "Pembroke",
+  "slug": "pembroke",
+  "classDir": "n02113023-Pembroke",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Wales",
+   "temperament": [
+    "Affectionate",
+    "smart",
+    "active"
+   ],
+   "physical": "Short legs, fox-like face, large upright ears",
+   "description": "The Pembroke Welsh Corgi, a cheerful herding dog and famously the favourite of Queen Elizabeth II. It is affectionate, smart and active, with short legs and a big personality."
+  },
+  "fa": {
+   "name": "کورگی پمبروک",
+   "origin": "ولز",
+   "temperament": [
+    "مهربان",
+    "زرنگ",
+    "فعال"
+   ],
+   "physical": "پاهای کوتاه، صورت روباه‌مانند، گوش‌های بزرگ و ایستاده",
+   "description": "کورگی ولزی پمبروک، سگ گله‌ی شاد که معروف است محبوب ملکه الیزابت دوم بود. مهربان، زرنگ و فعال است، با پاهای کوتاه و شخصیتی بزرگ."
+  }
+ },
+ {
+  "name": "Cardigan",
+  "slug": "cardigan",
+  "classDir": "n02113186-Cardigan",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "moderate",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "Wales",
+   "temperament": [
+    "Loyal",
+    "adaptable",
+    "watchful"
+   ],
+   "physical": "Short legs, long bushy tail, big ears",
+   "description": "The Cardigan Welsh Corgi has a long tail unlike the Pembroke, and is a loyal, steady herding dog. It is adaptable, watchful and affectionate, and enjoys activity and family life."
+  },
+  "fa": {
+   "name": "کورگی کاردیگان",
+   "origin": "ولز",
+   "temperament": [
+    "وفادار",
+    "سازگار",
+    "مراقب"
+   ],
+   "physical": "پاهای کوتاه، دم بلند و پرپشت، گوش‌های بزرگ",
+   "description": "کورگی ولزی کاردیگان برخلاف پمبروک دمی بلند دارد؛ سگ گله‌ی وفادار و استوار. سازگار، مراقب و مهربان است و فعالیت و زندگی خانوادگی را دوست دارد."
+  }
+ },
+ {
+  "name": "Toy poodle",
+  "slug": "toy-poodle",
+  "classDir": "n02113624-toy_poodle",
+  "size": "Toy",
+  "energy": "moderate",
+  "grooming": "high",
+  "living": "apartment",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France and Germany",
+   "temperament": [
+    "Smart",
+    "eager",
+    "lively"
+   ],
+   "physical": "Dense curly coat that sheds little, fine bones",
+   "description": "The smallest poodle, very intelligent, eager to learn and quick on its feet. It is lively, affectionate and trainable, an excellent apartment companion with a coat that needs regular grooming."
+  },
+  "fa": {
+   "name": "پودل توی",
+   "origin": "فرانسه و آلمان",
+   "temperament": [
+    "باهوش",
+    "مشتاق",
+    "سرزنده"
+   ],
+   "physical": "پوشش فرفری پرپشت که کم می‌ریزد، استخوان‌بندی ظریف",
+   "description": "کوچک‌ترین پودل؛ بسیار باهوش، مشتاق یادگیری و چابک. سرزنده، مهربان و آموزش‌پذیر است؛ همدم عالی آپارتمان با پوششی که آرایش منظم می‌خواهد."
+  }
+ },
+ {
+  "name": "Miniature poodle",
+  "slug": "miniature-poodle",
+  "classDir": "n02113712-miniature_poodle",
+  "size": "Small",
+  "energy": "high",
+  "grooming": "high",
+  "living": "adaptable",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France and Germany",
+   "temperament": [
+    "Smart",
+    "eager",
+    "lively"
+   ],
+   "physical": "Dense curly coat that sheds little",
+   "description": "A mid-sized poodle that is bright, trainable and full of energy. It is lively, affectionate and quick to learn, and needs regular grooming and mental challenges."
+  },
+  "fa": {
+   "name": "پودل مینیاتوری",
+   "origin": "فرانسه و آلمان",
+   "temperament": [
+    "باهوش",
+    "مشتاق",
+    "سرزنده"
+   ],
+   "physical": "پوشش فرفری پرپشت که کم می‌ریزد",
+   "description": "پودلی با اندازه‌ی متوسط که زیرک، آموزش‌پذیر و پر از انرژی است. سرزنده، مهربان و سریع‌یادگیر است و آرایش منظم و چالش ذهنی می‌خواهد."
+  }
+ },
+ {
+  "name": "Standard poodle",
+  "slug": "standard-poodle",
+  "classDir": "n02113799-standard_poodle",
+  "size": "Large",
+  "energy": "high",
+  "grooming": "high",
+  "living": "house",
+  "weather": "-",
+  "wild": false,
+  "en": {
+   "origin": "France and Germany",
+   "temperament": [
+    "Smart",
+    "proud",
+    "active"
+   ],
+   "physical": "Dense curly coat that sheds little, athletic build",
+   "description": "The original poodle, once a water retriever: elegant, athletic and very intelligent. It is proud, active and affectionate, with a coat that needs regular grooming and a mind that needs work."
+  },
+  "fa": {
+   "name": "پودل استاندارد",
+   "origin": "فرانسه و آلمان",
+   "temperament": [
+    "باهوش",
+    "مغرور",
+    "فعال"
+   ],
+   "physical": "پوشش فرفری پرپشت که کم می‌ریزد، بدنی ورزشکار",
+   "description": "پودل اصلی که زمانی رتریور آبی بود: زیبا، ورزشکار و بسیار باهوش. مغرور، فعال و مهربان است، با پوششی که آرایش منظم و ذهنی که کار می‌خواهد."
+  }
+ },
+ {
+  "name": "Mexican hairless",
+  "slug": "mexican-hairless",
+  "classDir": "n02113978-Mexican_hairless",
+  "size": "Small",
+  "energy": "moderate",
+  "grooming": "low",
+  "living": "apartment",
+  "weather": "cold-sensitive",
+  "wild": false,
+  "en": {
+   "origin": "Mexico",
+   "temperament": [
+    "Calm",
+    "alert",
+    "loyal"
+   ],
+   "physical": "Smooth bare skin (or a short coat), slim build",
+   "description": "The Xoloitzcuintli, an ancient Mexican breed linked with Aztec culture. It is calm, alert and loyal to its family, and its bare skin needs protection from sun and cold."
+  },
+  "fa": {
+   "name": "سگ بی‌مو مکزیکی",
+   "origin": "مکزیک",
+   "temperament": [
+    "آرام",
+    "هوشیار",
+    "وفادار"
+   ],
+   "physical": "پوست صاف و بی‌مو (یا پوشش کوتاه)، بدنی باریک",
+   "description": "«شولو»، نژادی باستانی مکزیکی که با فرهنگ آزتک‌ها پیوند دارد. آرام، هوشیار و به خانواده‌اش وفادار است و پوست بی‌مویش به محافظت در برابر آفتاب و سرما نیاز دارد."
+  }
+ },
+ {
+  "name": "Dingo",
+  "slug": "dingo",
+  "classDir": "n02115641-dingo",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "wild",
+  "weather": "-",
+  "wild": true,
+  "en": {
+   "origin": "Australia",
+   "temperament": [
+    "Independent",
+    "wary",
+    "intelligent"
+   ],
+   "physical": "Lean build, short sandy coat",
+   "description": "Australia's wild dog, not a domestic breed. It is independent, wary and intelligent, part of the dataset but not a typical pet."
+  },
+  "fa": {
+   "name": "دینگو",
+   "origin": "استرالیا",
+   "temperament": [
+    "مستقل",
+    "محتاط",
+    "باهوش"
+   ],
+   "physical": "بدنی لاغر، پوشش کوتاه شنی",
+   "description": "سگ وحشی استرالیا که نژاد اهلی نیست. مستقل، محتاط و باهوش است؛ بخشی از مجموعه‌داده است اما حیوان خانگی معمولی نیست."
+  }
+ },
+ {
+  "name": "Dhole",
+  "slug": "dhole",
+  "classDir": "n02115913-dhole",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "wild",
+  "weather": "-",
+  "wild": true,
+  "en": {
+   "origin": "Asia (India, Southeast and Central Asia)",
+   "temperament": [
+    "Social",
+    "vocal",
+    "cooperative"
+   ],
+   "physical": "Reddish coat, bushy dark tail, rounded ears",
+   "description": "An Asian wild dog that hunts in cooperative packs and communicates with whistles. It is social, vocal and cooperative, and not a domestic breed."
+  },
+  "fa": {
+   "name": "دُل (سگ وحشی آسیایی)",
+   "origin": "آسیا (هند، جنوب‌شرق و مرکز آسیا)",
+   "temperament": [
+    "اجتماعی",
+    "پرصدا",
+    "همکار"
+   ],
+   "physical": "پوشش مایل به قرمز، دم پرپشت و تیره، گوش‌های گرد",
+   "description": "سگ وحشی آسیایی که در گروه‌های همکار شکار می‌کند و با سوت ارتباط برقرار می‌کند. اجتماعی، پرصدا و اهل همکاری است و نژاد اهلی نیست."
+  }
+ },
+ {
+  "name": "African hunting dog",
+  "slug": "african-hunting-dog",
+  "classDir": "n02116738-African_hunting_dog",
+  "size": "Medium",
+  "energy": "very-high",
+  "grooming": "low",
+  "living": "wild",
+  "weather": "-",
+  "wild": true,
+  "en": {
+   "origin": "Sub-Saharan Africa",
+   "temperament": [
+    "Highly social",
+    "cooperative",
+    "energetic"
+   ],
+   "physical": "Mottled black, brown and white coat, large rounded ears",
+   "description": "The African wild dog (painted dog) hunts in tight-knit packs. It is highly social, cooperative and energetic, and not a domestic breed."
+  },
+  "fa": {
+   "name": "سگ شکاری آفریقایی",
+   "origin": "جنوب صحرای آفریقا",
+   "temperament": [
+    "بسیار اجتماعی",
+    "همکار",
+    "پرانرژی"
+   ],
+   "physical": "پوشش خال‌دار سیاه، قهوه‌ای و سفید، گوش‌های گرد و بزرگ",
+   "description": "سگ وحشی آفریقایی (سگ رنگین) در گروه‌های منسجم شکار می‌کند. بسیار اجتماعی، همکار و پرانرژی است و نژاد اهلی نیست."
+  }
+ }
+]

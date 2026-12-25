@@ -1,0 +1,962 @@
+{
+ "chihuahua": {
+  "source": "n02085620-Chihuahua/n02085620_4515.jpg",
+  "score": 8.706,
+  "original_size": [
+   500,
+   385
+  ]
+ },
+ "japanese-spaniel": {
+  "source": "n02085782-Japanese_spaniel/n02085782_267.jpg",
+  "score": 8.045,
+  "original_size": [
+   461,
+   371
+  ]
+ },
+ "maltese-dog": {
+  "source": "n02085936-Maltese_dog/n02085936_10447.jpg",
+  "score": 8.199,
+  "original_size": [
+   500,
+   421
+  ]
+ },
+ "pekinese": {
+  "source": "n02086079-Pekinese/n02086079_21987.jpg",
+  "score": 8.143,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "shih-tzu": {
+  "source": "n02086240-Shih-Tzu/n02086240_5976.jpg",
+  "score": 8.926,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "blenheim-spaniel": {
+  "source": "n02086646-Blenheim_spaniel/n02086646_2959.jpg",
+  "score": 8.388,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "papillon": {
+  "source": "n02086910-papillon/n02086910_3455.jpg",
+  "score": 8.505,
+  "original_size": [
+   500,
+   384
+  ]
+ },
+ "toy-terrier": {
+  "source": "n02087046-toy_terrier/n02087046_7149.jpg",
+  "score": 8.586,
+  "original_size": [
+   500,
+   405
+  ]
+ },
+ "rhodesian-ridgeback": {
+  "source": "n02087394-Rhodesian_ridgeback/n02087394_3275.jpg",
+  "score": 8.775,
+  "original_size": [
+   500,
+   361
+  ]
+ },
+ "afghan-hound": {
+  "source": "n02088094-Afghan_hound/n02088094_7131.jpg",
+  "score": 8.156,
+  "original_size": [
+   500,
+   358
+  ]
+ },
+ "basset": {
+  "source": "n02088238-basset/n02088238_12160.jpg",
+  "score": 8.784,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "beagle": {
+  "source": "n02088364-beagle/n02088364_16689.jpg",
+  "score": 8.882,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "bloodhound": {
+  "source": "n02088466-bloodhound/n02088466_7409.jpg",
+  "score": 8.611,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "bluetick": {
+  "source": "n02088632-bluetick/n02088632_4584.jpg",
+  "score": 9.062,
+  "original_size": [
+   480,
+   376
+  ]
+ },
+ "black-and-tan-coonhound": {
+  "source": "n02089078-black-and-tan_coonhound/n02089078_45.jpg",
+  "score": 8.62,
+  "original_size": [
+   585,
+   400
+  ]
+ },
+ "walker-hound": {
+  "source": "n02089867-Walker_hound/n02089867_3608.jpg",
+  "score": 8.246,
+  "original_size": [
+   1177,
+   942
+  ]
+ },
+ "english-foxhound": {
+  "source": "n02089973-English_foxhound/n02089973_3433.jpg",
+  "score": 8.99,
+  "original_size": [
+   500,
+   358
+  ]
+ },
+ "redbone": {
+  "source": "n02090379-redbone/n02090379_4423.jpg",
+  "score": 8.051,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "borzoi": {
+  "source": "n02090622-borzoi/n02090622_5885.jpg",
+  "score": 8.531,
+  "original_size": [
+   500,
+   374
+  ]
+ },
+ "irish-wolfhound": {
+  "source": "n02090721-Irish_wolfhound/n02090721_954.jpg",
+  "score": 8.191,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "italian-greyhound": {
+  "source": "n02091032-Italian_greyhound/n02091032_6728.jpg",
+  "score": 8.665,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "whippet": {
+  "source": "n02091134-whippet/n02091134_12029.jpg",
+  "score": 8.665,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "ibizan-hound": {
+  "source": "n02091244-Ibizan_hound/n02091244_100.jpg",
+  "score": 8.137,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "norwegian-elkhound": {
+  "source": "n02091467-Norwegian_elkhound/n02091467_6962.jpg",
+  "score": 8.731,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "otterhound": {
+  "source": "n02091635-otterhound/n02091635_2569.jpg",
+  "score": 7.353,
+  "original_size": [
+   640,
+   448
+  ]
+ },
+ "saluki": {
+  "source": "n02091831-Saluki/n02091831_961.jpg",
+  "score": 8.633,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "scottish-deerhound": {
+  "source": "n02092002-Scottish_deerhound/n02092002_6518.jpg",
+  "score": 8.151,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "weimaraner": {
+  "source": "n02092339-Weimaraner/n02092339_6509.jpg",
+  "score": 8.701,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "staffordshire-bullterrier": {
+  "source": "n02093256-Staffordshire_bullterrier/n02093256_1134.jpg",
+  "score": 8.514,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "american-staffordshire-terrier": {
+  "source": "n02093428-American_Staffordshire_terrier/n02093428_5635.jpg",
+  "score": 8.496,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "bedlington-terrier": {
+  "source": "n02093647-Bedlington_terrier/n02093647_2376.jpg",
+  "score": 8.774,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "border-terrier": {
+  "source": "n02093754-Border_terrier/n02093754_7707.jpg",
+  "score": 8.969,
+  "original_size": [
+   500,
+   399
+  ]
+ },
+ "kerry-blue-terrier": {
+  "source": "n02093859-Kerry_blue_terrier/n02093859_2055.jpg",
+  "score": 8.229,
+  "original_size": [
+   500,
+   332
+  ]
+ },
+ "irish-terrier": {
+  "source": "n02093991-Irish_terrier/n02093991_2518.jpg",
+  "score": 9.006,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "norfolk-terrier": {
+  "source": "n02094114-Norfolk_terrier/n02094114_1173.jpg",
+  "score": 8.502,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "norwich-terrier": {
+  "source": "n02094258-Norwich_terrier/n02094258_2107.jpg",
+  "score": 8.739,
+  "original_size": [
+   500,
+   344
+  ]
+ },
+ "yorkshire-terrier": {
+  "source": "n02094433-Yorkshire_terrier/n02094433_745.jpg",
+  "score": 7.389,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "wire-haired-fox-terrier": {
+  "source": "n02095314-wire-haired_fox_terrier/n02095314_1533.jpg",
+  "score": 8.108,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "lakeland-terrier": {
+  "source": "n02095570-Lakeland_terrier/n02095570_5641.jpg",
+  "score": 8.549,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "sealyham-terrier": {
+  "source": "n02095889-Sealyham_terrier/n02095889_4165.jpg",
+  "score": 7.248,
+  "original_size": [
+   1024,
+   768
+  ]
+ },
+ "airedale": {
+  "source": "n02096051-Airedale/n02096051_668.jpg",
+  "score": 8.762,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "cairn": {
+  "source": "n02096177-cairn/n02096177_4734.jpg",
+  "score": 8.153,
+  "original_size": [
+   500,
+   400
+  ]
+ },
+ "australian-terrier": {
+  "source": "n02096294-Australian_terrier/n02096294_7175.jpg",
+  "score": 8.026,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "dandie-dinmont": {
+  "source": "n02096437-Dandie_Dinmont/n02096437_4.jpg",
+  "score": 8.503,
+  "original_size": [
+   500,
+   372
+  ]
+ },
+ "boston-bull": {
+  "source": "n02096585-Boston_bull/n02096585_9834.jpg",
+  "score": 8.419,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "miniature-schnauzer": {
+  "source": "n02097047-miniature_schnauzer/n02097047_2178.jpg",
+  "score": 8.641,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "giant-schnauzer": {
+  "source": "n02097130-giant_schnauzer/n02097130_589.jpg",
+  "score": 8.981,
+  "original_size": [
+   500,
+   396
+  ]
+ },
+ "standard-schnauzer": {
+  "source": "n02097209-standard_schnauzer/n02097209_4148.jpg",
+  "score": 8.222,
+  "original_size": [
+   500,
+   354
+  ]
+ },
+ "scotch-terrier": {
+  "source": "n02097298-Scotch_terrier/n02097298_8301.jpg",
+  "score": 8.832,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "tibetan-terrier": {
+  "source": "n02097474-Tibetan_terrier/n02097474_1728.jpg",
+  "score": 8.352,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "silky-terrier": {
+  "source": "n02097658-silky_terrier/n02097658_1789.jpg",
+  "score": 8.429,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "soft-coated-wheaten-terrier": {
+  "source": "n02098105-soft-coated_wheaten_terrier/n02098105_2872.jpg",
+  "score": 7.981,
+  "original_size": [
+   500,
+   374
+  ]
+ },
+ "west-highland-white-terrier": {
+  "source": "n02098286-West_Highland_white_terrier/n02098286_2359.jpg",
+  "score": 9.051,
+  "original_size": [
+   500,
+   359
+  ]
+ },
+ "lhasa": {
+  "source": "n02098413-Lhasa/n02098413_6737.jpg",
+  "score": 7.968,
+  "original_size": [
+   500,
+   333
+  ]
+ },
+ "flat-coated-retriever": {
+  "source": "n02099267-flat-coated_retriever/n02099267_3948.jpg",
+  "score": 8.661,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "curly-coated-retriever": {
+  "source": "n02099429-curly-coated_retriever/n02099429_2838.jpg",
+  "score": 8.674,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "golden-retriever": {
+  "source": "n02099601-golden_retriever/n02099601_6139.jpg",
+  "score": 8.167,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "labrador-retriever": {
+  "source": "n02099712-Labrador_retriever/n02099712_7497.jpg",
+  "score": 8.763,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "chesapeake-bay-retriever": {
+  "source": "n02099849-Chesapeake_Bay_retriever/n02099849_3592.jpg",
+  "score": 8.655,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "german-short-haired-pointer": {
+  "source": "n02100236-German_short-haired_pointer/n02100236_619.jpg",
+  "score": 8.304,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "vizsla": {
+  "source": "n02100583-vizsla/n02100583_3008.jpg",
+  "score": 8.468,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "english-setter": {
+  "source": "n02100735-English_setter/n02100735_5713.jpg",
+  "score": 8.246,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "irish-setter": {
+  "source": "n02100877-Irish_setter/n02100877_828.jpg",
+  "score": 8.613,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "gordon-setter": {
+  "source": "n02101006-Gordon_setter/n02101006_2316.jpg",
+  "score": 8.286,
+  "original_size": [
+   500,
+   354
+  ]
+ },
+ "brittany-spaniel": {
+  "source": "n02101388-Brittany_spaniel/n02101388_4875.jpg",
+  "score": 8.082,
+  "original_size": [
+   499,
+   338
+  ]
+ },
+ "clumber": {
+  "source": "n02101556-clumber/n02101556_5167.jpg",
+  "score": 8.278,
+  "original_size": [
+   500,
+   333
+  ]
+ },
+ "english-springer": {
+  "source": "n02102040-English_springer/n02102040_1300.jpg",
+  "score": 9.289,
+  "original_size": [
+   500,
+   422
+  ]
+ },
+ "welsh-springer-spaniel": {
+  "source": "n02102177-Welsh_springer_spaniel/n02102177_1702.jpg",
+  "score": 8.445,
+  "original_size": [
+   500,
+   392
+  ]
+ },
+ "cocker-spaniel": {
+  "source": "n02102318-cocker_spaniel/n02102318_11704.jpg",
+  "score": 8.413,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "sussex-spaniel": {
+  "source": "n02102480-Sussex_spaniel/n02102480_101.jpg",
+  "score": 8.639,
+  "original_size": [
+   450,
+   382
+  ]
+ },
+ "irish-water-spaniel": {
+  "source": "n02102973-Irish_water_spaniel/n02102973_879.jpg",
+  "score": 8.392,
+  "original_size": [
+   800,
+   600
+  ]
+ },
+ "kuvasz": {
+  "source": "n02104029-kuvasz/n02104029_455.jpg",
+  "score": 8.462,
+  "original_size": [
+   500,
+   394
+  ]
+ },
+ "schipperke": {
+  "source": "n02104365-schipperke/n02104365_7641.jpg",
+  "score": 8.366,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "groenendael": {
+  "source": "n02105056-groenendael/n02105056_6600.jpg",
+  "score": 8.701,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "malinois": {
+  "source": "n02105162-malinois/n02105162_5731.jpg",
+  "score": 8.095,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "briard": {
+  "source": "n02105251-briard/n02105251_7738.jpg",
+  "score": 8.641,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "kelpie": {
+  "source": "n02105412-kelpie/n02105412_1920.jpg",
+  "score": 9.015,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "komondor": {
+  "source": "n02105505-komondor/n02105505_1541.jpg",
+  "score": 8.985,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "old-english-sheepdog": {
+  "source": "n02105641-Old_English_sheepdog/n02105641_8289.jpg",
+  "score": 8.578,
+  "original_size": [
+   500,
+   401
+  ]
+ },
+ "shetland-sheepdog": {
+  "source": "n02105855-Shetland_sheepdog/n02105855_13955.jpg",
+  "score": 8.45,
+  "original_size": [
+   500,
+   354
+  ]
+ },
+ "collie": {
+  "source": "n02106030-collie/n02106030_15888.jpg",
+  "score": 8.395,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "border-collie": {
+  "source": "n02106166-Border_collie/n02106166_1031.jpg",
+  "score": 8.408,
+  "original_size": [
+   500,
+   372
+  ]
+ },
+ "bouvier-des-flandres": {
+  "source": "n02106382-Bouvier_des_Flandres/n02106382_3014.jpg",
+  "score": 8.451,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "rottweiler": {
+  "source": "n02106550-Rottweiler/n02106550_982.jpg",
+  "score": 9.01,
+  "original_size": [
+   500,
+   374
+  ]
+ },
+ "german-shepherd": {
+  "source": "n02106662-German_shepherd/n02106662_2631.jpg",
+  "score": 8.475,
+  "original_size": [
+   500,
+   332
+  ]
+ },
+ "doberman": {
+  "source": "n02107142-Doberman/n02107142_16429.jpg",
+  "score": 8.473,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "miniature-pinscher": {
+  "source": "n02107312-miniature_pinscher/n02107312_6680.jpg",
+  "score": 8.682,
+  "original_size": [
+   500,
+   342
+  ]
+ },
+ "greater-swiss-mountain-dog": {
+  "source": "n02107574-Greater_Swiss_Mountain_dog/n02107574_2352.jpg",
+  "score": 9.101,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "bernese-mountain-dog": {
+  "source": "n02107683-Bernese_mountain_dog/n02107683_3931.jpg",
+  "score": 8.733,
+  "original_size": [
+   500,
+   374
+  ]
+ },
+ "appenzeller": {
+  "source": "n02107908-Appenzeller/n02107908_2555.jpg",
+  "score": 8.852,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "entlebucher": {
+  "source": "n02108000-EntleBucher/n02108000_1225.jpg",
+  "score": 8.238,
+  "original_size": [
+   512,
+   384
+  ]
+ },
+ "boxer": {
+  "source": "n02108089-boxer/n02108089_2723.jpg",
+  "score": 8.581,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "bull-mastiff": {
+  "source": "n02108422-bull_mastiff/n02108422_2207.jpg",
+  "score": 8.03,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "tibetan-mastiff": {
+  "source": "n02108551-Tibetan_mastiff/n02108551_2778.jpg",
+  "score": 8.106,
+  "original_size": [
+   440,
+   345
+  ]
+ },
+ "french-bulldog": {
+  "source": "n02108915-French_bulldog/n02108915_5319.jpg",
+  "score": 8.913,
+  "original_size": [
+   500,
+   433
+  ]
+ },
+ "great-dane": {
+  "source": "n02109047-Great_Dane/n02109047_25342.jpg",
+  "score": 8.471,
+  "original_size": [
+   500,
+   403
+  ]
+ },
+ "saint-bernard": {
+  "source": "n02109525-Saint_Bernard/n02109525_2810.jpg",
+  "score": 8.13,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "eskimo-dog": {
+  "source": "n02109961-Eskimo_dog/n02109961_4054.jpg",
+  "score": 8.578,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "malamute": {
+  "source": "n02110063-malamute/n02110063_17378.jpg",
+  "score": 8.51,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "siberian-husky": {
+  "source": "n02110185-Siberian_husky/n02110185_1511.jpg",
+  "score": 8.407,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "affenpinscher": {
+  "source": "n02110627-affenpinscher/n02110627_7065.jpg",
+  "score": 8.423,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "basenji": {
+  "source": "n02110806-basenji/n02110806_4435.jpg",
+  "score": 8.592,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "pug": {
+  "source": "n02110958-pug/n02110958_15746.jpg",
+  "score": 8.585,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "leonberg": {
+  "source": "n02111129-Leonberg/n02111129_3087.jpg",
+  "score": 8.744,
+  "original_size": [
+   489,
+   371
+  ]
+ },
+ "newfoundland": {
+  "source": "n02111277-Newfoundland/n02111277_1029.jpg",
+  "score": 8.93,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "great-pyrenees": {
+  "source": "n02111500-Great_Pyrenees/n02111500_6338.jpg",
+  "score": 8.7,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "samoyed": {
+  "source": "n02111889-Samoyed/n02111889_1532.jpg",
+  "score": 7.989,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "pomeranian": {
+  "source": "n02112018-Pomeranian/n02112018_2255.jpg",
+  "score": 9.073,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "chow": {
+  "source": "n02112137-chow/n02112137_9280.jpg",
+  "score": 8.098,
+  "original_size": [
+   500,
+   401
+  ]
+ },
+ "keeshond": {
+  "source": "n02112350-keeshond/n02112350_8201.jpg",
+  "score": 8.021,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "brabancon-griffon": {
+  "source": "n02112706-Brabancon_griffon/n02112706_1541.jpg",
+  "score": 8.389,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "pembroke": {
+  "source": "n02113023-Pembroke/n02113023_11397.jpg",
+  "score": 8.706,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "cardigan": {
+  "source": "n02113186-Cardigan/n02113186_5841.jpg",
+  "score": 8.878,
+  "original_size": [
+   571,
+   371
+  ]
+ },
+ "toy-poodle": {
+  "source": "n02113624-toy_poodle/n02113624_8936.jpg",
+  "score": 7.805,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "miniature-poodle": {
+  "source": "n02113712-miniature_poodle/n02113712_2568.jpg",
+  "score": 7.745,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "standard-poodle": {
+  "source": "n02113799-standard_poodle/n02113799_1474.jpg",
+  "score": 8.744,
+  "original_size": [
+   500,
+   375
+  ]
+ },
+ "mexican-hairless": {
+  "source": "n02113978-Mexican_hairless/n02113978_2306.jpg",
+  "score": 7.749,
+  "original_size": [
+   500,
+   378
+  ]
+ },
+ "dingo": {
+  "source": "n02115641-dingo/n02115641_4677.jpg",
+  "score": 8.774,
+  "original_size": [
+   500,
+   377
+  ]
+ },
+ "dhole": {
+  "source": "n02115913-dhole/n02115913_3196.jpg",
+  "score": 8.589,
+  "original_size": [
+   1492,
+   1040
+  ]
+ },
+ "african-hunting-dog": {
+  "source": "n02116738-African_hunting_dog/n02116738_6038.jpg",
+  "score": 8.792,
+  "original_size": [
+   500,
+   333
+  ]
+ }
+}

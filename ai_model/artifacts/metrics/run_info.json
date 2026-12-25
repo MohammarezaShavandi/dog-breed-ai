@@ -1,0 +1,167 @@
+{
+  "model": {
+    "arch": "MobileNetV2 (alpha 1.0, 96x96) with custom classifier head",
+    "framework": "Keras / TensorFlow",
+    "pretrained_weights": "MobileNetV2 Keras Applications no-top weights file for 96x96 input (ImageNet-trained)",
+    "num_parameters": 2616760,
+    "trainable_parameters_stage1": 358776,
+    "trainable_parameters_stage2": 1553656,
+    "num_classes": 120,
+    "architecture": {
+      "input": [
+        96,
+        96,
+        3
+      ],
+      "flow": [
+        {
+          "id": "input",
+          "label": "Input image",
+          "detail": "96x96x3 RGB, float values 0-255"
+        },
+        {
+          "id": "aug",
+          "label": "Augmentation (training only)",
+          "detail": "RandomFlip, RandomRotation, RandomZoom, RandomTranslation; inactive at inference"
+        },
+        {
+          "id": "scale",
+          "label": "Rescale",
+          "detail": "x / 127.5 - 1 (inside the model)"
+        },
+        {
+          "id": "backbone",
+          "label": "MobileNetV2 backbone",
+          "detail": "154 layers, 17 inverted-residual blocks, 1280 output channels, ReLU6"
+        },
+        {
+          "id": "gap",
+          "label": "Global average pooling",
+          "detail": "1280 features"
+        },
+        {
+          "id": "dense",
+          "label": "Dense 256",
+          "detail": "relu"
+        },
+        {
+          "id": "dropout",
+          "label": "Dropout",
+          "detail": "rate 0.4 (training only)"
+        },
+        {
+          "id": "out",
+          "label": "Dense 120",
+          "detail": "softmax -> one probability per breed"
+        }
+      ],
+      "augmentation": {
+        "random_flip": {
+          "mode": "horizontal"
+        },
+        "random_rotation": {
+          "factor": [
+            -0.05,
+            0.05
+          ],
+          "fill_mode": "reflect"
+        },
+        "random_zoom": {
+          "height_factor": 0.1,
+          "width_factor": null,
+          "fill_mode": "reflect"
+        },
+        "random_translation": {
+          "height_factor": 0.05,
+          "width_factor": 0.05,
+          "fill_mode": "reflect"
+        }
+      },
+      "num_classes": 120,
+      "feature_channels": 1280,
+      "backbone_layers": 154
+    }
+  },
+  "preprocessing": {
+    "input_size": 96,
+    "crop": 96,
+    "resize": 96,
+    "color": "RGB",
+    "interpolation": "bilinear (tf.image.resize, no antialiasing)",
+    "aspect_ratio": "not preserved: the whole image is resized to a square",
+    "scaling": "x / 127.5 - 1, applied inside the model",
+    "mean": null,
+    "std": null
+  },
+  "augmentation": {
+    "random_flip": {
+      "mode": "horizontal"
+    },
+    "random_rotation": {
+      "factor": [
+        -0.05,
+        0.05
+      ],
+      "fill_mode": "reflect"
+    },
+    "random_zoom": {
+      "height_factor": 0.1,
+      "width_factor": null,
+      "fill_mode": "reflect"
+    },
+    "random_translation": {
+      "height_factor": 0.05,
+      "width_factor": 0.05,
+      "fill_mode": "reflect"
+    }
+  },
+  "training": {
+    "epochs_configured": 20,
+    "epochs_run": 20,
+    "best_epoch": 17,
+    "best_val_accuracy": 0.6443,
+    "early_stopped": false,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "loss": "sparse categorical cross-entropy",
+    "learning_rate": {
+      "stage1": 0.001,
+      "stage2": 1e-05
+    },
+    "seed": 42,
+    "weight_decay": null,
+    "scheduler": "ReduceLROnPlateau(factor=0.2, patience=1, monitor val_loss)",
+    "early_stopping": "patience 3, monitor val_loss, restore best weights",
+    "checkpoint": "best val_accuracy",
+    "split": "70% train / 15% validation / 15% test; random split, stratified by class, random_state=42 (not the official Stanford split)",
+    "stages": [
+      {
+        "name": "Stage 1: train the new head",
+        "epochs_run": 10,
+        "epochs_max": 10,
+        "learning_rate": 0.001,
+        "trainable_parameters": 358776,
+        "note": "MobileNetV2 backbone frozen"
+      },
+      {
+        "name": "Stage 2: fine-tune",
+        "epochs_run": 10,
+        "epochs_max": 10,
+        "learning_rate": 1e-05,
+        "trainable_parameters": 1553656,
+        "note": "last 20 backbone layers unfrozen, BatchNorm kept frozen"
+      }
+    ],
+    "device": "CPU (TensorFlow has no GPU support on native Windows)",
+    "mixed_precision": false,
+    "duration_seconds": 1179,
+    "duration_note": "sum of per-epoch times printed by the notebook",
+    "limit_batches": null
+  },
+  "environment": {
+    "python": "3.12.4",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "gpu": null
+  }
+}

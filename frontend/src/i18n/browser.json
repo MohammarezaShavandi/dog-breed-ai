@@ -1,0 +1,36 @@
+{
+  "en": {
+    "home.how.s1.d": "Drop in a JPG, PNG or WEBP. It stays on your device.",
+    "home.f4.t": "Photos stay on your device",
+    "home.f4.d": "The model runs inside your browser. Your photo is never uploaded.",
+    "home.faq.a3": "No. The model runs in your browser, so the photo is never sent anywhere.",
+    "pipe.validate.d": "The browser checks the file type (JPG, PNG, WEBP), size and that the image is readable.",
+    "pipe.run.d": "ONNX Runtime Web executes the model on your own device.",
+    "about.arch.sub": "What happens when you choose a photo: everything runs in your browser.",
+    "about.node.api": "Preprocessing",
+    "about.node.apiD1": "decodes, resizes, crops",
+    "about.node.apiD2": "in your browser",
+    "about.node.onnxD1": "loaded on first use",
+    "about.node.reportD1": "served as a static file",
+    "status.online": "Runs in your browser",
+    "status.onlineBreeds": "Runs in your browser · {n} breeds",
+    "err.network_error": "Could not download the model. Check your connection and try again."
+  },
+  "fa": {
+    "home.how.s1.d": "عکس JPG، PNG یا WEBP را بیندازید. عکس روی دستگاه خودتان می‌ماند.",
+    "home.f4.t": "عکس‌ها روی دستگاه شما می‌مانند",
+    "home.f4.d": "مدل داخل مرورگر شما اجرا می‌شود و عکس هیچ‌جا آپلود نمی‌شود.",
+    "home.faq.a3": "خیر. مدل داخل مرورگر اجرا می‌شود و عکس به جایی ارسال نمی‌شود.",
+    "pipe.validate.d": "مرورگر نوع فایل (JPG، PNG، WEBP)، حجم و خوانا بودن عکس را بررسی می‌کند.",
+    "pipe.run.d": "ONNX Runtime Web مدل را روی دستگاه خودتان اجرا می‌کند.",
+    "about.arch.sub": "وقتی عکسی انتخاب می‌کنید، همه‌چیز داخل مرورگر انجام می‌شود.",
+    "about.node.api": "پیش‌پردازش",
+    "about.node.apiD1": "خواندن، تغییر اندازه و برش",
+    "about.node.apiD2": "داخل مرورگر",
+    "about.node.onnxD1": "در اولین استفاده بارگذاری می‌شود",
+    "about.node.reportD1": "به‌صورت فایل ثابت",
+    "status.online": "در مرورگر شما اجرا می‌شود",
+    "status.onlineBreeds": "اجرا در مرورگر شما · {n} نژاد",
+    "err.network_error": "دانلود مدل انجام نشد. اتصال اینترنت را بررسی و دوباره تلاش کنید."
+  }
+}

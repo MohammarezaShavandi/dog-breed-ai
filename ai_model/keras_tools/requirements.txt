@@ -1,0 +1,11 @@
+# Use the Python environment that already has TensorFlow (the one you ran the notebook in), then:
+#   python -m pip install -r keras_tools/requirements.txt
+numpy
+scipy
+scikit-learn
+matplotlib
+Pillow
+PyYAML
+onnx
+onnxruntime
+tf2onnx

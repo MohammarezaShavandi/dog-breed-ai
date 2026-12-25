@@ -1,0 +1,33 @@
+{
+  "siteName": "PawLens",
+  "pages": {
+    "/": {
+      "en": { "h1": "Discover Your Dog’s Breed with AI", "title": "PawLens | AI dog breed recognition from a photo", "description": "Upload a dog photo and an AI model trained on 120 breeds predicts the most likely breed, with honest confidence scores and a full technical report." },
+      "fa": { "h1": "نژاد سگ‌تان را با هوش مصنوعی کشف کنید", "title": "PawLens | تشخیص نژاد سگ با هوش مصنوعی از روی عکس", "description": "یک عکس از سگ بارگذاری کنید تا مدل هوش مصنوعی‌ای که روی ۱۲۰ نژاد آموزش دیده، محتمل‌ترین نژاد را با درصد اطمینان صادقانه و گزارش فنی کامل پیش‌بینی کند." }
+    },
+    "/detect": {
+      "en": { "h1": "Breed detection", "title": "Dog breed detection from a photo | PawLens", "description": "Upload a clear photo of a dog and get the most likely breeds ranked with the model's real confidence. Free, no account, photos are not stored." },
+      "fa": { "h1": "تشخیص نژاد", "title": "تشخیص نژاد سگ از روی عکس | PawLens", "description": "یک عکس واضح از سگ بارگذاری کنید و محتمل‌ترین نژادها را با اطمینان واقعی مدل ببینید. رایگان، بدون حساب کاربری و بدون ذخیره‌ی عکس." }
+    },
+    "/breeds": {
+      "en": { "h1": "Meet the 120 breeds", "title": "120 dog breeds: photos, temperament, size and origin | PawLens", "description": "Browse the 120 dog breeds the AI model can recognise, with a photo, origin, size, temperament and what each breed is like to live with." },
+      "fa": { "h1": "با ۱۲۰ نژاد آشنا شوید", "title": "۱۲۰ نژاد سگ: عکس، خلق‌وخو، اندازه و خاستگاه | PawLens", "description": "۱۲۰ نژاد سگی که مدل می‌شناسد را ببینید: عکس، خاستگاه، اندازه، خلق‌وخو و اینکه زندگی با هر نژاد چگونه است." }
+    },
+    "/model": {
+      "en": { "h1": "How the model works", "title": "How the dog breed AI model works | PawLens", "description": "Architecture, dataset, preprocessing, training, evaluation and limitations of the dog breed classifier, with the real numbers from the training run." },
+      "fa": { "h1": "مدل چگونه کار می‌کند", "title": "مدل تشخیص نژاد سگ چگونه کار می‌کند | PawLens", "description": "معماری، مجموعه‌داده، پیش‌پردازش، آموزش، ارزیابی و محدودیت‌های مدل تشخیص نژاد سگ، با اعداد واقعی اجرای آموزش." }
+    },
+    "/about": {
+      "en": { "h1": "About the project", "title": "About the PawLens project | PawLens", "description": "Objectives, technologies, architecture and development approach of PawLens, a full-stack machine learning project for dog breed recognition." },
+      "fa": { "h1": "درباره‌ی پروژه", "title": "درباره‌ی پروژه‌ی PawLens | PawLens", "description": "هدف‌ها، فناوری‌ها، معماری و رویکرد توسعه‌ی PawLens، یک پروژه‌ی یادگیری ماشین کامل برای تشخیص نژاد سگ." }
+    },
+    "/me": {
+      "en": { "h1": "About me", "title": "About me | PawLens", "description": "About the developer behind PawLens: background, skills, experience and how to get in touch." },
+      "fa": { "h1": "درباره‌ی من", "title": "درباره‌ی من | PawLens", "description": "درباره‌ی توسعه‌دهنده‌ی PawLens: پیشینه، مهارت‌ها، سوابق و راه ارتباط." }
+    }
+  },
+  "breed": {
+    "en": { "title": "{name} dog breed: temperament, size and origin | PawLens", "description": "{description} Origin: {origin}. Size: {size}. Temperament: {temperament}." },
+    "fa": { "title": "{name}؛ خلق‌وخو، اندازه و خاستگاه این نژاد سگ | PawLens", "description": "{description} خاستگاه: {origin}. اندازه: {size}. خلق‌وخو: {temperament}." }
+  }
+}

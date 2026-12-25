@@ -1,0 +1,42 @@
+# All training settings live here. Nothing in src/ hardcodes a hyperparameter.
+seed: 42
+
+data:
+  root: datasets/stanford_dogs        # must contain Images/ and train_list.mat / test_list.mat (see README)
+  val_fraction: 0.15                  # carved from the OFFICIAL train list, stratified by class
+  check_content_duplicates: true      # md5 check that no identical file sits in two splits
+  num_workers: 2
+
+model:
+  arch: efficientnet_b0               # efficientnet_b0 | efficientnet_b1 | mobilenet_v3_large | convnext_tiny | resnet50
+  pretrained: true                    # ImageNet-1K weights (downloaded by torchvision on first run)
+  dropout: 0.3
+
+preprocessing:                        # shared by training-eval, evaluation and the backend (exported as preprocessing.json)
+  resize: 256
+  crop: 224
+  interpolation: bilinear             # bilinear | bicubic
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+augmentation:                         # training split only
+  random_resized_crop_scale: [0.5, 1.0]
+  horizontal_flip: 0.5
+  rotation_degrees: 10
+  color_jitter: 0.2
+
+training:
+  epochs: 30
+  batch_size: 32
+  freeze_backbone_epochs: 2           # train only the new classifier head first
+  head_lr: 0.001
+  backbone_lr: 0.0001
+  weight_decay: 0.0001
+  label_smoothing: 0.1
+  warmup_epochs: 1
+  early_stopping_patience: 6          # epochs without val-accuracy improvement
+  mixed_precision: true               # only used on CUDA
+  grad_clip: 1.0
+
+output:
+  dir: artifacts

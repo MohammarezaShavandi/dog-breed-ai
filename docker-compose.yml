@@ -1,0 +1,30 @@
+# Website:   docker compose up --build        -> http://localhost:8080
+# Tools:     docker compose --profile tools run --rm tools <command>      (see DOCKER.md)
+services:
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    volumes:
+      - ./backend/app/models:/home/user/app/app/models:ro      # model.onnx, labels.json, preprocessing.json, model_report.json, plots/
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: ""                         # same-origin: nginx proxies /api to the backend
+        VITE_SITE_URL: "${SITE_URL:-}"                # set SITE_URL in .env for canonical links and sitemap
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  tools:
+    profiles: ["tools"]
+    build:
+      context: ./ai_model
+      dockerfile: Dockerfile.tools
+    working_dir: /repo/ai_model
+    volumes:
+      - .:/repo
+      - "${ML_DIR:-.}:/ml:ro"                          # your folder with the .keras file, classes txt and images/

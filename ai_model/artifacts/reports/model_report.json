@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "status": "partial",
+  "generated_at": "2026-11-29T04:32:31+00:00",
+  "warnings": [],
+  "missing": [
+    "test_metrics",
+    "dataset_summary",
+    "inference_benchmark",
+    "export_report"
+  ],
+  "model": {
+    "arch": "MobileNetV2 (alpha 1.0, 96x96) with custom classifier head",
+    "framework": "Keras / TensorFlow",
+    "pretrained_weights": "MobileNetV2 Keras Applications no-top weights file for 96x96 input (ImageNet-trained)",
+    "num_parameters": 2616760,
+    "trainable_parameters_stage1": 358776,
+    "trainable_parameters_stage2": 1553656,
+    "num_classes": 120,
+    "architecture": {
+      "input": [
+        96,
+        96,
+        3
+      ],
+      "flow": [
+        {
+          "id": "input",
+          "label": "Input image",
+          "detail": "96x96x3 RGB, float values 0-255"
+        },
+        {
+          "id": "aug",
+          "label": "Augmentation (training only)",
+          "detail": "RandomFlip, RandomRotation, RandomZoom, RandomTranslation; inactive at inference"
+        },
+        {
+          "id": "scale",
+          "label": "Rescale",
+          "detail": "x / 127.5 - 1 (inside the model)"
+        },
+        {
+          "id": "backbone",
+          "label": "MobileNetV2 backbone",
+          "detail": "154 layers, 17 inverted-residual blocks, 1280 output channels, ReLU6"
+        },
+        {
+          "id": "gap",
+          "label": "Global average pooling",
+          "detail": "1280 features"
+        },
+        {
+          "id": "dense",
+          "label": "Dense 256",
+          "detail": "relu"
+        },
+        {
+          "id": "dropout",
+          "label": "Dropout",
+          "detail": "rate 0.4 (training only)"
+        },
+        {
+          "id": "out",
+          "label": "Dense 120",
+          "detail": "softmax -> one probability per breed"
+        }
+      ],
+      "augmentation": {
+        "random_flip": {
+          "mode": "horizontal"
+        },
+        "random_rotation": {
+          "factor": [
+            -0.05,
+            0.05
+          ],
+          "fill_mode": "reflect"
+        },
+        "random_zoom": {
+          "height_factor": 0.1,
+          "width_factor": null,
+          "fill_mode": "reflect"
+        },
+        "random_translation": {
+          "height_factor": 0.05,
+          "width_factor": 0.05,
+          "fill_mode": "reflect"
+        }
+      },
+      "num_classes": 120,
+      "feature_channels": 1280,
+      "backbone_layers": 154
+    }
+  },
+  "dataset": null,
+  "preprocessing": {
+    "input_size": 96,
+    "crop": 96,
+    "resize": 96,
+    "color": "RGB",
+    "interpolation": "bilinear (tf.image.resize, no antialiasing)",
+    "aspect_ratio": "not preserved: the whole image is resized to a square",
+    "scaling": "x / 127.5 - 1, applied inside the model",
+    "mean": null,
+    "std": null
+  },
+  "augmentation": {
+    "random_flip": {
+      "mode": "horizontal"
+    },
+    "random_rotation": {
+      "factor": [
+        -0.05,
+        0.05
+      ],
+      "fill_mode": "reflect"
+    },
+    "random_zoom": {
+      "height_factor": 0.1,
+      "width_factor": null,
+      "fill_mode": "reflect"
+    },
+    "random_translation": {
+      "height_factor": 0.05,
+      "width_factor": 0.05,
+      "fill_mode": "reflect"
+    }
+  },
+  "training": {
+    "epochs_configured": 20,
+    "epochs_run": 20,
+    "best_epoch": 17,
+    "best_val_accuracy": 0.6443,
+    "early_stopped": false,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "loss": "sparse categorical cross-entropy",
+    "learning_rate": {
+      "stage1": 0.001,
+      "stage2": 1e-05
+    },
+    "seed": 42,
+    "weight_decay": null,
+    "scheduler": "ReduceLROnPlateau(factor=0.2, patience=1, monitor val_loss)",
+    "early_stopping": "patience 3, monitor val_loss, restore best weights",
+    "checkpoint": "best val_accuracy",
+    "split": "70% train / 15% validation / 15% test; random split, stratified by class, random_state=42 (not the official Stanford split)",
+    "stages": [
+      {
+        "name": "Stage 1: train the new head",
+        "epochs_run": 10,
+        "epochs_max": 10,
+        "learning_rate": 0.001,
+        "trainable_parameters": 358776,
+        "note": "MobileNetV2 backbone frozen"
+      },
+      {
+        "name": "Stage 2: fine-tune",
+        "epochs_run": 10,
+        "epochs_max": 10,
+        "learning_rate": 1e-05,
+        "trainable_parameters": 1553656,
+        "note": "last 20 backbone layers unfrozen, BatchNorm kept frozen"
+      }
+    ],
+    "device": "CPU (TensorFlow has no GPU support on native Windows)",
+    "mixed_precision": false,
+    "duration_seconds": 1179,
+    "duration_note": "sum of per-epoch times printed by the notebook",
+    "limit_batches": null
+  },
+  "environment": {
+    "python": "3.12.4",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "gpu": null
+  },
+  "history": {
+    "train_loss": [
+      2.951,
+      2.0237,
+      1.8148,
+      1.7057,
+      1.6091,
+      1.3866,
+      1.3232,
+      1.293,
+      1.2245,
+      1.2177,
+      1.2399,
+      1.2296,
+      1.1787,
+      1.1445,
+      1.1548,
+      1.1338,
+      1.1337,
+      1.1077,
+      1.1208,
+      1.1161
+    ],
+    "train_acc": [
+      0.2926,
+      0.4602,
+      0.5068,
+      0.5271,
+      0.5434,
+      0.6054,
+      0.6211,
+      0.626,
+      0.6513,
+      0.6452,
+      0.6413,
+      0.6451,
+      0.6522,
+      0.6634,
+      0.6601,
+      0.6677,
+      0.6674,
+      0.6783,
+      0.6697,
+      0.6703
+    ],
+    "val_loss": [
+      1.4367,
+      1.3595,
+      1.3313,
+      1.297,
+      1.3075,
+      1.2824,
+      1.2608,
+      1.2659,
+      1.2591,
+      1.2607,
+      1.2865,
+      1.2831,
+      1.2853,
+      1.2819,
+      1.2817,
+      1.2828,
+      1.2773,
+      1.278,
+      1.2773,
+      1.2769
+    ],
+    "val_acc": [
+      0.5983,
+      0.6051,
+      0.6203,
+      0.6223,
+      0.621,
+      0.6349,
+      0.6411,
+      0.6408,
+      0.6443,
+      0.6427,
+      0.6388,
+      0.6408,
+      0.6395,
+      0.6408,
+      0.6401,
+      0.6427,
+      0.6443,
+      0.6427,
+      0.6427,
+      0.643
+    ],
+    "lr": [
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.001,
+      0.0002,
+      0.0002,
+      0.0002,
+      4e-05,
+      4e-05,
+      1e-05,
+      1e-05,
+      1e-05,
+      2e-06,
+      2e-06,
+      2e-06,
+      4e-07,
+      4e-07,
+      1e-07,
+      1e-07
+    ],
+    "stage": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "evaluation": null,
+  "reported_in_notebook": {
+    "source": "printed by the notebook (cells 'Stage 1 Evaluation', 'Final Test Evaluation', 'Classification Report')",
+    "stage1_test_accuracy": 0.637188196182251,
+    "stage1_test_loss": 1.2612618207931519,
+    "final_test_accuracy": 0.6391,
+    "final_test_loss": 1.2779,
+    "macro_precision": 0.67,
+    "macro_recall": 0.63,
+    "macro_f1": 0.63,
+    "weighted_precision": 0.67,
+    "weighted_recall": 0.64,
+    "weighted_f1": 0.64,
+    "num_samples": 3087
+  },
+  "dataset_audit": null,
+  "inference": null,
+  "plots": {
+    "loss_curve": "plots/loss_curve.png",
+    "acc_curve": "plots/acc_curve.png"
+  }
+}
