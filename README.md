@@ -5,7 +5,7 @@ a transfer-learning model, a FastAPI inference service and a React website that 
 
 ![CI](https://github.com/MohammadrezaShavandi/dog-breed-ai/actions/workflows/ci.yml/badge.svg)
 
-**Live demo:** https://mohammadrezashavandi.github.io/dog-breed-ai/
+**Live demo:** https://mohammarezashavandi.github.io/dog-breed-ai/
 
 The demo runs the model in the browser (ONNX Runtime Web), so photos never leave your device. Build it locally with `npm run build:pages` in `frontend/`. The FastAPI backend remains for local and Docker use.
 
