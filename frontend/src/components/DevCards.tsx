@@ -32,7 +32,7 @@ export function DevCards() {
             <motion.span className="absolute inset-0 rounded-full bg-[conic-gradient(#f59e0b,#f472b6,#38bdf8,#f59e0b)]" animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 5, ease: 'linear' }} />
             <span className="absolute inset-1 grid place-items-center rounded-full bg-ink-900 font-display text-3xl font-bold text-amber-400">MS</span>
           </div>
-          <h2 className="mt-4 font-display text-2xl font-bold">{t(profile.name, 'محمدرضا شاوندی')}</h2>
+          <h2 className="mt-4 font-display text-2xl font-bold">{t(profile.name, 'محمدرضا شوندی')}</h2>
           <div className="mt-4 flex flex-wrap justify-center gap-2">
             <a className={pill} href={`mailto:${profile.email}`}><Mail className="h-4 w-4" aria-hidden />{t('Email', 'ایمیل')}</a>
             {profile.links.map((l) => <a key={l.url} className={pill} href={l.url} target="_blank" rel="noreferrer">{l.label === 'Instagram' ? <Instagram className="h-4 w-4" /> : <Github className="h-4 w-4" />}{l.label}</a>)}
