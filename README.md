@@ -4,7 +4,7 @@
 
 **AI dog breed recognition that runs right in your browser**
 
-### [Try the live demo](https://YOUR-USERNAME.github.io/dog-breed-ai/)
+### [Try the live demo](https://MohammarezaShavandi.github.io/dog-breed-ai/)
 
 `EfficientNet-B0` · `ONNX Runtime Web` · `React` · `TypeScript` · `FastAPI`
 
