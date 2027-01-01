@@ -1,3 +1,5 @@
+import { DevCards } from '../components/DevCards'
+import { profileFa } from '../config/profile.fa'
 import { ArrowDown, ArrowRight, Github, Mail } from 'lucide-react'
 import { Badge, Card, Container, Reveal, Section, SectionHeading, Stagger, StaggerItem } from '../components/ui/Primitives'
 import { LocalLink } from '../components/LocalLink'
@@ -79,27 +81,8 @@ export default function About() {
         <ul dir="ltr" className={`mt-4 flex flex-wrap gap-2 ${lang === 'fa' ? 'justify-end' : ''}`}>{tech.map((x) => <li key={x}><Badge tone="amber">{x}</Badge></li>)}</ul>
       </Section>
 
-      <Section tone="ink">
-        <Container className="px-0 sm:px-0">
-          <div className="grid gap-8 md:grid-cols-2">
-            <div>
-              <h2 className="font-display text-3xl font-semibold">{t('about.src.title')}</h2>
-              {site.githubUrl ? (
-                <a href={site.githubUrl} target="_blank" rel="noreferrer" className="mt-4 inline-flex items-center gap-2 text-amber-400 underline underline-offset-4"><Github className="h-5 w-5" aria-hidden /> <span dir="ltr">{site.githubUrl}</span></a>
-              ) : <p className="mt-4 text-cream-200/80">{t('about.src.np', { np: np(), file: 'src/config/site.ts' })}</p>}
-            </div>
-            <div>
-              <h2 className="font-display text-3xl font-semibold">{t('nav.me')}</h2>
-              <p className="mt-2"><LocalLink to="/me" className="text-amber-400 underline underline-offset-4">{t('about.dev.more')}</LocalLink></p>
-              <dl className="mt-4 space-y-2 text-cream-200/90">
-                <div><dt className="inline text-cream-200/60">{t('about.dev.name')}</dt><dd dir="auto" className="inline">{profile.name || np()}</dd></div>
-                <div><dt className="inline text-cream-200/60">{t('about.dev.role')}</dt><dd dir="auto" className="inline">{profile.headline || np()}</dd></div>
-                <div className="flex items-center gap-2"><Mail className="h-4 w-4" aria-hidden />{profile.email ? <a dir="ltr" className="text-amber-400 underline underline-offset-4" href={`mailto:${profile.email}`}>{profile.email}</a> : <span>{t('about.dev.email', { np: np() })}</span>}</div>
-                {profile.links.map((l) => <div key={l.url}><a className="text-amber-400 underline underline-offset-4" href={l.url} target="_blank" rel="noreferrer">{l.label}</a></div>)}
-              </dl>
-            </div>
-          </div>
-        </Container>
+      <Section tone="ink" className="!py-10">
+        <Container><DevCards /></Container>
       </Section>
     </>
   )

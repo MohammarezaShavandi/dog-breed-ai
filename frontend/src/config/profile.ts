@@ -28,6 +28,7 @@ export const profile: Profile = {
 
   bio: [
     'I am a Computer Science student at Kharazmi University, Iran, with a strong interest in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision.',
+    'I enjoy algorithmic problems and mathematics, and I work with large language models (LLMs) and retrieval-augmented generation (RAG).',
 
     'I enjoy building practical projects, experimenting with machine learning models, and exploring how AI can solve real-world problems. Most of my experience comes from self-directed projects and continuous learning.',
 
@@ -35,6 +36,7 @@ export const profile: Profile = {
   ],
 
   skills: [
+    { group: 'Large Language Models & RAG', items: ['Large Language Models (LLMs)', 'Retrieval-Augmented Generation (RAG)'] },
     {
       group: 'Programming Languages',
       items: ['Python', 'Java', 'JavaScript', 'HTML', 'CSS']
@@ -90,13 +92,14 @@ export const profile: Profile = {
   ],
 
   links: [
+    { label: 'Instagram', url: 'https://instagram.com/mohammadrezashavandi' },
     {
       label: 'GitHub',
       url: 'https://github.com/MohammadrezaShavandi'
     }
   ],
 
-  email: '',
+  email: 'mohammadrezashavandi759@gmail.com',
 
   cvUrl: ''
 }

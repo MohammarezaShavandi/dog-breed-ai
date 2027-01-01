@@ -12,6 +12,7 @@
     "check:i18n": "node scripts/check-i18n.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/estedad": "^6.0.0",
     "framer-motion": "^11.11.0",
     "lucide-react": "^0.453.0",
     "onnxruntime-web": "^1.31.1",

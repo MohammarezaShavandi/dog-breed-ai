@@ -1,3 +1,4 @@
+import { Fx } from '../components/Fx'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Suspense, useEffect } from 'react'
 import { useLocation, useOutlet } from 'react-router-dom'
@@ -37,6 +38,7 @@ export function MainLayout() {
           </motion.div>
         </AnimatePresence>
       </main>
+      <Fx />
       <Footer />
     </div>
   )

@@ -155,9 +155,9 @@ export default function Model() {
 
       <div className="mt-10 grid gap-10 lg:grid-cols-[200px_minmax(0,1fr)]">
         <TocSpy items={toc} title={t('model.toc.title')} ariaLabel={t('model.toc.aria')} />
-        <div>
+        <div className="min-w-0">
           <Block id="intro" n={1} title={t('model.sec.intro')}>
-            <p className="max-w-3xl text-lg leading-relaxed text-ink-700">{t('model.intro.body')}</p>
+            <p className="max-w-3xl whitespace-pre-line text-lg leading-relaxed text-ink-700">{t('model.intro.body')}</p>
             <div className="flex flex-wrap items-center gap-3 text-sm text-mist-600">
               <Badge tone={rep?.status === 'complete' ? 'sage' : 'warn'}>{t('model.intro.status', { s: rep ? t(`model.status.${rep.status}`) : np() })}</Badge>
               {rep && <span>{t('model.intro.generated', { d: formatDate(rep.generated_at) })}</span>}
@@ -212,7 +212,7 @@ export default function Model() {
           <Block id="train" n={5} title={t('model.sec.train')}>
             <KeyValue rows={trainRows} />
             {tr?.stages && (
-              <Stagger className="grid gap-4 md:grid-cols-2">
+              <Stagger className="grid grid-cols-1 gap-4 md:grid-cols-2">
                 {tr.stages.map((s) => (
                   <StaggerItem key={s.name}><Card className="h-full"><h3 className="font-display text-lg font-semibold">{s.name}</h3><p className="mt-1 text-sm text-mist-600">{s.note}</p>
                     <p className="mt-3 text-sm text-ink-700">{t('model.train.stageLine', { r: integer(s.epochs_run), m: integer(s.epochs_max), lr: s.learning_rate, n: integer(s.trainable_parameters) })}</p></Card></StaggerItem>
@@ -220,7 +220,7 @@ export default function Model() {
               </Stagger>
             )}
             {rep?.history ? (
-              <div className="grid gap-6 lg:grid-cols-2">
+              <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
                 <Card><LineChart title={t('model.train.lossChart')} ariaLabel={`${t('model.train.lossChart')}, ${integer(rep.history.train_loss.length)}`} axisLabel={t('model.train.axis')} format={(v) => decimal(v, 2)} boundaries={stageBoundaries(rep.history)}
                   series={[{ name: t('model.train.legendTrain'), color: '#0B1322', values: rep.history.train_loss }, { name: t('model.train.legendVal'), color: '#E39A2D', values: rep.history.val_loss }]} /></Card>
                 <Card><LineChart title={t('model.train.accChart')} ariaLabel={`${t('model.train.accChart')}, ${integer(rep.history.train_acc.length)}`} axisLabel={t('model.train.axis')} format={(v) => percent(v, 0)} boundaries={stageBoundaries(rep.history)}
@@ -234,7 +234,7 @@ export default function Model() {
             {ev ? (
               <>
                 <p className="text-mist-600">{t('model.eval.measured', { n: integer(ev.num_samples) })}</p>
-                <Stagger className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <Stagger className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {[
                     [t('model.eval.acc'), ev.accuracy, t('model.eval.accHint')], [t('model.eval.top3'), ev.top3_accuracy, t('model.eval.top3Hint')], [t('model.eval.top5'), ev.top5_accuracy, undefined],
                     [t('model.eval.prec'), ev.macro_precision, t('model.eval.precHint')], [t('model.eval.rec'), ev.macro_recall, undefined], [t('model.eval.f1'), ev.macro_f1, undefined],
@@ -252,7 +252,7 @@ export default function Model() {
               <>
                 <Notice kind="warn" title={t('model.eval.none.title')}>{t('model.eval.none.body')}</Notice>
                 {nb && (
-                  <div className="grid gap-4 sm:grid-cols-3">
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                     <StatTile label={t('model.eval.nb.acc')} value={percent(nb.final_test_accuracy, 2)} hint={t('model.eval.nb.hint', { n: integer(nb.num_samples) })} />
                     <StatTile label={t('model.eval.nb.f1')} value={decimal(nb.macro_f1, 2)} />
                     <StatTile label={t('model.eval.nb.rec')} value={decimal(nb.macro_recall, 2)} />
@@ -265,12 +265,12 @@ export default function Model() {
                 {t('model.eval.audit.body', { k: integer(audit.test_images_with_copy_in_train_or_val), n: integer(audit.test_images), r: integer(audit.redundant_files_in_dataset), m: integer(audit.test_images_excluding_duplicates), a: percent(audit.test_accuracy_excluding_duplicates), all: percent(audit.test_accuracy_all) })}
               </Notice>
             )}
-            <div className="grid gap-6 lg:grid-cols-2">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
               <div><h3 className="mb-3 font-display text-lg font-semibold">{t('model.eval.cm')}</h3><Plot report={rep ?? null} name="confusion_matrix" alt={t('model.eval.cmAlt')} /></div>
               <div><h3 className="mb-3 font-display text-lg font-semibold">{t('model.eval.weak')}</h3><Plot report={rep ?? null} name="per_class_f1" alt={t('model.eval.weakAlt')} /></div>
             </div>
             {ev && (
-              <div className="grid gap-6 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
                 <Card><h3 className="font-display font-semibold">{t('model.eval.best')}</h3><ul className="mt-3 space-y-1.5 text-sm">{best.map((c) => <li key={c.class_id} className="flex justify-between gap-3"><span>{c.breed}</span><span className="tabular-nums text-mist-600">{decimal(c.f1)}</span></li>)}</ul></Card>
                 <Card><h3 className="font-display font-semibold">{t('model.eval.low')}</h3><ul className="mt-3 space-y-1.5 text-sm">{worst.map((c) => <li key={c.class_id} className="flex justify-between gap-3"><span>{c.breed}</span><span className="tabular-nums text-mist-600">{decimal(c.f1)}</span></li>)}</ul></Card>
                 <Card><h3 className="font-display font-semibold">{t('model.eval.confused')}</h3><ul className="mt-3 space-y-1.5 text-sm">{ev.most_confused.slice(0, 5).map((c) => <li key={`${c.true}-${c.predicted}`}>{t('model.eval.readAs', { t: c.true, p: c.predicted, n: integer(c.count) })}</li>)}</ul></Card>
@@ -279,7 +279,7 @@ export default function Model() {
           </Block>
 
           <Block id="pipe" n={7} title={t('model.sec.pipe')}>
-            <Stagger className="grid gap-3 md:grid-cols-2">
+            <Stagger className="grid grid-cols-1 gap-3 md:grid-cols-2">
               {pipeSteps.map(([title, d], i) => (
                 <StaggerItem key={title}><div className="h-full rounded-xl2 border border-ink-900/10 bg-cream-50 p-5 shadow-soft"><p className="font-display font-semibold"><span className="me-2 text-amber-600">{integer(i + 1)}</span>{title}</p><p className="mt-1 text-sm text-mist-600">{d}</p></div></StaggerItem>
               ))}
@@ -291,7 +291,7 @@ export default function Model() {
           </Block>
 
           <Block id="tech" n={8} title={t('model.sec.tech')}>
-            <Stagger className="grid gap-4 md:grid-cols-3">
+            <Stagger className="grid grid-cols-1 gap-4 md:grid-cols-3">
               {([[t('tech.train'), techTrain], [t('tech.serve'), ['FastAPI', 'Uvicorn', 'ONNX Runtime', 'Pydantic', 'Pillow', 'NumPy']], [t('tech.web'), ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'React Router', 'Lucide', 'Vite']]] as [string, string[]][]).map(([title, items]) => (
                 <StaggerItem key={title}><Card className="h-full"><h3 className="font-display font-semibold">{title}</h3><ul dir="ltr" className="mt-3 flex flex-wrap gap-2">{items.map((i) => <li key={i}><Badge>{i}</Badge></li>)}</ul></Card></StaggerItem>
               ))}
@@ -299,7 +299,7 @@ export default function Model() {
           </Block>
 
           <Block id="limits" n={9} title={t('model.sec.limits')}>
-            <Stagger className="grid gap-3 md:grid-cols-2">
+            <Stagger className="grid grid-cols-1 gap-3 md:grid-cols-2">
               {limits.map(([title, d]) => (
                 <StaggerItem key={title}><div className="h-full rounded-xl2 border border-ink-900/10 bg-cream-50 p-5 shadow-soft"><p className="font-display font-semibold">{title}</p><p className="mt-1 text-sm leading-relaxed text-mist-600">{d}</p></div></StaggerItem>
               ))}

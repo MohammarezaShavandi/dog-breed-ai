@@ -18,7 +18,7 @@ export function ArchitectureExplainer({ arch }: { arch: ArchId }) {
     return (
       <div className="space-y-6">
         <Reveal><h3 className="font-display text-xl font-semibold">{t('arch.eb0.title')}</h3><p className="mt-2 max-w-3xl leading-relaxed text-ink-700">{t('arch.eb0.lead')}</p></Reveal>
-        <Stagger className="grid gap-4 md:grid-cols-2">
+        <Stagger className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {cards.map(({ Icon, ...c }) => (
             <StaggerItem key={c.t}>
               <Card className="h-full transition-transform duration-300 hover:-translate-y-1">
@@ -39,7 +39,7 @@ export function ArchitectureExplainer({ arch }: { arch: ArchId }) {
       <div className="space-y-4">
         <h3 className="font-display text-xl font-semibold">{t('arch.mv2.title')}</h3>
         <p className="max-w-3xl leading-relaxed text-ink-700">{t('arch.mv2.lead')}</p>
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <Card><h4 className="font-display font-semibold">{t('arch.mv2.c1.t')}</h4><p className="mt-1.5 text-sm leading-relaxed text-mist-600">{t('arch.mv2.c1.d')}</p></Card>
           <Card><h4 className="font-display font-semibold">{t('arch.mv2.c2.t')}</h4><p className="mt-1.5 text-sm leading-relaxed text-mist-600">{t('arch.mv2.c2.d')}</p></Card>
         </div>

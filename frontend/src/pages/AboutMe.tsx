@@ -1,5 +1,7 @@
-﻿import {
+import {
   ExternalLink,
+  Github,
+  Instagram,
   FileText,
   Mail,
   MapPin,
@@ -17,8 +19,9 @@ import { useLang } from '../i18n/LanguageProvider'
 import { SITE_URL, pageMeta } from '../seo/meta'
 
 export default function AboutMe() {
-  const { lang, t } = useLang()
+  const { lang } = useLang()
   const p = profile
+  const L = (en: string, _fa: string) => en
   const base = pageMeta('/me', lang)
   const [photoFailed, setPhotoFailed] = useState(false)
 
@@ -40,7 +43,7 @@ export default function AboutMe() {
   const skillsCount = p.skills.reduce((total, group) => total + group.items.length, 0)
 
   return (
-    <>
+    <div dir="ltr" lang="en">
       <JsonLd
         data={{
           '@context': 'https://schema.org',
@@ -96,7 +99,7 @@ export default function AboutMe() {
             <Reveal delay={0.1} from="end">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-2 text-sm text-amber-300">
                 <Sparkles className="h-4 w-4" />
-                <span>About Me</span>
+                <span>{L('About Me', 'درباره‌ی من')}</span>
               </div>
 
               <h1 className="font-display text-4xl font-bold tracking-tight sm:text-6xl">
@@ -121,7 +124,7 @@ export default function AboutMe() {
                     className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-500 px-5 text-sm font-semibold text-ink-950 transition hover:bg-amber-400"
                   >
                     <Mail className="h-4 w-4" />
-                    Contact Me
+                    {L('Contact Me', 'بهم پیام بده')}
                   </a>
                 )}
 
@@ -131,7 +134,7 @@ export default function AboutMe() {
                     className="inline-flex h-11 items-center gap-2 rounded-full border border-cream-50/30 px-5 text-sm transition hover:bg-cream-50/10"
                   >
                     <FileText className="h-4 w-4" />
-                    {t('me.cv')}
+                    Download CV
                   </a>
                 )}
 
@@ -144,7 +147,7 @@ export default function AboutMe() {
                     className="inline-flex h-11 items-center gap-2 rounded-full border border-cream-50/30 px-5 text-sm transition hover:bg-cream-50/10"
                   >
                     {link.label}
-                    <ExternalLink className="h-4 w-4" />
+                    {link.label === 'Instagram' ? <Instagram className="h-4 w-4" /> : link.label === 'GitHub' ? <Github className="h-4 w-4" /> : <ExternalLink className="h-4 w-4" />}
                   </a>
                 ))}
               </div>
@@ -164,10 +167,10 @@ export default function AboutMe() {
               </div>
               <div>
                 <p className="text-sm font-medium uppercase tracking-wider text-amber-600">
-                  Introduction
+                  {L('Introduction', 'آشنایی')}
                 </p>
                 <h2 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
-                  About Me
+                  {L('About Me', 'درباره‌ی من')}
                 </h2>
               </div>
             </div>
@@ -194,8 +197,8 @@ export default function AboutMe() {
                 <GraduationCap className="h-6 w-6" />
               </div>
               <div>
-                <p className="font-display text-lg font-bold">Computer Science</p>
-                <p className="text-sm text-mist-600">Kharazmi University</p>
+                <p className="font-display text-lg font-bold">{L('Computer Science', 'علوم کامپیوتر')}</p>
+                <p className="text-sm text-mist-600">{L('Kharazmi University', 'دانشگاه خوارزمی')}</p>
               </div>
             </Card>
 
@@ -204,8 +207,8 @@ export default function AboutMe() {
                 <Code2 className="h-6 w-6" />
               </div>
               <div>
-                <p className="font-display text-lg font-bold">{skillsCount}+ Skills</p>
-                <p className="text-sm text-mist-600">Technologies & Tools</p>
+                <p className="font-display text-lg font-bold">{L(`${skillsCount}+ Skills`, `بیش از ${skillsCount} مهارت`)}</p>
+                <p className="text-sm text-mist-600">{L('Technologies & Tools', 'فناوری‌ها و ابزارها')}</p>
               </div>
             </Card>
           </section>
@@ -217,13 +220,13 @@ export default function AboutMe() {
             <Reveal>
               <div className="mb-8">
                 <p className="text-sm font-medium uppercase tracking-wider text-amber-600">
-                  Technical Expertise
+                  {L('Technical Expertise', 'تخصص فنی')}
                 </p>
                 <h2 className="mt-2 font-display text-3xl font-bold tracking-tight">
-                  Skills & Technologies
+                  {L('Skills & Technologies', 'مهارت‌ها و فناوری‌ها')}
                 </h2>
                 <p className="mt-3 max-w-2xl leading-relaxed text-mist-600">
-                  Technologies and tools I use while learning, experimenting, and building projects.
+                  {L('Technologies and tools I use while learning, experimenting, and building projects.', 'ابزارهایی که موقع یادگیری و ساختن پروژه‌ها ازشون استفاده می‌کنم.')}
                 </p>
               </div>
             </Reveal>
@@ -249,7 +252,7 @@ export default function AboutMe() {
 
                     <ul className="flex flex-wrap gap-2">
                       {group.items.map((skill) => (
-                        <li key={skill}>
+                        <li key={skill} dir="ltr">
                           <Badge tone="amber">{skill}</Badge>
                         </li>
                       ))}
@@ -267,10 +270,10 @@ export default function AboutMe() {
             <Reveal>
               <div className="mb-8">
                 <p className="text-sm font-medium uppercase tracking-wider text-amber-600">
-                  Academic Background
+                  {L('Academic Background', 'سابقه‌ی تحصیلی')}
                 </p>
                 <h2 className="mt-2 font-display text-3xl font-bold tracking-tight">
-                  Education
+                  {L('Education', 'تحصیلات')}
                 </h2>
               </div>
             </Reveal>
@@ -306,6 +309,6 @@ export default function AboutMe() {
         )}
 
       </Container>
-    </>
+    </div>
   )
 }

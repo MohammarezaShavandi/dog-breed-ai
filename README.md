@@ -51,3 +51,7 @@ Verification status of every part: [docs/STATUS.md](docs/STATUS.md).
 * Trained on **Stanford Dogs**, built from ImageNet images; those terms limit use to non-commercial research and education. The dataset and the photos picked from it are not included in this repository. The trained model is derived from that data, so treat it the same way.
 * Breed profiles were written from general knowledge and are not a substitute for a breeder or a vet. Predictions are statistical estimates.
 * Add a `LICENSE` for your own code (see DEPLOY.md) and state the data restriction above next to it.
+
+## Copyright
+
+© 2026 Mohammadreza Shavandi. All rights reserved. See [LICENSE](LICENSE).

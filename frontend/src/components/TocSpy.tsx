@@ -17,7 +17,7 @@ export function TocSpy({ items, title, ariaLabel }: { items: TocItem[]; title: s
     return () => io.disconnect()
   }, [items])
   return (
-    <nav aria-label={ariaLabel} className="lg:sticky lg:top-24">
+    <nav aria-label={ariaLabel} className="sticky top-14 z-30 -mx-4 min-w-0 bg-cream-100/95 px-4 pt-2 backdrop-blur lg:top-24 lg:mx-0 lg:bg-transparent lg:px-0 lg:pt-0">
       <p className="mb-3 hidden text-sm font-semibold text-mist-600 lg:block">{title}</p>
       <ol className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:gap-1 lg:overflow-visible lg:border-s lg:border-ink-900/10 lg:pb-0">
         {items.map((it, i) => (

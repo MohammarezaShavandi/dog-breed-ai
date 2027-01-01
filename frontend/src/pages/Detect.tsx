@@ -1,3 +1,4 @@
+import { DetectShowcase } from '../components/DetectShowcase'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Loader2, PawPrint, RefreshCw, Sparkles, Trash2 } from 'lucide-react'
 import { useRef } from 'react'
@@ -121,6 +122,7 @@ export default function Detect() {
           </AnimatePresence>
         </div>
       </div>
+      {!hasFile && <DetectShowcase />}
     </Container>
   )
 }

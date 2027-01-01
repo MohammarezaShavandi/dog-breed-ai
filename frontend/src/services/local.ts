@@ -41,26 +41,47 @@ async function create() {
 }
 let loading: ReturnType<typeof create> | null = null
 
+function viaElement(file: File) {
+  return new Promise<HTMLImageElement>((resolve, reject) => {
+    const url = URL.createObjectURL(file)
+    const img = new Image()
+    img.onload = () => { URL.revokeObjectURL(url); resolve(img) }
+    img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('decode')) }
+    img.src = url
+  })
+}
+
 async function pixels(file: File) {
-  let bmp: ImageBitmap
+  let bmp: HTMLImageElement | ImageBitmap
   try {
-    bmp = await createImageBitmap(file)
+    bmp = await viaElement(file).catch(() => createImageBitmap(file))
   } catch {
+    const head = await file.slice(4, 12).text()
+    if (/ftyp(hei|hev|mif)/.test(head)) throw new ApiError('heic_image', 'HEIC is not supported by this browser.')
     throw new ApiError('corrupt_image', 'The image file cannot be read.')
   }
   const { width, height } = bmp
-  if (width * height > 40_000_000) throw new ApiError('image_dimensions_too_large', 'Image too large.')
   if (Math.min(width, height) < 32) throw new ApiError('image_too_small', 'Image too small.')
-  const k = Math.min(1, Math.sqrt(16_000_000 / (width * height))) // mobile canvas limit
-  const canvas = document.createElement('canvas')
-  canvas.width = Math.floor(width * k)
-  canvas.height = Math.floor(height * k)
-  const ctx = canvas.getContext('2d', { willReadFrequently: true })!
-  ctx.fillStyle = '#fff'
-  ctx.fillRect(0, 0, canvas.width, canvas.height)
-  ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height)
-  bmp.close()
-  return ctx.getImageData(0, 0, canvas.width, canvas.height)
+  const draw = (maxPixels: number) => {
+    const k = Math.min(1, Math.sqrt(maxPixels / (width * height)))
+    const canvas = document.createElement('canvas')
+    canvas.width = Math.max(1, Math.floor(width * k))
+    canvas.height = Math.max(1, Math.floor(height * k))
+    const ctx = canvas.getContext('2d', { willReadFrequently: true })!
+    ctx.fillStyle = '#fff'
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height)
+    return ctx.getImageData(0, 0, canvas.width, canvas.height)
+  }
+  try {
+    try {
+      return draw(16_000_000)
+    } catch {
+      return draw(2_000_000) // mobile canvas limit
+    }
+  } finally {
+    if ('close' in bmp) bmp.close()
+  }
 }
 
 export async function predict(file: File): Promise<PredictionResponse> {

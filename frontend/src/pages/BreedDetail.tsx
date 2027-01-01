@@ -1,3 +1,4 @@
+import { BreedCare } from '../components/BreedCare'
 import { ArrowLeft, ArrowRight, Home, MapPin, Ruler, Smile } from 'lucide-react'
 import { useParams } from 'react-router-dom'
 import { BreedCard } from '../components/BreedCard'
@@ -95,6 +96,7 @@ export default function BreedDetail() {
         ))}
       </Stagger>
       <Reveal className="mt-4"><Card><h2 className="font-display text-lg font-semibold">{t('breed.fact.look')}</h2><p className="mt-2 text-ink-700">{text.physical}.</p></Card></Reveal>
+      <BreedCare breed={breed} />
 
       {related.length > 0 && (
         <section className="mt-14" aria-labelledby="related">

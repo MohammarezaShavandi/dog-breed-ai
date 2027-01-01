@@ -75,7 +75,7 @@ export function Navbar() {
               {links.map((l) => (
                 <LocalNavLink key={l.to} to={l.to} end={'end' in l} className={mobileClass} onClick={() => setOpen(false)}>{t(l.key)}</LocalNavLink>
               ))}
-              <ButtonLink to="/detect" className="mt-2">{t('nav.cta')}</ButtonLink>
+              <div className="mt-2 grid" onClick={() => setOpen(false)}><ButtonLink to="/detect" className="mt-2">{t('nav.cta')}</ButtonLink></div>
             </div>
           </motion.nav>
         )}
